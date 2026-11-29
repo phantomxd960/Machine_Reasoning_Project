@@ -1,0 +1,342 @@
+{
+  "conditions_established": {
+    "spec_version": "exception5-draft-v1",
+    "legal_review_status": "PENDING",
+    "incident_id": "conditions_established",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_mental_illness_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "prima_facie": "YES",
+    "reference": {
+      "state": "YES",
+      "assessment": "ESTABLISHED_UNDER_DRAFT",
+      "section28_invalidity": "NO",
+      "conditions": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "death_or_risk_scope": "YES",
+        "section28_clear": "YES",
+        "act_matches_agreement": "YES"
+      },
+      "blocking_conditions": [],
+      "unknown_evidence": [
+        "consent_to_risk_of_death",
+        "accused_knew_or_had_reason_to_believe_causal_defect"
+      ],
+      "conflicting_evidence": []
+    },
+    "cvc5_version": "1.3.2",
+    "independent_semantic_check_passed": true,
+    "solver_proof_independently_checked": true,
+    "final_offence_verdict": "NOT_ASSESSED",
+    "judicial_burden": "NOT_ADJUDICATED",
+    "assessment": "ESTABLISHED_UNDER_DRAFT",
+    "consistency_check": "sat",
+    "alternative_state_check": "unsat",
+    "proof_checker": "exception5-alethe-subset-v1",
+    "applicability": "CHECKLIST_ASSESSED",
+    "proof_file": "conditions_established.alethe",
+    "smt2_file": "conditions_established.smt2"
+  },
+  "age_unknown": {
+    "spec_version": "exception5-draft-v1",
+    "legal_review_status": "PENDING",
+    "incident_id": "age_unknown",
+    "evidence": {
+      "age_above_18": "UNKNOWN",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_mental_illness_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "prima_facie": "YES",
+    "reference": {
+      "state": "UNKNOWN",
+      "assessment": "UNRESOLVED",
+      "section28_invalidity": "NO",
+      "conditions": {
+        "age_above_18": "UNKNOWN",
+        "victims_own_consent": "YES",
+        "death_or_risk_scope": "YES",
+        "section28_clear": "YES",
+        "act_matches_agreement": "YES"
+      },
+      "blocking_conditions": [],
+      "unknown_evidence": [
+        "age_above_18",
+        "consent_to_risk_of_death",
+        "accused_knew_or_had_reason_to_believe_causal_defect"
+      ],
+      "conflicting_evidence": []
+    },
+    "cvc5_version": "1.3.2",
+    "independent_semantic_check_passed": true,
+    "solver_proof_independently_checked": true,
+    "final_offence_verdict": "NOT_ASSESSED",
+    "judicial_burden": "NOT_ADJUDICATED",
+    "assessment": "UNRESOLVED",
+    "consistency_check": "sat",
+    "alternative_state_check": "unsat",
+    "proof_checker": "exception5-alethe-subset-v1",
+    "applicability": "CHECKLIST_ASSESSED",
+    "proof_file": "age_unknown.alethe",
+    "smt2_file": "age_unknown.smt2"
+  },
+  "age_false_consent_unknown": {
+    "spec_version": "exception5-draft-v1",
+    "legal_review_status": "PENDING",
+    "incident_id": "age_false_consent_unknown",
+    "evidence": {
+      "age_above_18": "NO",
+      "victims_own_consent": "UNKNOWN",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_mental_illness_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "prima_facie": "YES",
+    "reference": {
+      "state": "NO",
+      "assessment": "BLOCKED",
+      "section28_invalidity": "NO",
+      "conditions": {
+        "age_above_18": "NO",
+        "victims_own_consent": "UNKNOWN",
+        "death_or_risk_scope": "YES",
+        "section28_clear": "YES",
+        "act_matches_agreement": "YES"
+      },
+      "blocking_conditions": [
+        "age_above_18"
+      ],
+      "unknown_evidence": [
+        "victims_own_consent",
+        "consent_to_risk_of_death",
+        "accused_knew_or_had_reason_to_believe_causal_defect"
+      ],
+      "conflicting_evidence": []
+    },
+    "cvc5_version": "1.3.2",
+    "independent_semantic_check_passed": true,
+    "solver_proof_independently_checked": true,
+    "final_offence_verdict": "NOT_ASSESSED",
+    "judicial_burden": "NOT_ADJUDICATED",
+    "assessment": "BLOCKED",
+    "consistency_check": "sat",
+    "alternative_state_check": "unsat",
+    "proof_checker": "exception5-alethe-subset-v1",
+    "applicability": "CHECKLIST_ASSESSED",
+    "proof_file": "age_false_consent_unknown.alethe",
+    "smt2_file": "age_false_consent_unknown.smt2"
+  },
+  "age_false_consent_conflict": {
+    "spec_version": "exception5-draft-v1",
+    "legal_review_status": "PENDING",
+    "incident_id": "age_false_consent_conflict",
+    "evidence": {
+      "age_above_18": "NO",
+      "victims_own_consent": "CONFLICT",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_mental_illness_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "prima_facie": "YES",
+    "reference": {
+      "state": "NO",
+      "assessment": "BLOCKED",
+      "section28_invalidity": "NO",
+      "conditions": {
+        "age_above_18": "NO",
+        "victims_own_consent": "CONFLICT",
+        "death_or_risk_scope": "YES",
+        "section28_clear": "YES",
+        "act_matches_agreement": "YES"
+      },
+      "blocking_conditions": [
+        "age_above_18"
+      ],
+      "unknown_evidence": [
+        "consent_to_risk_of_death",
+        "accused_knew_or_had_reason_to_believe_causal_defect"
+      ],
+      "conflicting_evidence": [
+        "victims_own_consent"
+      ]
+    },
+    "cvc5_version": "1.3.2",
+    "independent_semantic_check_passed": true,
+    "solver_proof_independently_checked": true,
+    "final_offence_verdict": "NOT_ASSESSED",
+    "judicial_burden": "NOT_ADJUDICATED",
+    "assessment": "BLOCKED",
+    "consistency_check": "sat",
+    "alternative_state_check": "unsat",
+    "proof_checker": "exception5-alethe-subset-v1",
+    "applicability": "CHECKLIST_ASSESSED",
+    "proof_file": "age_false_consent_conflict.alethe",
+    "smt2_file": "age_false_consent_conflict.smt2"
+  },
+  "fear_with_known_cause": {
+    "spec_version": "exception5-draft-v1",
+    "legal_review_status": "PENDING",
+    "incident_id": "fear_with_known_cause",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "YES",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "YES",
+      "unable_to_understand_due_to_mental_illness_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "prima_facie": "YES",
+    "reference": {
+      "state": "NO",
+      "assessment": "BLOCKED",
+      "section28_invalidity": "YES",
+      "conditions": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "death_or_risk_scope": "YES",
+        "section28_clear": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "blocking_conditions": [
+        "section28_clear"
+      ],
+      "unknown_evidence": [
+        "consent_to_risk_of_death"
+      ],
+      "conflicting_evidence": []
+    },
+    "cvc5_version": "1.3.2",
+    "independent_semantic_check_passed": true,
+    "solver_proof_independently_checked": true,
+    "final_offence_verdict": "NOT_ASSESSED",
+    "judicial_burden": "NOT_ADJUDICATED",
+    "assessment": "BLOCKED",
+    "consistency_check": "sat",
+    "alternative_state_check": "unsat",
+    "proof_checker": "exception5-alethe-subset-v1",
+    "applicability": "CHECKLIST_ASSESSED",
+    "proof_file": "fear_with_known_cause.alethe",
+    "smt2_file": "fear_with_known_cause.smt2"
+  },
+  "fear_knowledge_unknown": {
+    "spec_version": "exception5-draft-v1",
+    "legal_review_status": "PENDING",
+    "incident_id": "fear_knowledge_unknown",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "YES",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_mental_illness_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "prima_facie": "YES",
+    "reference": {
+      "state": "UNKNOWN",
+      "assessment": "UNRESOLVED",
+      "section28_invalidity": "UNKNOWN",
+      "conditions": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "death_or_risk_scope": "YES",
+        "section28_clear": "UNKNOWN",
+        "act_matches_agreement": "YES"
+      },
+      "blocking_conditions": [],
+      "unknown_evidence": [
+        "consent_to_risk_of_death",
+        "accused_knew_or_had_reason_to_believe_causal_defect"
+      ],
+      "conflicting_evidence": []
+    },
+    "cvc5_version": "1.3.2",
+    "independent_semantic_check_passed": true,
+    "solver_proof_independently_checked": true,
+    "final_offence_verdict": "NOT_ASSESSED",
+    "judicial_burden": "NOT_ADJUDICATED",
+    "assessment": "UNRESOLVED",
+    "consistency_check": "sat",
+    "alternative_state_check": "unsat",
+    "proof_checker": "exception5-alethe-subset-v1",
+    "applicability": "CHECKLIST_ASSESSED",
+    "proof_file": "fear_knowledge_unknown.alethe",
+    "smt2_file": "fear_knowledge_unknown.smt2"
+  },
+  "incapacity": {
+    "spec_version": "exception5-draft-v1",
+    "legal_review_status": "PENDING",
+    "incident_id": "incapacity",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_mental_illness_or_intoxication": "YES",
+      "act_matches_agreement": "YES"
+    },
+    "prima_facie": "YES",
+    "reference": {
+      "state": "NO",
+      "assessment": "BLOCKED",
+      "section28_invalidity": "YES",
+      "conditions": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "death_or_risk_scope": "YES",
+        "section28_clear": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "blocking_conditions": [
+        "section28_clear"
+      ],
+      "unknown_evidence": [
+        "consent_to_risk_of_death",
+        "accused_knew_or_had_reason_to_believe_causal_defect"
+      ],
+      "conflicting_evidence": []
+    },
+    "cvc5_version": "1.3.2",
+    "independent_semantic_check_passed": true,
+    "solver_proof_independently_checked": true,
+    "final_offence_verdict": "NOT_ASSESSED",
+    "judicial_burden": "NOT_ADJUDICATED",
+    "assessment": "BLOCKED",
+    "consistency_check": "sat",
+    "alternative_state_check": "unsat",
+    "proof_checker": "exception5-alethe-subset-v1",
+    "applicability": "CHECKLIST_ASSESSED",
+    "proof_file": "incapacity.alethe",
+    "smt2_file": "incapacity.smt2"
+  }
+}

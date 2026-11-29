@@ -100,6 +100,30 @@ def get_pilot_rules() -> List[StatutoryRule]:
         description="Exception 1 applies if offender was deprived of self-control by grave and sudden provocation, provided provocation was not voluntarily sought, lawful by public servant, or in private defence."
     ))
 
+    # Exception 1, second limb: "...or causes the death of any other person by mistake or accident"
+    # (BNS s. 101 Exception 1; Illustration (b)). The provoker z is not the deceased y.
+    rules.append(StatutoryRule(
+        rule_id="RULE-BNS-101-EXC-1-B",
+        section_number=101,
+        source_component_id="BNS-SEC-101-EXC-1",
+        rule_name="Exception 1: Grave and Sudden Provocation (death of another by mistake or accident)",
+        rule_type="EXCEPTION_DEFENCE",
+        variables=["x", "y", "z"],
+        premises=[
+            "DeathOfOtherPersonByMistakeOrAccident(x, y)",
+            "GraveAndSuddenProvocation(z, x)",
+            "DeprivedOfSelfControl(x)",
+            "~ProvocationVoluntarilySought(x)",
+            "~ProvocationByLawfulPublicServant(z)",
+            "~ProvocationByLawfulPrivateDefence(z)"
+        ],
+        conclusion="Exception1GraveSuddenProvocation(x, y)",
+        formula_unicode="∀x, y, z. DeathOfOtherPersonByMistakeOrAccident(x, y) ∧ GraveAndSuddenProvocation(z, x) ∧ DeprivedOfSelfControl(x) ∧ ¬ProvocationVoluntarilySought(x) ∧ ¬ProvocationByLawfulPublicServant(z) ∧ ¬ProvocationByLawfulPrivateDefence(z) → Exception1GraveSuddenProvocation(x, y)",
+        formula_latex=r"\forall x, y, z \ (\text{MistakeOrAccident}(x, y) \land \text{Provocation}(z, x) \land \text{DeprivedOfSelfControl}(x) \land \neg \text{Sought}(x) \land \neg \text{PublicServant}(z) \land \neg \text{PrivateDefence}(z) \to \text{Exception1}(x, y))",
+        formula_ascii="ALL x, y, z. (DeathOfOtherPersonByMistakeOrAccident(x, y) & GraveAndSuddenProvocation(z, x) & DeprivedOfSelfControl(x) & ~ProvocationVoluntarilySought(x) & ~ProvocationByLawfulPublicServant(z) & ~ProvocationByLawfulPrivateDefence(z) -> Exception1GraveSuddenProvocation(x, y))",
+        description="Exception 1 also covers an offender who, deprived of self-control by grave and sudden provocation from z, causes the death of another person y by mistake or accident; the same provisos apply."
+    ))
+
     # Exception 2: Exceeding Private Defence in Good Faith
     rules.append(StatutoryRule(
         rule_id="RULE-BNS-101-EXC-2",
@@ -124,12 +148,15 @@ def get_pilot_rules() -> List[StatutoryRule]:
         rule_name="Exception 3: Public Servant Advancing Justice",
         rule_type="EXCEPTION_DEFENCE",
         variables=["x", "y"],
-        premises=["PublicServantAdvancingJustice(x)", "WithoutPremeditation(x)"],
+        # Audit 2026-11-28: the earlier rule required WithoutPremeditation, which is not in the
+        # text, and omitted the three conditions below. Wording follows BNS s. 101 Exception 3.
+        premises=["PublicServantAdvancingJustice(x)", "ExceedsLegalPowers(x)",
+                  "GoodFaithBeliefLawfulAndNecessary(x)", "WithoutIllWill(x, y)"],
         conclusion="Exception3PublicServant(x, y)",
-        formula_unicode="∀x, y. PublicServantAdvancingJustice(x) ∧ WithoutPremeditation(x) → Exception3PublicServant(x, y)",
-        formula_latex=r"\forall x, y \ (\text{PublicServantAdvancingJustice}(x) \land \text{WithoutPremeditation}(x) \to \text{Exception3}(x, y))",
-        formula_ascii="ALL x, y. (PublicServantAdvancingJustice(x) & WithoutPremeditation(x) -> Exception3PublicServant(x, y))",
-        description="Exception 3 applies if public servant acts in good faith believing action lawful and necessary for discharge of duty."
+        formula_unicode="∀x, y. PublicServantAdvancingJustice(x) ∧ ExceedsLegalPowers(x) ∧ GoodFaithBeliefLawfulAndNecessary(x) ∧ WithoutIllWill(x, y) → Exception3PublicServant(x, y)",
+        formula_latex=r"\forall x, y \ (\text{PublicServant}(x) \land \text{ExceedsPowers}(x) \land \text{GoodFaithLawfulNecessary}(x) \land \text{WithoutIllWill}(x, y) \to \text{Exception3}(x, y))",
+        formula_ascii="ALL x, y. (PublicServantAdvancingJustice(x) & ExceedsLegalPowers(x) & GoodFaithBeliefLawfulAndNecessary(x) & WithoutIllWill(x, y) -> Exception3PublicServant(x, y))",
+        description="Exception 3: a public servant (or person aiding one) acting for the advancement of public justice exceeds the powers given by law and causes death by an act he in good faith believes lawful and necessary for the due discharge of his duty, without ill-will towards the deceased."
     ))
 
     # Exception 4: Sudden Fight
@@ -243,14 +270,18 @@ def get_pilot_rules() -> List[StatutoryRule]:
         source_component_id="BNS-SEC-103-SS-2",
         rule_name="Punishment for Mob Lynching / Hate Murder",
         rule_type="PUNISHMENT_MAPPING",
-        variables=["g", "x", "y", "ground"],
-        # Section 103(2) applies only when the group "commits murder", so Murder(x, y) is a required premise.
-        premises=["GroupOfPersons(g)", "MemberOfGroup(x, g)", "ActingInConcertOnDiscriminatoryGround(g, y, ground)", "Murder(x, y)"],
+        variables=["g", "x", "m", "y", "ground"],
+        # Audit 2026-11-28: s. 103(2) applies when "a group ... commits murder" and punishes "each
+        # member of such group". The member x need not be the one (m) who caused the death.
+        # The "five or more persons" condition is still carried by the meaning of
+        # ActingInConcertOnDiscriminatoryGround, not checked separately.
+        premises=["GroupOfPersons(g)", "MemberOfGroup(x, g)", "ActingInConcertOnDiscriminatoryGround(g, y, ground)",
+                  "MemberOfGroup(m, g)", "Murder(m, y)"],
         conclusion="LiableToPunishment(x, DeathOrImprisonmentForLifeAndFine)",
-        formula_unicode="∀g, x, y, ground. GroupOfPersons(g) ∧ MemberOfGroup(x, g) ∧ ActingInConcertOnDiscriminatoryGround(g, y, ground) ∧ Murder(x, y) → LiableToPunishment(x, DeathOrImprisonmentForLifeAndFine)",
-        formula_latex=r"\forall g, x, y, \text{ground} \ (\text{Group}(g) \land \text{Member}(x, g) \land \text{ConcertDiscriminatory}(g, y, \text{ground}) \land \text{Murder}(x, y) \to \text{LiableToPunishment}(x, \text{DeathOrLifeImprisonmentAndFine}))",
-        formula_ascii="ALL g, x, y, ground. (GroupOfPersons(g) & MemberOfGroup(x, g) & ActingInConcertOnDiscriminatoryGround(g, y, ground) & Murder(x, y) -> LiableToPunishment(x, DeathOrImprisonmentForLifeAndFine))",
-        description="When group of five or more acting in concert commits murder on discriminatory grounds, each member is punished with death or life imprisonment."
+        formula_unicode="∀g, x, m, y, ground. GroupOfPersons(g) ∧ MemberOfGroup(x, g) ∧ ActingInConcertOnDiscriminatoryGround(g, y, ground) ∧ MemberOfGroup(m, g) ∧ Murder(m, y) → LiableToPunishment(x, DeathOrImprisonmentForLifeAndFine)",
+        formula_latex=r"\forall g, x, m, y, \text{ground} \ (\text{Group}(g) \land \text{Member}(x, g) \land \text{ConcertDiscriminatory}(g, y, \text{ground}) \land \text{Member}(m, g) \land \text{Murder}(m, y) \to \text{LiableToPunishment}(x, \text{DeathOrLifeImprisonmentAndFine}))",
+        formula_ascii="ALL g, x, m, y, ground. (GroupOfPersons(g) & MemberOfGroup(x, g) & ActingInConcertOnDiscriminatoryGround(g, y, ground) & MemberOfGroup(m, g) & Murder(m, y) -> LiableToPunishment(x, DeathOrImprisonmentForLifeAndFine))",
+        description="When a group of five or more acting in concert commits murder on a discriminatory ground, each member of the group is punished with death or life imprisonment, and fine."
     ))
 
     # =========================================================================
@@ -353,6 +384,25 @@ def get_pilot_rules() -> List[StatutoryRule]:
         description="Cheating and dishonestly inducing delivery of property or valuable security shall be punished up to seven years, and fine."
     ))
 
+    # Subsection 4, delivery route. Audit 2026-11-28: 318(4) applies whenever the cheating
+    # "thereby dishonestly induces the person deceived to deliver any property", which is the
+    # same fact as the 318(1) delivery route. Approximation: the shared predicate also covers
+    # "fraudulently" (318(1)), while 318(4) says "dishonestly"; no scenario separates the two.
+    rules.append(StatutoryRule(
+        rule_id="RULE-BNS-318-SS-4-DELIVERY",
+        section_number=318,
+        source_component_id="BNS-SEC-318-SS-4",
+        rule_name="Aggravated Cheating: Dishonestly Induced Delivery of Property",
+        rule_type="PUNISHMENT_MAPPING",
+        variables=["x", "y", "p"],
+        premises=["Cheats(x, y)", "FraudulentlyOrDishonestlyInducesDelivery(x, y, p)"],
+        conclusion="LiableToPunishment(x, ImprisonmentUpTo7YearsAndFine)",
+        formula_unicode="∀x, y, p. Cheats(x, y) ∧ FraudulentlyOrDishonestlyInducesDelivery(x, y, p) → LiableToPunishment(x, ImprisonmentUpTo7YearsAndFine)",
+        formula_latex=r"\forall x, y, p \ (\text{Cheats}(x, y) \land \text{InducesDelivery}(x, y, p) \to \text{LiableToPunishment}(x, \text{ImprisonmentUpTo7YearsAndFine}))",
+        formula_ascii="ALL x, y, p. (Cheats(x, y) & FraudulentlyOrDishonestlyInducesDelivery(x, y, p) -> LiableToPunishment(x, ImprisonmentUpTo7YearsAndFine))",
+        description="Cheating that dishonestly induces the person deceived to deliver any property is punished up to seven years, and fine (s. 318(4))."
+    ))
+
     # -------------------------------------------------------------------------
     # Rule metadata used by the generic verification engine
     # -------------------------------------------------------------------------
@@ -364,6 +414,8 @@ def get_pilot_rules() -> List[StatutoryRule]:
     metadata = {
         # Exception 5 is raised by the victim's consent; the age condition is what must then be proven.
         "RULE-BNS-101-EXC-5": {"trigger_premises": ["VictimConsentsToRiskOfDeath(y)"]},
+        # The second limb of Exception 1 is raised by the claim that y was killed by mistake or accident.
+        "RULE-BNS-101-EXC-1-B": {"trigger_premises": ["DeathOfOtherPersonByMistakeOrAccident(x, y)"]},
         "RULE-BNS-318-SS-1-DELIVERY": {"premise_notes": {"Deceives(x, y)": civil_breach_note}},
         "RULE-BNS-318-SS-1-HARM": {"premise_notes": {"Deceives(x, y)": civil_breach_note}},
     }

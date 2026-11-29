@@ -1,0 +1,88 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "max_completion_tokens": 16384,
+  "temperature": 0,
+  "prompt_versions": {
+    "direct": "direct-verdict-v2",
+    "extraction": "fact-extraction-v1 (baseline/grounded/loop)",
+    "proofs": "section101-proof-v2",
+    "direct_cot": "direct-cot-v1"
+  },
+  "extraction_modes": [
+    "baseline",
+    "grounded",
+    "loop"
+  ],
+  "scenario_ids": [
+    "HARD-001",
+    "HARD-002",
+    "HARD-003",
+    "HARD-004",
+    "HARD-005",
+    "HARD-006",
+    "HARD-007",
+    "HARD-008",
+    "HARD-009",
+    "HARD-010",
+    "HARD-011",
+    "HARD-012",
+    "HARD-013",
+    "HARD-014",
+    "HARD-015",
+    "SCEN-BNS-001",
+    "SCEN-BNS-002",
+    "SCEN-BNS-003",
+    "SCEN-BNS-004",
+    "SCEN-BNS-005",
+    "SCEN-BNS-006",
+    "SCEN-BNS-007",
+    "SCEN-BNS-008",
+    "SCEN-BNS-009",
+    "SCEN-BNS-010",
+    "SCEN-BNS-011",
+    "SCEN-BNS-012",
+    "SCEN-BNS-013",
+    "SCEN-BNS-014",
+    "SCEN-BNS-015",
+    "SCEN-BNS-016",
+    "SCEN-BNS-017",
+    "SCEN-BNS-018",
+    "SCEN-BNS-019",
+    "SCEN-BNS-020",
+    "SCEN-BNS-021",
+    "SCEN-BNS-022",
+    "SCEN-BNS-023",
+    "SCEN-BNS-024",
+    "SCEN-BNS-025"
+  ],
+  "started_at": "2026-11-28T18:14:21.893622+00:00",
+  "experiment_settings": {
+    "direct": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "max_completion_tokens": 16384,
+      "temperature": 0
+    },
+    "direct_cot": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "max_completion_tokens": 16384,
+      "temperature": 0
+    },
+    "extraction": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "max_completion_tokens": 16384
+    },
+    "proofs": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "max_completion_tokens": 16384
+    }
+  },
+  "resumed_at": [
+    "2026-11-29T04:58:23.114772+00:00",
+    "2026-11-29T07:21:30.331209+00:00"
+  ]
+}

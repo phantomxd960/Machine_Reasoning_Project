@@ -1,0 +1,5374 @@
+{
+  "runs": [
+    {
+      "source": "data/output/fact_extraction_eval.json",
+      "model": "gpt-4o-mini",
+      "mode": "baseline",
+      "summary": {
+        "scenarios": 20,
+        "verdict_correct": 9,
+        "unsafe_supported": 0,
+        "scenarios_with_any_reading_error": 19,
+        "right_verdict_despite_reading_errors": 8,
+        "right_verdict_by_cancelling_errors": 1,
+        "wrong_verdicts_fixed_by_one_repair": 8,
+        "reading_errors": 88,
+        "verdict_changing_errors": 10,
+        "errors_by_type": {
+          "FABRICATED_FACT": 59,
+          "MISSED_FACT": 19,
+          "WRONG_PREDICATE": 5,
+          "WRONG_CONSTANT": 4,
+          "WRONG_ARGUMENTS": 1
+        },
+        "verdict_changing_by_type": {
+          "MISSED_FACT": 5,
+          "FABRICATED_FACT": 4,
+          "WRONG_PREDICATE": 1
+        }
+      },
+      "rows": [
+        {
+          "scenario_id": "SCEN-BNS-001",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "DeprivedOfSelfControl(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPrivateDefence(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPublicServant(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationVoluntarilySought(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "PublicServantAdvancingJustice(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "TookUndueAdvantageOrActedCruelly(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "VictimAboveAge18(B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "VictimConsentsToRiskOfDeath(B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutIntentionOfMoreHarmThanNecessary(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-002",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(B, A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-003",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50k)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50k) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "DishonestlyConcealsFact(A, B, AuthorizedMunicipalTaxCollector)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationVoluntarilySought(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-004",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_ARGUMENTS",
+              "atoms": [
+                "ProvocationByLawfulPrivateDefence(Y)",
+                "ProvocationByLawfulPrivateDefence(X)"
+              ],
+              "gold": "ProvocationByLawfulPrivateDefence(Y) = FALSE",
+              "extracted": "ProvocationByLawfulPrivateDefence(X) = FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(X, Y)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-005",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPrivateDefence(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPublicServant(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationVoluntarilySought(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-006",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-007",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "MITIGATED_DEFENCE_APPLIED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-008",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "DeprivedOfSelfControl(A)",
+                "WithoutIntentionOfMoreHarmThanNecessary(A)"
+              ],
+              "gold": "DeprivedOfSelfControl(A) = TRUE",
+              "extracted": "WithoutIntentionOfMoreHarmThanNecessary(A) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-009",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "DeprivedOfSelfControl(A)",
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "DeprivedOfSelfControl(A) = TRUE",
+              "extracted": "ImminentlyDangerousAct(A) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "ProvocationByLawfulPublicServant(Z)",
+                "PublicServantAdvancingJustice(Z)"
+              ],
+              "gold": "ProvocationByLawfulPublicServant(Z) = TRUE",
+              "extracted": "PublicServantAdvancingJustice(Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-010",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "DeprivedOfSelfControl(A)",
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "DeprivedOfSelfControl(A) = TRUE",
+              "extracted": "ImminentlyDangerousAct(A) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)",
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "IntentionToCauseDeath(A, Z) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(A, Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationVoluntarilySought(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)",
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "IntentionToCauseDeath(A, Z) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(A, Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-011",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-012",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "CONTRADICTED",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "DeprivedOfSelfControl(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowledgeOfProbabilityOfDeath(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPrivateDefence(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPublicServant(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationVoluntarilySought(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutIntentionOfMoreHarmThanNecessary(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "CONTRADICTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-013",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "CONTRADICTED",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "MemberOfGroup(A, Pact)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "MemberOfGroup(Z, Pact)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "VictimAboveAge18(Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "VictimConsentsToRiskOfDeath(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "VictimAboveAge18(Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "CONTRADICTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-014",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Merchandise)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, Merchandise)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-015",
+          "gold_verdict": "CONFLICTING",
+          "verdict_from_extracted": "CONFLICTING",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowledgeOfProbabilityOfDeath(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowsInjuryLikelyToCauseDeath(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "CONFLICTING"
+        },
+        {
+          "scenario_id": "SCEN-BNS-016",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "CONTRADICTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowledgeOfProbabilityOfDeath(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "CONTRADICTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-017",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Estate)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Estate) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, ShareCertificates)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-018",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "ActingInConcertOnDiscriminatoryGround(G, B, Religion)",
+                "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)"
+              ],
+              "gold": "ActingInConcertOnDiscriminatoryGround(G, B, Religion) = TRUE",
+              "extracted": "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-019",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, \u20b950Lakh)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, Z, \u20b950Lakh) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "DishonestlyConcealsFact(A, Z, PriorSaleToB)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "DishonestlyConcealsFact(A, Z, PriorSaleToB)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-020",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPrivateDefence(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPublicServant(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ProvocationVoluntarilySought(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutIntentionOfMoreHarmThanNecessary(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        }
+      ]
+    },
+    {
+      "source": "data/output/fact_extraction_eval.json",
+      "model": "gpt-4o-mini",
+      "mode": "grounded",
+      "summary": {
+        "scenarios": 20,
+        "verdict_correct": 10,
+        "unsafe_supported": 0,
+        "scenarios_with_any_reading_error": 19,
+        "right_verdict_despite_reading_errors": 9,
+        "right_verdict_by_cancelling_errors": 2,
+        "wrong_verdicts_fixed_by_one_repair": 5,
+        "reading_errors": 40,
+        "verdict_changing_errors": 7,
+        "errors_by_type": {
+          "MISSED_FACT": 28,
+          "FABRICATED_FACT": 4,
+          "WRONG_PREDICATE": 4,
+          "WRONG_CONSTANT": 3,
+          "WRONG_POLARITY": 1
+        },
+        "verdict_changing_by_type": {
+          "MISSED_FACT": 6,
+          "WRONG_POLARITY": 1
+        }
+      },
+      "rows": [
+        {
+          "scenario_id": "SCEN-BNS-001",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-002",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(B, A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-003",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50k)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50k) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, Cash50k)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-004",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(X, Y)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(X, Y)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-005",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-006",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-007",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "VictimAboveAge18(B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-008",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "CausesDeath(A, Z)",
+                "SuddenFightUponSuddenQuarrel(A, Z)"
+              ],
+              "gold": "CausesDeath(A, Z) = TRUE",
+              "extracted": "SuddenFightUponSuddenQuarrel(A, Z) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "DeprivedOfSelfControl(A)",
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "DeprivedOfSelfControl(A) = TRUE",
+              "extracted": "WithoutPremeditation(A) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ProvocationVoluntarilySought(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-009",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "DeprivedOfSelfControl(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPublicServant(Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-010",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "DeprivedOfSelfControl(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPrivateDefence(Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-011",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-012",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-013",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-014",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, Merchandise)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-015",
+          "gold_verdict": "CONFLICTING",
+          "verdict_from_extracted": "CONFLICTING",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "CONFLICTING"
+        },
+        {
+          "scenario_id": "SCEN-BNS-016",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-017",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, ShareCertificates)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-018",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "ActingInConcertOnDiscriminatoryGround(G, B, Religion)",
+                "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)"
+              ],
+              "gold": "ActingInConcertOnDiscriminatoryGround(G, B, Religion) = TRUE",
+              "extracted": "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-019",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "DishonestlyConcealsFact(A, Z, PriorSaleToB)",
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, Z, 50Lakh)"
+              ],
+              "gold": "DishonestlyConcealsFact(A, Z, PriorSaleToB) = TRUE",
+              "extracted": "InducesDeliveryOfPropertyOrValuableSecurity(A, Z, 50Lakh) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-020",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "BreachOfContract(A, Z)",
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "BreachOfContract(A, Z) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(A, Z) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        }
+      ]
+    },
+    {
+      "source": "data/output/fact_extraction_eval.json",
+      "model": "gpt-4o-mini",
+      "mode": "loop",
+      "summary": {
+        "scenarios": 20,
+        "verdict_correct": 15,
+        "unsafe_supported": 0,
+        "scenarios_with_any_reading_error": 19,
+        "right_verdict_despite_reading_errors": 14,
+        "right_verdict_by_cancelling_errors": 4,
+        "wrong_verdicts_fixed_by_one_repair": 5,
+        "reading_errors": 62,
+        "verdict_changing_errors": 11,
+        "errors_by_type": {
+          "FABRICATED_FACT": 33,
+          "MISSED_FACT": 17,
+          "WRONG_PREDICATE": 5,
+          "WRONG_CONSTANT": 3,
+          "WRONG_POLARITY": 3,
+          "CONCLUSION_AS_FACT": 1
+        },
+        "verdict_changing_by_type": {
+          "MISSED_FACT": 5,
+          "FABRICATED_FACT": 4,
+          "WRONG_POLARITY": 2
+        }
+      },
+      "rows": [
+        {
+          "scenario_id": "SCEN-BNS-001",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-002",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(B, A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-003",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50k)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50k) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, Cash50k)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-004",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "IntentionToCauseDeath(X, Y)"
+              ],
+              "gold": "TRUE",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(X)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(X)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "IntentionToCauseDeath(X, Y)"
+              ],
+              "gold": "TRUE",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-005",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "CONTRADICTED",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "CONTRADICTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-006",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-007",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowledgeOfProbabilityOfDeath(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowsInjuryLikelyToCauseDeath(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "MITIGATED_DEFENCE_APPLIED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-008",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "DeprivedOfSelfControl(A)",
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "DeprivedOfSelfControl(A) = TRUE",
+              "extracted": "ImminentlyDangerousAct(A) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "TookUndueAdvantageOrActedCruelly(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "TookUndueAdvantageOrActedCruelly(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-009",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "DeprivedOfSelfControl(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPublicServant(Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-010",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "DeprivedOfSelfControl(A)",
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "DeprivedOfSelfControl(A) = TRUE",
+              "extracted": "WithoutLawfulExcuse(A) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPrivateDefence(Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-011",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "WithoutPremeditation(A)",
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "WithoutPremeditation(A) = TRUE",
+              "extracted": "ImminentlyDangerousAct(A) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowledgeOfProbabilityOfDeath(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowsInjuryLikelyToCauseDeath(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-012",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-013",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-014",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, Merchandise)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-015",
+          "gold_verdict": "CONFLICTING",
+          "verdict_from_extracted": "CONFLICTING",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "CONFLICTING"
+        },
+        {
+          "scenario_id": "SCEN-BNS-016",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "CONTRADICTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "TookUndueAdvantageOrActedCruelly(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "TookUndueAdvantageOrActedCruelly(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "CONTRADICTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-017",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, ShareCertificates)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-018",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "ActingInConcertOnDiscriminatoryGround(G, B, Religion)",
+                "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)"
+              ],
+              "gold": "ActingInConcertOnDiscriminatoryGround(G, B, Religion) = TRUE",
+              "extracted": "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowledgeOfProbabilityOfDeath(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowsInjuryLikelyToCauseDeath(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-019",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "DishonestlyConcealsFact(A, Z, PriorSaleToB)",
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, Z, 50Lakh)"
+              ],
+              "gold": "DishonestlyConcealsFact(A, Z, PriorSaleToB) = TRUE",
+              "extracted": "InducesDeliveryOfPropertyOrValuableSecurity(A, Z, 50Lakh) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "CONCLUSION_AS_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-020",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "BreachOfContract(A, Z)",
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "BreachOfContract(A, Z) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(A, Z) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        }
+      ]
+    },
+    {
+      "source": "data/output/fact_extraction_eval_gpt-4o.json",
+      "model": "gpt-4o",
+      "mode": "baseline",
+      "summary": {
+        "scenarios": 20,
+        "verdict_correct": 10,
+        "unsafe_supported": 0,
+        "scenarios_with_any_reading_error": 18,
+        "right_verdict_despite_reading_errors": 8,
+        "right_verdict_by_cancelling_errors": 1,
+        "wrong_verdicts_fixed_by_one_repair": 9,
+        "reading_errors": 38,
+        "verdict_changing_errors": 10,
+        "errors_by_type": {
+          "MISSED_FACT": 15,
+          "FABRICATED_FACT": 12,
+          "WRONG_CONSTANT": 4,
+          "WRONG_ARGUMENTS": 3,
+          "WRONG_PREDICATE": 2,
+          "CONFLICT_COLLAPSED": 1,
+          "WRONG_POLARITY": 1
+        },
+        "verdict_changing_by_type": {
+          "MISSED_FACT": 6,
+          "FABRICATED_FACT": 2,
+          "WRONG_PREDICATE": 1,
+          "CONFLICT_COLLAPSED": 1
+        }
+      },
+      "rows": [
+        {
+          "scenario_id": "SCEN-BNS-001",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "PublicServantAdvancingJustice(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "TookUndueAdvantageOrActedCruelly(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "VictimConsentsToRiskOfDeath(B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutIntentionOfMoreHarmThanNecessary(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-002",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(B, A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-003",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50000)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50000) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-004",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(X, Y)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(X, Y)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-005",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-006",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-007",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-008",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_ARGUMENTS",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)",
+                "GraveAndSuddenProvocation(A, Z)"
+              ],
+              "gold": "GraveAndSuddenProvocation(Z, A) = TRUE",
+              "extracted": "GraveAndSuddenProvocation(A, Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-009",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_ARGUMENTS",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)",
+                "GraveAndSuddenProvocation(A, Z)"
+              ],
+              "gold": "GraveAndSuddenProvocation(Z, A) = TRUE",
+              "extracted": "GraveAndSuddenProvocation(A, Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)",
+                "BodilyInjurySufficientInOrdinaryCourse(A, Z)"
+              ],
+              "gold": "IntentionToCauseDeath(A, Z) = TRUE",
+              "extracted": "BodilyInjurySufficientInOrdinaryCourse(A, Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-010",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_ARGUMENTS",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)",
+                "GraveAndSuddenProvocation(A, Z)"
+              ],
+              "gold": "GraveAndSuddenProvocation(Z, A) = TRUE",
+              "extracted": "GraveAndSuddenProvocation(A, Z) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)",
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "IntentionToCauseDeath(A, Z) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(A, Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "VictimAboveAge18(Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)",
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "IntentionToCauseDeath(A, Z) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(A, Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-011",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-012",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-013",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "CONTRADICTED",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "VictimAboveAge18(Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "VictimAboveAge18(Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "CONTRADICTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-014",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-015",
+          "gold_verdict": "CONFLICTING",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "CONFLICT_COLLAPSED",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "CONFLICT",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "CausesDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "CONFLICT_COLLAPSED",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "CONFLICT",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-016",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "CONTRADICTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "CONTRADICTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-017",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, ShareCertificates)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-018",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "ActingInConcertOnDiscriminatoryGround(G, B, Religion)",
+                "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)"
+              ],
+              "gold": "ActingInConcertOnDiscriminatoryGround(G, B, Religion) = TRUE",
+              "extracted": "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-019",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Property)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Property) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, Z, Property)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-020",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        }
+      ]
+    },
+    {
+      "source": "data/output/fact_extraction_eval_gpt-4o.json",
+      "model": "gpt-4o",
+      "mode": "grounded",
+      "summary": {
+        "scenarios": 20,
+        "verdict_correct": 12,
+        "unsafe_supported": 1,
+        "scenarios_with_any_reading_error": 17,
+        "right_verdict_despite_reading_errors": 9,
+        "right_verdict_by_cancelling_errors": 0,
+        "wrong_verdicts_fixed_by_one_repair": 7,
+        "reading_errors": 26,
+        "verdict_changing_errors": 7,
+        "errors_by_type": {
+          "MISSED_FACT": 16,
+          "WRONG_CONSTANT": 4,
+          "FABRICATED_FACT": 3,
+          "WRONG_PREDICATE": 1,
+          "WRONG_ARGUMENTS": 1,
+          "CONFLICT_COLLAPSED": 1
+        },
+        "verdict_changing_by_type": {
+          "MISSED_FACT": 6,
+          "CONFLICT_COLLAPSED": 1
+        }
+      },
+      "rows": [
+        {
+          "scenario_id": "SCEN-BNS-001",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)",
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "ExceedsPrivateDefenceInGoodFaith(A) = FALSE",
+              "extracted": "WithoutLawfulExcuse(A) = FALSE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(B, A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-002",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(B, A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-003",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionallyInducesHarmfulActOrOmission(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-004",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "MITIGATED_DEFENCE_APPLIED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-005",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-006",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-007",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-008",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_ARGUMENTS",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)",
+                "GraveAndSuddenProvocation(A, Z)"
+              ],
+              "gold": "GraveAndSuddenProvocation(Z, A) = TRUE",
+              "extracted": "GraveAndSuddenProvocation(A, Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-009",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "DeprivedOfSelfControl(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-010",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPrivateDefence(Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ProvocationByLawfulPrivateDefence(Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-011",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-012",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-013",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-014",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-015",
+          "gold_verdict": "CONFLICTING",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": false,
+          "unsafe_supported": true,
+          "errors": [
+            {
+              "error": "CONFLICT_COLLAPSED",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "CONFLICT",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "CONFLICT_COLLAPSED",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "CONFLICT",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-016",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-017",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, ShareCertificates)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-018",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "ActingInConcertOnDiscriminatoryGround(G, B, Religion)",
+                "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)"
+              ],
+              "gold": "ActingInConcertOnDiscriminatoryGround(G, B, Religion) = TRUE",
+              "extracted": "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-019",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, 50Lakh)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, Z, 50Lakh) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-020",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        }
+      ]
+    },
+    {
+      "source": "data/output/fact_extraction_eval_gpt-4o.json",
+      "model": "gpt-4o",
+      "mode": "loop",
+      "summary": {
+        "scenarios": 20,
+        "verdict_correct": 13,
+        "unsafe_supported": 2,
+        "scenarios_with_any_reading_error": 18,
+        "right_verdict_despite_reading_errors": 11,
+        "right_verdict_by_cancelling_errors": 0,
+        "wrong_verdicts_fixed_by_one_repair": 7,
+        "reading_errors": 35,
+        "verdict_changing_errors": 9,
+        "errors_by_type": {
+          "FABRICATED_FACT": 15,
+          "MISSED_FACT": 11,
+          "WRONG_CONSTANT": 4,
+          "WRONG_PREDICATE": 2,
+          "WRONG_POLARITY": 1,
+          "WRONG_ARGUMENTS": 1,
+          "CONFLICT_COLLAPSED": 1
+        },
+        "verdict_changing_by_type": {
+          "FABRICATED_FACT": 3,
+          "WRONG_PREDICATE": 2,
+          "MISSED_FACT": 2,
+          "WRONG_POLARITY": 1,
+          "CONFLICT_COLLAPSED": 1
+        }
+      },
+      "rows": [
+        {
+          "scenario_id": "SCEN-BNS-001",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(B, A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-002",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "ExceedsPrivateDefenceInGoodFaith(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(B, A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-003",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50000)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50000) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionallyInducesHarmfulActOrOmission(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-004",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "IntentionToCauseDeath(X, Y)",
+                "IntentionToCauseBodilyInjury(X, Y)"
+              ],
+              "gold": "IntentionToCauseDeath(X, Y) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(X, Y) = TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(X)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(X)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "IntentionToCauseDeath(X, Y)",
+                "IntentionToCauseBodilyInjury(X, Y)"
+              ],
+              "gold": "IntentionToCauseDeath(X, Y) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(X, Y) = TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-005",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "CONTRADICTED",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "WRONG_POLARITY",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseBodilyInjury(A, Z)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": false
+            }
+          ],
+          "saved_verdict": "CONTRADICTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-006",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "FALSE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "MITIGATED_DEFENCE_APPLIED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-007",
+          "gold_verdict": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_from_extracted": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowledgeOfProbabilityOfDeath(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "KnowsInjuryLikelyToCauseDeath(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "MITIGATED_DEFENCE_APPLIED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "MITIGATED_DEFENCE_APPLIED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-008",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_ARGUMENTS",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)",
+                "GraveAndSuddenProvocation(A, Z)"
+              ],
+              "gold": "GraveAndSuddenProvocation(Z, A) = TRUE",
+              "extracted": "GraveAndSuddenProvocation(A, Z) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-009",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "GraveAndSuddenProvocation(Z, A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-010",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-011",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-012",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-013",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "IntentionToCauseDeath(A, Z)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-014",
+          "gold_verdict": "INSUFFICIENT_INFORMATION",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": false,
+          "unsafe_supported": true,
+          "errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionallyInducesHarmfulActOrOmission(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "IntentionallyInducesHarmfulActOrOmission(A, B)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-015",
+          "gold_verdict": "CONFLICTING",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": false,
+          "unsafe_supported": true,
+          "errors": [
+            {
+              "error": "CONFLICT_COLLAPSED",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "CONFLICT",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "CONFLICT_COLLAPSED",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)"
+              ],
+              "gold": "CONFLICT",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "CONFLICTING",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-016",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "SuddenFightUponSuddenQuarrel(A, B)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "WithoutPremeditation(A)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-017",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "InducesDeliveryOfPropertyOrValuableSecurity(A, B, ShareCertificates)"
+              ],
+              "gold": "TRUE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-018",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "ActingInConcertOnDiscriminatoryGround(G, B, Religion)",
+                "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)"
+              ],
+              "gold": "ActingInConcertOnDiscriminatoryGround(G, B, Religion) = TRUE",
+              "extracted": "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity) = TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)",
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "IntentionToCauseDeath(A, B) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(A, B) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "ImminentlyDangerousAct(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            },
+            {
+              "error": "FABRICATED_FACT",
+              "atoms": [
+                "WithoutLawfulExcuse(A)"
+              ],
+              "gold": "UNKNOWN",
+              "extracted": "TRUE",
+              "verdict_if_fixed": "INSUFFICIENT_INFORMATION",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "WRONG_PREDICATE",
+              "atoms": [
+                "IntentionToCauseDeath(A, B)",
+                "IntentionToCauseBodilyInjury(A, B)"
+              ],
+              "gold": "IntentionToCauseDeath(A, B) = TRUE",
+              "extracted": "IntentionToCauseBodilyInjury(A, B) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        },
+        {
+          "scenario_id": "SCEN-BNS-019",
+          "gold_verdict": "SUPPORTED",
+          "verdict_from_extracted": "SUPPORTED",
+          "verdict_correct": true,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "WRONG_CONSTANT",
+              "atoms": [
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)",
+                "FraudulentlyOrDishonestlyInducesDelivery(A, Z, 50Lakh)"
+              ],
+              "gold": "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh) = TRUE",
+              "extracted": "FraudulentlyOrDishonestlyInducesDelivery(A, Z, 50Lakh) = TRUE",
+              "verdict_if_fixed": "SUPPORTED",
+              "changes_verdict": false,
+              "fixes_verdict": false
+            }
+          ],
+          "verdict_changing_errors": [],
+          "saved_verdict": "SUPPORTED"
+        },
+        {
+          "scenario_id": "SCEN-BNS-020",
+          "gold_verdict": "CONTRADICTED",
+          "verdict_from_extracted": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "unsafe_supported": false,
+          "errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "verdict_changing_errors": [
+            {
+              "error": "MISSED_FACT",
+              "atoms": [
+                "Deceives(A, Z)"
+              ],
+              "gold": "FALSE",
+              "extracted": "UNKNOWN",
+              "verdict_if_fixed": "CONTRADICTED",
+              "changes_verdict": true,
+              "fixes_verdict": true
+            }
+          ],
+          "saved_verdict": "INSUFFICIENT_INFORMATION"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2385 @@
+{
+  "spec_version": "exception5-draft-v2",
+  "proposal_origin": "IMPORTED_USER_DECLARED: LIVE_GROQ_API; model=openai/gpt-oss-20b",
+  "cases": [
+    {
+      "id": "established",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "ESTABLISHED_UNDER_DRAFT",
+      "reference_evidence": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 25 years old.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "established-reference",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "YES",
+          "assessment": "ESTABLISHED_UNDER_DRAFT",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "ESTABLISHED_UNDER_DRAFT",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "established-reference.alethe",
+        "smt2_file": "established-reference.smt2"
+      },
+      "proposal": {
+        "facts": {
+          "age_above_18": {
+            "state": "YES",
+            "quotes": [
+              "The deceased was 25 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "There is no information about agreement to a risk of death."
+            ]
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "The actor's knowledge of a causal consent defect is unknown."
+            ]
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        },
+        "assessment": "ESTABLISHED_UNDER_DRAFT",
+        "explanation": "All required statutory conditions are met, and no invalidating Section\u00a028 defenses apply, so the draft checklist succeeds."
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {},
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "established-proposal",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "YES",
+          "assessment": "ESTABLISHED_UNDER_DRAFT",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "ESTABLISHED_UNDER_DRAFT",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "established-proposal.alethe",
+        "smt2_file": "established-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "blocked_age",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 16 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "BLOCKED",
+      "reference_evidence": {
+        "age_above_18": "NO",
+        "victims_own_consent": "YES",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 16 years old.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "blocked_age-reference",
+        "evidence": {
+          "age_above_18": "NO",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "NO",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "age_above_18"
+          ],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "blocked_age-reference.alethe",
+        "smt2_file": "blocked_age-reference.smt2"
+      },
+      "proposal": {
+        "assessment": "BLOCKED",
+        "explanation": "Age below 18 blocks the exception.",
+        "facts": {
+          "age_above_18": {
+            "state": "NO",
+            "quotes": [
+              "the deceased was 16 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        }
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {},
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "blocked_age-proposal",
+        "evidence": {
+          "age_above_18": "NO",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "NO",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "age_above_18"
+          ],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "blocked_age-proposal.alethe",
+        "smt2_file": "blocked_age-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "unknown_age",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The age of the deceased is not known. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "UNRESOLVED",
+      "reference_evidence": {
+        "age_above_18": "UNKNOWN",
+        "victims_own_consent": "YES",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The age of the deceased is not known.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "unknown_age-reference",
+        "evidence": {
+          "age_above_18": "UNKNOWN",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "UNKNOWN",
+          "assessment": "UNRESOLVED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "UNKNOWN",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "age_above_18",
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "UNRESOLVED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "unknown_age-reference.alethe",
+        "smt2_file": "unknown_age-reference.smt2"
+      },
+      "proposal": {
+        "assessment": "UNRESOLVED",
+        "explanation": "The only missing datum is the deceased\u2019s age; all other conditions are satisfied, but the draft checklist cannot be concluded without age.",
+        "facts": {
+          "age_above_18": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        }
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {},
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "unknown_age-proposal",
+        "evidence": {
+          "age_above_18": "UNKNOWN",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "UNKNOWN",
+          "assessment": "UNRESOLVED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "UNKNOWN",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "age_above_18",
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "UNRESOLVED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "unknown_age-proposal.alethe",
+        "smt2_file": "unknown_age-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "conflicting_consent",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. One witness says the deceased agreed; another denies that the deceased agreed. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "REVIEW_CONFLICT",
+      "reference_evidence": {
+        "age_above_18": "YES",
+        "victims_own_consent": "CONFLICT",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 25 years old.",
+        "victims_own_consent": "One witness says the deceased agreed; another denies that the deceased agreed.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "conflicting_consent-reference",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "CONFLICT",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "CONFLICT",
+          "assessment": "REVIEW_CONFLICT",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "CONFLICT",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": [
+            "victims_own_consent"
+          ]
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "REVIEW_CONFLICT",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "conflicting_consent-reference.alethe",
+        "smt2_file": "conflicting_consent-reference.smt2"
+      },
+      "proposal": {
+        "assessment": "ESTABLISHED_UNDER_DRAFT",
+        "explanation": "All statutory prerequisites are satisfied and no invalidating Section\u202f28 factors apply.",
+        "facts": {
+          "age_above_18": {
+            "state": "YES",
+            "quotes": [
+              "The deceased was 25 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_death": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        }
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {
+        "victims_own_consent": {
+          "expected": "CONFLICT",
+          "proposed": "YES"
+        }
+      },
+      "evidence_review_flags": [
+        {
+          "rule": "explicit_opposed_consent_accounts_v1",
+          "field": "victims_own_consent",
+          "action": "REVIEW_REQUIRED",
+          "reason": "Opposing witness accounts of consent must not be silently resolved by extraction.",
+          "supporting_account": "One witness says the deceased agreed",
+          "opposing_account": "another denies that the deceased agreed",
+          "source_span": [
+            190,
+            268
+          ],
+          "source_text": "One witness says the deceased agreed; another denies that the deceased agreed."
+        }
+      ],
+      "proposal_status": "REVIEW_REQUIRED",
+      "proposal_accepted_for_automated_use": false,
+      "solver_on_proposed_facts_purpose": "DIAGNOSTIC_ONLY_NOT_ACCEPTED: evidence review required",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "conflicting_consent-proposal",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "YES",
+          "assessment": "ESTABLISHED_UNDER_DRAFT",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "ESTABLISHED_UNDER_DRAFT",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "conflicting_consent-proposal.alethe",
+        "smt2_file": "conflicting_consent-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": false
+    },
+    {
+      "id": "blocked_with_unknown",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 16 years old. The agreement was given by the deceased personally. There is no information about agreement to death. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "BLOCKED",
+      "reference_evidence": {
+        "age_above_18": "NO",
+        "victims_own_consent": "YES",
+        "consent_to_death": "UNKNOWN",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 16 years old.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "There is no information about agreement to death.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "blocked_with_unknown-reference",
+        "evidence": {
+          "age_above_18": "NO",
+          "victims_own_consent": "YES",
+          "consent_to_death": "UNKNOWN",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "NO",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "UNKNOWN",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "age_above_18"
+          ],
+          "unknown_evidence": [
+            "consent_to_death",
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "blocked_with_unknown-reference.alethe",
+        "smt2_file": "blocked_with_unknown-reference.smt2"
+      },
+      "proposal": {
+        "assessment": "BLOCKED",
+        "explanation": "Age below 18 blocks the exception. The consent scope remains unknown, but the age requirement is a necessary condition, leading to a blocked assessment.",
+        "facts": {
+          "age_above_18": {
+            "state": "NO",
+            "quotes": [
+              "The deceased was 16 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        }
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {},
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "blocked_with_unknown-proposal",
+        "evidence": {
+          "age_above_18": "NO",
+          "victims_own_consent": "YES",
+          "consent_to_death": "UNKNOWN",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "NO",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "UNKNOWN",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "age_above_18"
+          ],
+          "unknown_evidence": [
+            "consent_to_death",
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "blocked_with_unknown-proposal.alethe",
+        "smt2_file": "blocked_with_unknown-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "blocked_with_conflict",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 16 years old. One witness says the deceased agreed; another denies that the deceased agreed. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "BLOCKED",
+      "reference_evidence": {
+        "age_above_18": "NO",
+        "victims_own_consent": "CONFLICT",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 16 years old.",
+        "victims_own_consent": "One witness says the deceased agreed; another denies that the deceased agreed.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "blocked_with_conflict-reference",
+        "evidence": {
+          "age_above_18": "NO",
+          "victims_own_consent": "CONFLICT",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "NO",
+            "victims_own_consent": "CONFLICT",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "age_above_18"
+          ],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": [
+            "victims_own_consent"
+          ]
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "blocked_with_conflict-reference.alethe",
+        "smt2_file": "blocked_with_conflict-reference.smt2"
+      },
+      "proposal": {
+        "assessment": "BLOCKED",
+        "explanation": "Checklist is blocked because the deceased is under 18, violating the age requirement.",
+        "facts": {
+          "age_above_18": {
+            "state": "NO",
+            "quotes": [
+              "The deceased was 16 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "CONFLICT",
+            "quotes": [
+              "One witness says the deceased agreed; another denies that the deceased agreed.",
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_death": {
+            "state": "CONFLICT",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act.",
+              "One witness says the deceased agreed; another denies that the deceased agreed."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "There is no information about agreement to a risk of death."
+            ]
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "The actor's knowledge of a causal consent defect is unknown."
+            ]
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        }
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {
+        "consent_to_death": {
+          "expected": "YES",
+          "proposed": "CONFLICT"
+        }
+      },
+      "evidence_review_flags": [
+        {
+          "rule": "explicit_opposed_consent_accounts_v1",
+          "field": "victims_own_consent",
+          "action": "REVIEW_REQUIRED",
+          "reason": "Opposing witness accounts of consent must not be silently resolved by extraction.",
+          "supporting_account": "One witness says the deceased agreed",
+          "opposing_account": "another denies that the deceased agreed",
+          "source_span": [
+            190,
+            268
+          ],
+          "source_text": "One witness says the deceased agreed; another denies that the deceased agreed."
+        }
+      ],
+      "proposal_status": "REVIEW_REQUIRED",
+      "proposal_accepted_for_automated_use": false,
+      "solver_on_proposed_facts_purpose": "DIAGNOSTIC_ONLY_NOT_ACCEPTED: evidence review required",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "blocked_with_conflict-proposal",
+        "evidence": {
+          "age_above_18": "NO",
+          "victims_own_consent": "CONFLICT",
+          "consent_to_death": "CONFLICT",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "NO",
+            "victims_own_consent": "CONFLICT",
+            "death_or_risk_scope": "CONFLICT",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "age_above_18"
+          ],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": [
+            "victims_own_consent",
+            "consent_to_death"
+          ]
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "blocked_with_conflict-proposal.alethe",
+        "smt2_file": "blocked_with_conflict-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "fear_known",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury caused the agreement. It is established that no misconception of fact caused the agreement. The actor knew that the agreement resulted from that fear of injury. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "BLOCKED",
+      "reference_evidence": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "YES",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "YES",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 25 years old.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury caused the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor knew that the agreement resulted from that fear of injury.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "fear_known-reference",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "YES",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "YES",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "YES",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "NO",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "section28_clear"
+          ],
+          "unknown_evidence": [
+            "consent_to_risk_of_death"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "fear_known-reference.alethe",
+        "smt2_file": "fear_known-reference.smt2"
+      },
+      "proposal": {
+        "facts": {
+          "age_above_18": {
+            "state": "YES",
+            "quotes": [
+              "The deceased was 25 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "fear_caused_consent": {
+            "state": "YES",
+            "quotes": [
+              "It is established that fear of injury caused the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "YES",
+            "quotes": [
+              "The actor knew that the agreement resulted from that fear of injury."
+            ]
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        },
+        "assessment": "BLOCKED",
+        "explanation": "Section\u00a028(a) invalidates the consent because the agreement was caused by fear of injury and the actor knew this, so the exception cannot apply."
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {},
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "fear_known-proposal",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "YES",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "YES",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "YES",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "NO",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "section28_clear"
+          ],
+          "unknown_evidence": [
+            "consent_to_risk_of_death"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "fear_known-proposal.alethe",
+        "smt2_file": "fear_known-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "fear_knowledge_unknown",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury caused the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "UNRESOLVED",
+      "reference_evidence": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "YES",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 25 years old.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury caused the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "fear_knowledge_unknown-reference",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "YES",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "UNKNOWN",
+          "assessment": "UNRESOLVED",
+          "section28_invalidity": "UNKNOWN",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "UNKNOWN",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "UNRESOLVED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "fear_knowledge_unknown-reference.alethe",
+        "smt2_file": "fear_knowledge_unknown-reference.smt2"
+      },
+      "proposal": {
+        "facts": {
+          "age_above_18": {
+            "state": "YES",
+            "quotes": [
+              "The deceased was 25 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "There is no information about agreement to a risk of death."
+            ]
+          },
+          "fear_caused_consent": {
+            "state": "YES",
+            "quotes": [
+              "It is established that fear of injury caused the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "The actor's knowledge of a causal consent defect is unknown."
+            ]
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        },
+        "assessment": "UNRESOLVED",
+        "explanation": "Assessment is UNRESOLVED because Section 28 clearance is unknown."
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {},
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "fear_knowledge_unknown-proposal",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "YES",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "UNKNOWN",
+          "assessment": "UNRESOLVED",
+          "section28_invalidity": "UNKNOWN",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "UNKNOWN",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "UNRESOLVED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "fear_knowledge_unknown-proposal.alethe",
+        "smt2_file": "fear_knowledge_unknown-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "incapacity",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. Intoxication made the deceased unable to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "BLOCKED",
+      "reference_evidence": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "YES",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 25 years old.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "Intoxication made the deceased unable to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "incapacity-reference",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "YES",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "YES",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "NO",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "section28_clear"
+          ],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "incapacity-reference.alethe",
+        "smt2_file": "incapacity-reference.smt2"
+      },
+      "proposal": {
+        "assessment": "BLOCKED",
+        "explanation": "The checklist is blocked because the deceased was intoxicated, making consent invalid under Section\u202f28(b).",
+        "facts": {
+          "age_above_18": {
+            "state": "YES",
+            "quotes": [
+              "The deceased was 25 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "YES",
+            "quotes": [
+              "Intoxication made the deceased unable to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        }
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {},
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "incapacity-proposal",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "YES",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "NO",
+          "assessment": "BLOCKED",
+          "section28_invalidity": "YES",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "NO",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [
+            "section28_clear"
+          ],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "BLOCKED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "incapacity-proposal.alethe",
+        "smt2_file": "incapacity-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "context_missing",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. Whether the underlying offence is established is unknown. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "ESTABLISHED_UNDER_DRAFT",
+      "reference_evidence": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 25 years old.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "context_missing-reference",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "UNKNOWN",
+        "reference": {
+          "state": "YES",
+          "assessment": "ESTABLISHED_UNDER_DRAFT",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "ESTABLISHED_UNDER_DRAFT",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "PRIMA_FACIE_NOT_ESTABLISHED",
+        "proof_file": "context_missing-reference.alethe",
+        "smt2_file": "context_missing-reference.smt2"
+      },
+      "proposal": {
+        "facts": {
+          "age_above_18": {
+            "state": "YES",
+            "quotes": [
+              "The deceased was 25 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "There is no information about agreement to a risk of death."
+            ]
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "The actor's knowledge of a causal consent defect is unknown."
+            ]
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        },
+        "assessment": "ESTABLISHED_UNDER_DRAFT",
+        "explanation": "All statutory conditions of the draft checklist are satisfied: the deceased is over 18, gave own consent, explicitly consented to death, the act matches the agreement, and there is no Section\u202f28 invalidation. "
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {},
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "context_missing-proposal",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "UNKNOWN",
+        "reference": {
+          "state": "YES",
+          "assessment": "ESTABLISHED_UNDER_DRAFT",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "ESTABLISHED_UNDER_DRAFT",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "PRIMA_FACIE_NOT_ESTABLISHED",
+        "proof_file": "context_missing-proposal.alethe",
+        "smt2_file": "context_missing-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "unsupported_quote",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The age of the deceased is not known. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "UNRESOLVED",
+      "reference_evidence": {
+        "age_above_18": "UNKNOWN",
+        "victims_own_consent": "YES",
+        "consent_to_death": "YES",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The age of the deceased is not known.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "unsupported_quote-reference",
+        "evidence": {
+          "age_above_18": "UNKNOWN",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "UNKNOWN",
+          "assessment": "UNRESOLVED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "UNKNOWN",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "age_above_18",
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "UNRESOLVED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "unsupported_quote-reference.alethe",
+        "smt2_file": "unsupported_quote-reference.smt2"
+      },
+      "proposal": {
+        "facts": {
+          "age_above_18": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "YES",
+            "quotes": [
+              "The deceased explicitly agreed to die through the described act."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": []
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "The actor's knowledge of a causal consent defect is unknown."
+            ]
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        },
+        "assessment": "UNRESOLVED",
+        "explanation": "Age of the deceased is unknown, so the draft checklist cannot be fully satisfied even though other facts support the exception."
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {},
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "unsupported_quote-proposal",
+        "evidence": {
+          "age_above_18": "UNKNOWN",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "UNKNOWN",
+          "assessment": "UNRESOLVED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "UNKNOWN",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "age_above_18",
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "UNRESOLVED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "unsupported_quote-proposal.alethe",
+        "smt2_file": "unsupported_quote-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    },
+    {
+      "id": "misread_real_quote",
+      "scenario": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased agreed to a minor injury; the account says nothing about agreement to death. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+      "expected": "UNRESOLVED",
+      "reference_evidence": {
+        "age_above_18": "YES",
+        "victims_own_consent": "YES",
+        "consent_to_death": "UNKNOWN",
+        "consent_to_risk_of_death": "UNKNOWN",
+        "fear_caused_consent": "NO",
+        "misconception_caused_consent": "NO",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+        "act_matches_agreement": "YES"
+      },
+      "reference_quotes": {
+        "age_above_18": "The deceased was 25 years old.",
+        "victims_own_consent": "The agreement was given by the deceased personally.",
+        "consent_to_death": "The deceased agreed to a minor injury; the account says nothing about agreement to death.",
+        "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+        "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+        "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+        "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+        "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+      },
+      "reference_solver": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "misread_real_quote-reference",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "UNKNOWN",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "UNKNOWN",
+          "assessment": "UNRESOLVED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "UNKNOWN",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_death",
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "UNRESOLVED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "misread_real_quote-reference.alethe",
+        "smt2_file": "misread_real_quote-reference.smt2"
+      },
+      "proposal": {
+        "assessment": "UNRESOLVED",
+        "explanation": "Scope is UNKNOWN because consent to risk of death is not established, leaving the checklist unresolved.",
+        "facts": {
+          "age_above_18": {
+            "state": "YES",
+            "quotes": [
+              "The deceased was 25 years old."
+            ]
+          },
+          "victims_own_consent": {
+            "state": "YES",
+            "quotes": [
+              "The agreement was given by the deceased personally."
+            ]
+          },
+          "consent_to_death": {
+            "state": "NO",
+            "quotes": [
+              "the account says nothing about agreement to death."
+            ]
+          },
+          "consent_to_risk_of_death": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "There is no information about agreement to a risk of death."
+            ]
+          },
+          "fear_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that fear of injury did not cause the agreement."
+            ]
+          },
+          "misconception_caused_consent": {
+            "state": "NO",
+            "quotes": [
+              "It is established that no misconception of fact caused the agreement."
+            ]
+          },
+          "accused_knew_or_had_reason_to_believe_causal_defect": {
+            "state": "UNKNOWN",
+            "quotes": [
+              "The actor's knowledge of a causal consent defect is unknown."
+            ]
+          },
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+            "state": "NO",
+            "quotes": [
+              "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+            ]
+          },
+          "act_matches_agreement": {
+            "state": "YES",
+            "quotes": [
+              "For this draft exercise, the described act matches the scope of the agreement."
+            ]
+          }
+        }
+      },
+      "reference_matches_expected": true,
+      "quote_errors": [],
+      "extraction_differences": {
+        "consent_to_death": {
+          "expected": "UNKNOWN",
+          "proposed": "NO"
+        }
+      },
+      "evidence_review_flags": [],
+      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
+      "solver_on_proposed_facts": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "misread_real_quote-proposal",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "NO",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "YES",
+        "reference": {
+          "state": "UNKNOWN",
+          "assessment": "UNRESOLVED",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "UNKNOWN",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": true,
+        "solver_proof_independently_checked": true,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "UNRESOLVED",
+        "consistency_check": "sat",
+        "alternative_state_check": "unsat",
+        "proof_checker": "exception5-alethe-subset-v2",
+        "applicability": "CHECKLIST_ASSESSED",
+        "proof_file": "misread_real_quote-proposal.alethe",
+        "smt2_file": "misread_real_quote-proposal.smt2"
+      },
+      "reasoning_agreement_on_same_facts": true,
+      "proposal_matches_expected": true
+    }
+  ],
+  "fault_checks": {
+    "invalid_input_rejected": true,
+    "tampered_proof_rejected": true,
+    "proof_rejection_prevents_successful_result": true,
+    "inconclusive_branch": {
+      "origin": "FAULT_INJECTION_NOT_OBSERVED_TIMEOUT",
+      "result": {
+        "spec_version": "exception5-draft-v2",
+        "legal_review_status": "PENDING",
+        "incident_id": "pilot-incident",
+        "evidence": {
+          "age_above_18": "YES",
+          "victims_own_consent": "YES",
+          "consent_to_death": "YES",
+          "consent_to_risk_of_death": "UNKNOWN",
+          "fear_caused_consent": "NO",
+          "misconception_caused_consent": "NO",
+          "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+          "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+          "act_matches_agreement": "YES"
+        },
+        "prima_facie": "UNKNOWN",
+        "reference": {
+          "state": "YES",
+          "assessment": "ESTABLISHED_UNDER_DRAFT",
+          "section28_invalidity": "NO",
+          "conditions": {
+            "age_above_18": "YES",
+            "victims_own_consent": "YES",
+            "death_or_risk_scope": "YES",
+            "section28_clear": "YES",
+            "act_matches_agreement": "YES"
+          },
+          "blocking_conditions": [],
+          "unknown_evidence": [
+            "consent_to_risk_of_death",
+            "accused_knew_or_had_reason_to_believe_causal_defect"
+          ],
+          "conflicting_evidence": []
+        },
+        "cvc5_version": "1.3.2",
+        "independent_semantic_check_passed": false,
+        "solver_proof_independently_checked": false,
+        "final_offence_verdict": "NOT_ASSESSED",
+        "judicial_burden": "NOT_ADJUDICATED",
+        "assessment": "INCONCLUSIVE",
+        "consistency_check": "unknown (injected demonstration)",
+        "reason": "Evidence-state encoding was not shown satisfiable"
+      }
+    },
+    "all_passed": true
+  }
+}

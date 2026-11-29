@@ -1,0 +1,3383 @@
+{
+  "SCEN-BNS-001": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "id": "s7",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s9",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s10",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s11",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s13",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception5Consent(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s6",
+          "s8",
+          "s10",
+          "s12",
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "Murder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s15"
+        ]
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-002": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseBodilyInjury(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "KnowsInjuryLikelyToCauseDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s4",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-B"
+        ],
+        "uses": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "s5",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "id": "s8",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s12",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s13",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s12"
+        ]
+      },
+      {
+        "id": "s14",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s15",
+        "claim": "Exception5Consent(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s7",
+          "s9",
+          "s11",
+          "s13",
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "claim": "Murder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s4",
+          "s16"
+        ]
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-004": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(X, Y)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(X, Y)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(X, Y)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(Y, X)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeprivedOfSelfControl(X)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "ProvocationVoluntarilySought(X)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "ProvocationByLawfulPublicServant(Y)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "ProvocationByLawfulPrivateDefence(Y)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "Exception1GraveSuddenProvocation(X, Y)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-1"
+        ],
+        "uses": [
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(X)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "Exception2PrivateDefence(X, Y)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s12",
+        "claim": "PublicServantAdvancingJustice(X)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s13",
+        "claim": "Exception3PublicServant(X, Y)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s12"
+        ]
+      },
+      {
+        "id": "s14",
+        "claim": "SuddenFightUponSuddenQuarrel(X, Y)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s15",
+        "claim": "Exception4SuddenFight(X, Y)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "VictimConsentsToRiskOfDeath(Y)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s17",
+        "claim": "Exception5Consent(X, Y)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "claim": "ExceptedFromMurder(X, Y)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1"
+        ],
+        "uses": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "Murder(X, Y)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s18"
+        ]
+      },
+      {
+        "id": "s20",
+        "claim": "CulpableHomicideNotAmountingToMurder(X, Y)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-MITIGATED"
+        ],
+        "uses": [
+          "s3",
+          "s18"
+        ]
+      }
+    ],
+    "verdict": "MITIGATED_DEFENCE_APPLIED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-005": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(Z, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "Exception1GraveSuddenProvocation(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "id": "s7",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "WithoutPremeditation(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "WithoutIntentionOfMoreHarmThanNecessary(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s10",
+        "claim": "Exception2PrivateDefence(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-2"
+        ],
+        "uses": [
+          "s7",
+          "s8",
+          "s9"
+        ]
+      },
+      {
+        "id": "s11",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "Exception3PublicServant(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s13",
+        "claim": "SuddenFightUponSuddenQuarrel(A, Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception4SuddenFight(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "VictimConsentsToRiskOfDeath(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s16",
+        "claim": "Exception5Consent(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "claim": "ExceptedFromMurder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-2"
+        ],
+        "uses": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s18",
+        "claim": "Murder(A, Z)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s17"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "CulpableHomicideNotAmountingToMurder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-MITIGATED"
+        ],
+        "uses": [
+          "s3",
+          "s17"
+        ]
+      }
+    ],
+    "verdict": "MITIGATED_DEFENCE_APPLIED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-006": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseBodilyInjury(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s4",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-C"
+        ],
+        "uses": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "s5",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "id": "s8",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s12",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s13",
+        "claim": "WithoutPremeditation(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "TookUndueAdvantageOrActedCruelly(A)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s15",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-4"
+        ],
+        "uses": [
+          "s12",
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s17",
+        "claim": "Exception5Consent(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-4"
+        ],
+        "uses": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "Murder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s4",
+          "s18"
+        ]
+      },
+      {
+        "id": "s20",
+        "claim": "CulpableHomicideNotAmountingToMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-MITIGATED"
+        ],
+        "uses": [
+          "s4",
+          "s18"
+        ]
+      }
+    ],
+    "verdict": "MITIGATED_DEFENCE_APPLIED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-007": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "id": "s7",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s9",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s10",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s11",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s13",
+        "claim": "VictimAboveAge18(B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s15",
+        "claim": "Exception5Consent(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-5"
+        ],
+        "uses": [
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "claim": "Murder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "claim": "CulpableHomicideNotAmountingToMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-MITIGATED"
+        ],
+        "uses": [
+          "s3",
+          "s16"
+        ]
+      }
+    ],
+    "verdict": "MITIGATED_DEFENCE_APPLIED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-008": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(Z, A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeprivedOfSelfControl(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "ProvocationVoluntarilySought(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "ProvocationByLawfulPublicServant(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "ProvocationByLawfulPrivateDefence(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "Exception1GraveSuddenProvocation(A, Z)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-1"
+        ],
+        "uses": [
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "Exception2PrivateDefence(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s12",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s13",
+        "claim": "Exception3PublicServant(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s12"
+        ]
+      },
+      {
+        "id": "s14",
+        "claim": "SuddenFightUponSuddenQuarrel(A, Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s15",
+        "claim": "Exception4SuddenFight(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "VictimConsentsToRiskOfDeath(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s17",
+        "claim": "Exception5Consent(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "claim": "ExceptedFromMurder(A, Z)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s9",
+          "s11",
+          "s13",
+          "s15",
+          "s17"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "Murder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s18"
+        ]
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-009": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(Z, A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeprivedOfSelfControl(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "ProvocationVoluntarilySought(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "ProvocationByLawfulPublicServant(Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "ProvocationByLawfulPrivateDefence(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "Exception1GraveSuddenProvocation(A, Z)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-1"
+        ],
+        "uses": [
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "Exception2PrivateDefence(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s12",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s13",
+        "claim": "Exception3PublicServant(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s12"
+        ]
+      },
+      {
+        "id": "s14",
+        "claim": "SuddenFightUponSuddenQuarrel(A, Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s15",
+        "claim": "Exception4SuddenFight(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "VictimConsentsToRiskOfDeath(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s17",
+        "claim": "Exception5Consent(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "claim": "ExceptedFromMurder(A, Z)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s9",
+          "s11",
+          "s13",
+          "s15",
+          "s17"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "Murder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s18"
+        ]
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-010": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(Z, A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeprivedOfSelfControl(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "ProvocationVoluntarilySought(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "ProvocationByLawfulPublicServant(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "ProvocationByLawfulPrivateDefence(Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "Exception1GraveSuddenProvocation(A, Z)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-1"
+        ],
+        "uses": [
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "Exception2PrivateDefence(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s12",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s13",
+        "claim": "Exception3PublicServant(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s12"
+        ]
+      },
+      {
+        "id": "s14",
+        "claim": "SuddenFightUponSuddenQuarrel(A, Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s15",
+        "claim": "Exception4SuddenFight(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "VictimConsentsToRiskOfDeath(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s17",
+        "claim": "Exception5Consent(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "claim": "ExceptedFromMurder(A, Z)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s9",
+          "s11",
+          "s13",
+          "s15",
+          "s17"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "Murder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s18"
+        ]
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-011": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "id": "s7",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s9",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s10",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s11",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "WithoutPremeditation(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s13",
+        "claim": "TookUndueAdvantageOrActedCruelly(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-4"
+        ],
+        "uses": [
+          "s11",
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s16",
+        "claim": "Exception5Consent(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s6",
+          "s8",
+          "s10",
+          "s14",
+          "s16"
+        ]
+      },
+      {
+        "id": "s18",
+        "claim": "Murder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s17"
+        ]
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-012": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "IntentionToCauseBodilyInjury(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s4",
+        "claim": "KnowsInjuryLikelyToCauseDeath(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "ImminentlyDangerousAct(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "KnowledgeOfProbabilityOfDeath(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "WithoutLawfulExcuse(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "UNKNOWN",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A",
+          "RULE-BNS-101-CL-B",
+          "RULE-BNS-101-CL-C",
+          "RULE-BNS-101-CL-D"
+        ],
+        "uses": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s10",
+          "s11"
+        ]
+      },
+      {
+        "id": "s13",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s16",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s18",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s17"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s20",
+        "claim": "Exception5Consent(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s19"
+        ]
+      },
+      {
+        "id": "s21",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s12",
+          "s14",
+          "s16",
+          "s18",
+          "s20"
+        ]
+      },
+      {
+        "id": "s22",
+        "claim": "Murder(A, B)",
+        "value": "UNKNOWN",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s9",
+          "s21"
+        ]
+      }
+    ],
+    "verdict": "INSUFFICIENT_INFORMATION",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-013": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "VictimAboveAge18(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "VictimConsentsToRiskOfDeath(Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "Exception5Consent(A, Z)",
+        "value": "UNKNOWN",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-5"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "verdict": "INSUFFICIENT_INFORMATION",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-015": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, B)",
+        "value": "CONFLICT",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "IntentionToCauseBodilyInjury(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s4",
+        "claim": "KnowsInjuryLikelyToCauseDeath(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "ImminentlyDangerousAct(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "KnowledgeOfProbabilityOfDeath(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "WithoutLawfulExcuse(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "CONFLICT",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A",
+          "RULE-BNS-101-CL-B",
+          "RULE-BNS-101-CL-C",
+          "RULE-BNS-101-CL-D"
+        ],
+        "uses": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s10",
+          "s11"
+        ]
+      },
+      {
+        "id": "s13",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s16",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s18",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s17"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s20",
+        "claim": "Exception5Consent(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s19"
+        ]
+      },
+      {
+        "id": "s21",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s12",
+          "s14",
+          "s16",
+          "s18",
+          "s20"
+        ]
+      },
+      {
+        "id": "s22",
+        "claim": "Murder(A, B)",
+        "value": "CONFLICT",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s9",
+          "s21"
+        ]
+      }
+    ],
+    "verdict": "CONFLICTING",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-016": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "WithoutPremeditation(A)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "TookUndueAdvantageOrActedCruelly(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s4",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-4"
+        ],
+        "uses": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "verdict": "CONTRADICTED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-018": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "id": "s7",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s9",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s10",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s11",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s13",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception5Consent(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s6",
+          "s8",
+          "s10",
+          "s12",
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "Murder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s15"
+        ]
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-021": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseBodilyInjury(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s4",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-C"
+        ],
+        "uses": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "s5",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "id": "s8",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "ExceedsLegalPowers(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "GoodFaithBeliefLawfulAndNecessary(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s13",
+        "claim": "WithoutIllWill(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-3"
+        ],
+        "uses": [
+          "s10",
+          "s11",
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s16",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s18",
+        "claim": "Exception5Consent(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s17"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-3"
+        ],
+        "uses": [
+          "s14"
+        ]
+      },
+      {
+        "id": "s20",
+        "claim": "Murder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s4",
+          "s19"
+        ]
+      },
+      {
+        "id": "s21",
+        "claim": "CulpableHomicideNotAmountingToMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-MITIGATED"
+        ],
+        "uses": [
+          "s4",
+          "s19"
+        ]
+      }
+    ],
+    "verdict": "MITIGATED_DEFENCE_APPLIED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-022": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseBodilyInjury(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s4",
+        "claim": "PrimaFacieMurder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-C"
+        ],
+        "uses": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "s5",
+        "claim": "GraveAndSuddenProvocation(B, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "Exception1GraveSuddenProvocation(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "id": "s8",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "Exception2PrivateDefence(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s8"
+        ]
+      },
+      {
+        "id": "s10",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s11",
+        "claim": "ExceedsLegalPowers(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "GoodFaithBeliefLawfulAndNecessary(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s13",
+        "claim": "WithoutIllWill(A, B)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception3PublicServant(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-3"
+        ],
+        "uses": [
+          "s10",
+          "s11",
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s16",
+        "claim": "Exception4SuddenFight(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "claim": "VictimConsentsToRiskOfDeath(B)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s18",
+        "claim": "Exception5Consent(A, B)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s17"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "ExceptedFromMurder(A, B)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s7",
+          "s9",
+          "s14",
+          "s16",
+          "s18"
+        ]
+      },
+      {
+        "id": "s20",
+        "claim": "Murder(A, B)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s4",
+          "s19"
+        ]
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-023": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, Z)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "GraveAndSuddenProvocation(Y, A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "DeprivedOfSelfControl(A)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s7",
+        "claim": "ProvocationVoluntarilySought(A)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "ProvocationByLawfulPublicServant(Y)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s9",
+        "claim": "ProvocationByLawfulPrivateDefence(Y)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s10",
+        "claim": "Exception1GraveSuddenProvocation(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-1-B"
+        ],
+        "uses": [
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9"
+        ]
+      },
+      {
+        "id": "s11",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "Exception2PrivateDefence(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s13",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception3PublicServant(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "SuddenFightUponSuddenQuarrel(A, Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s16",
+        "claim": "Exception4SuddenFight(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s15"
+        ]
+      },
+      {
+        "id": "s17",
+        "claim": "VictimConsentsToRiskOfDeath(Z)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s18",
+        "claim": "Exception5Consent(A, Z)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s17"
+        ]
+      },
+      {
+        "id": "s19",
+        "claim": "ExceptedFromMurder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1"
+        ],
+        "uses": [
+          "s10"
+        ]
+      },
+      {
+        "id": "s20",
+        "claim": "Murder(A, Z)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s19"
+        ]
+      },
+      {
+        "id": "s21",
+        "claim": "CulpableHomicideNotAmountingToMurder(A, Z)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-MITIGATED"
+        ],
+        "uses": [
+          "s3",
+          "s19"
+        ]
+      }
+    ],
+    "verdict": "MITIGATED_DEFENCE_APPLIED",
+    "explanation": "Reference proof generated from ground truth."
+  },
+  "SCEN-BNS-024": {
+    "steps": [
+      {
+        "id": "s1",
+        "claim": "CausesDeath(A, Y)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s2",
+        "claim": "IntentionToCauseDeath(A, Y)",
+        "value": "TRUE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s3",
+        "claim": "PrimaFacieMurder(A, Y)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-CL-A"
+        ],
+        "uses": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "id": "s4",
+        "claim": "GraveAndSuddenProvocation(Y, A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s5",
+        "claim": "DeathOfOtherPersonByMistakeOrAccident(A, Y)",
+        "value": "FALSE",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s6",
+        "claim": "Exception1GraveSuddenProvocation(A, Y)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "id": "s7",
+        "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s8",
+        "claim": "Exception2PrivateDefence(A, Y)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s7"
+        ]
+      },
+      {
+        "id": "s9",
+        "claim": "PublicServantAdvancingJustice(A)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s10",
+        "claim": "Exception3PublicServant(A, Y)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s9"
+        ]
+      },
+      {
+        "id": "s11",
+        "claim": "SuddenFightUponSuddenQuarrel(A, Y)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s12",
+        "claim": "Exception4SuddenFight(A, Y)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s11"
+        ]
+      },
+      {
+        "id": "s13",
+        "claim": "VictimConsentsToRiskOfDeath(Y)",
+        "value": "UNKNOWN",
+        "basis": "FACT",
+        "rules": [],
+        "uses": []
+      },
+      {
+        "id": "s14",
+        "claim": "Exception5Consent(A, Y)",
+        "value": "FALSE",
+        "basis": "NOT_RAISED",
+        "rules": [],
+        "uses": [
+          "s13"
+        ]
+      },
+      {
+        "id": "s15",
+        "claim": "ExceptedFromMurder(A, Y)",
+        "value": "FALSE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-EXC-AGG-1",
+          "RULE-BNS-101-EXC-AGG-2",
+          "RULE-BNS-101-EXC-AGG-3",
+          "RULE-BNS-101-EXC-AGG-4",
+          "RULE-BNS-101-EXC-AGG-5"
+        ],
+        "uses": [
+          "s6",
+          "s8",
+          "s10",
+          "s12",
+          "s14"
+        ]
+      },
+      {
+        "id": "s16",
+        "claim": "Murder(A, Y)",
+        "value": "TRUE",
+        "basis": "RULE",
+        "rules": [
+          "RULE-BNS-101-FINAL"
+        ],
+        "uses": [
+          "s3",
+          "s15"
+        ]
+      }
+    ],
+    "verdict": "SUPPORTED",
+    "explanation": "Reference proof generated from ground truth."
+  }
+}

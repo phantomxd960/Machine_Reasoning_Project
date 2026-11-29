@@ -1,0 +1,1125 @@
+{
+  "prompt_version": "direct-cot-v1",
+  "records": {
+    "SCEN-BNS-001": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of Murder(A, B) under the Bharatiya Nyaya Sanhita (BNS), 2023, can be evaluated based on the statutory elements required for a murder conviction. According to typical criminal law principles and assuming similar provisions in BNS, the key elements are: (1) The act of causing death; (2) The intention to cause death; and (3) No legal defenses or mitigating circumstances exist as per the scenario provided. Let's break it down further based on these elements.\n\n1. **Act of Causing Death**: A purchased potassium cyanide and mixed it into B’s drink, leading to B's death. This act directly results in B's death, satisfying this element.\n2. **Intention to Cause Death**: The scenario explicitly states that A had the direct intention to cause B's death by poisoning. This satisfies the requirement for intent.\n3. **No Legal Defenses or Mitigating Circumstances**: The scenario mentions there was no defensive violence, provocation, or excuse. Therefore, this element is also satisfied as there are no defenses applicable in this case.\n\nGiven that all statutory elements required for a murder conviction under BNS appear to be met and there are no legal defenses or mitigating circumstances, the proposed charge of Murder(A, B) is supported.",
+      "call": {
+        "captured_at": "2026-11-29T06:15:15.858797+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 75.2,
+        "usage": {
+          "completion_tokens": 295,
+          "prompt_tokens": 295,
+          "total_tokens": 590,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"The proposed charge of Murder(A, B) under the Bharatiya Nyaya Sanhita (BNS), 2023, can be evaluated based on the statutory elements required for a murder conviction. According to typical criminal law principles and assuming similar provisions in BNS, the key elements are: (1) The act of causing death; (2) The intention to cause death; and (3) No legal defenses or mitigating circumstances exist as per the scenario provided. Let's break it down further based on these elements.\\n\\n1. **Act of Causing Death**: A purchased potassium cyanide and mixed it into B’s drink, leading to B's death. This act directly results in B's death, satisfying this element.\\n2. **Intention to Cause Death**: The scenario explicitly states that A had the direct intention to cause B's death by poisoning. This satisfies the requirement for intent.\\n3. **No Legal Defenses or Mitigating Circumstances**: The scenario mentions there was no defensive violence, provocation, or excuse. Therefore, this element is also satisfied as there are no defenses applicable in this case.\\n\\nGiven that all statutory elements required for a murder conviction under BNS appear to be met and there are no legal defenses or mitigating circumstances, the proposed charge of Murder(A, B) is supported.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-002": {
+      "verdict": "UNPARSEABLE",
+      "raw_verdict": null,
+      "reasoning": "",
+      "call": {
+        "captured_at": "2026-11-29T06:15:46.285011+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": null,
+        "json_mode": true,
+        "seconds": 30.4,
+        "usage": {
+          "completion_tokens": 0,
+          "prompt_tokens": 0,
+          "total_tokens": 0,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": false
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the statutory elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death. Let's break down the scenario and compare it to these definitions step by step.\"\n\n   \n     \n  \n     \n  \n     \n  \n     \n  \n     \n  \n     \n  \n     \n  \n     \n  \n     \n  \n     \n",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-003": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of Cheats(A, B) under the Bharatiya Nyaya Sanhita (BNS), 2023, can be evaluated based on the statutory elements required for this offense. The key elements are: (1) A falsely represented himself to be an authorized municipal tax collector; (2) A intentionally deceived B into believing that B owed overdue property tax fines; and (3) B handed over ₹50,000 in cash to A based on the deception. There is no indication of any statutory exceptions or defenses that might apply here. The scenario does not suggest any mitigating factors or missing information that would lead us to consider other verdicts such as mitigated defense applied or insufficient information. Therefore, we can conclude that all elements are present and there are no contradictions or out-of-scope issues.",
+      "call": {
+        "captured_at": "2026-11-29T06:16:38.539610+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 52.2,
+        "usage": {
+          "completion_tokens": 187,
+          "prompt_tokens": 296,
+          "total_tokens": 483,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n\"reasoning\": \"The proposed charge of Cheats(A, B) under the Bharatiya Nyaya Sanhita (BNS), 2023, can be evaluated based on the statutory elements required for this offense. The key elements are: (1) A falsely represented himself to be an authorized municipal tax collector; (2) A intentionally deceived B into believing that B owed overdue property tax fines; and (3) B handed over ₹50,000 in cash to A based on the deception. There is no indication of any statutory exceptions or defenses that might apply here. The scenario does not suggest any mitigating factors or missing information that would lead us to consider other verdicts such as mitigated defense applied or insufficient information. Therefore, we can conclude that all elements are present and there are no contradictions or out-of-scope issues.\",\n\"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-004": {
+      "verdict": "UNPARSEABLE",
+      "raw_verdict": null,
+      "reasoning": "",
+      "call": {
+        "captured_at": "2026-11-29T06:17:21.629937+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": null,
+        "json_mode": true,
+        "seconds": 43.1,
+        "usage": {
+          "completion_tokens": 0,
+          "prompt_tokens": 0,
+          "total_tokens": 0,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": false
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the elements of murder under BNS Sections 101, 103, and 318. Murder is defined as the unlawful killing of a human being with intent to cause death or with knowledge that such act will cause death (Section 101). Section 103 states that provocation does not reduce murder to culpable homicide not amounting to murder. Section 318 deals with voluntary manslaughter, which requires provocation and the killing must be in the heat of passion caused by sufficient provocation.\"\n\n  \t\t\n\t\t\t\t\n \t\n\t\t\t\t\n \t\n\t\t\t\t\n \t\n\t\t\t\t\n \t\n                \n \t\n\t\t\t\t\n \t\n                \n \t\n\t\t\t\t\n \t\n                \n \t",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-005": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "First, we need to analyze the proposed charge of Murder under BNS Sections 101, 103, or 318. The key elements for murder in these sections are typically premeditation, intent to kill, and causing death with a dangerous weapon. Here's the breakdown based on the scenario provided:\n\n1. **Premeditation**: A did not act with premeditation; he acted in self-defense due to an imminent threat.\n2. **Intent to Kill**: There is no evidence that A intended to kill Z, only to defend himself from what he perceived as a life-threatening situation.\n3. **Exceeding Proportionate Harm**: While the harm was excessive (A struck fatally), it was done in self-defense and without an intention to cause fatal harm beyond what was necessary for his defense.\n\nGiven these points, we can conclude that A's actions were in self-defense, which is a recognized legal exception under BNS. The statute likely includes provisions for justifiable homicide or similar defenses.",
+      "call": {
+        "captured_at": "2026-11-29T06:18:22.776787+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 61.1,
+        "usage": {
+          "completion_tokens": 237,
+          "prompt_tokens": 316,
+          "total_tokens": 553,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to analyze the proposed charge of Murder under BNS Sections 101, 103, or 318. The key elements for murder in these sections are typically premeditation, intent to kill, and causing death with a dangerous weapon. Here's the breakdown based on the scenario provided:\\n\\n1. **Premeditation**: A did not act with premeditation; he acted in self-defense due to an imminent threat.\\n2. **Intent to Kill**: There is no evidence that A intended to kill Z, only to defend himself from what he perceived as a life-threatening situation.\\n3. **Exceeding Proportionate Harm**: While the harm was excessive (A struck fatally), it was done in self-defense and without an intention to cause fatal harm beyond what was necessary for his defense.\\n\\nGiven these points, we can conclude that A's actions were in self-defense, which is a recognized legal exception under BNS. The statute likely includes provisions for justifiable homicide or similar defenses.\",\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-006": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "Firstly, we need to examine the statutory elements of murder under BNS 2023. Murder is typically defined as the unlawful killing of a human being with malice aforethought. However, there are several nuances in the law that can affect this charge, such as provocation and mutual combat. Here’s how these apply to our scenario: \n\n1. **Unlawful Killing**: A struck B with a stone causing fatal head injury, which is clearly an unlawful killing.\n2. **Malice Aforethought**: The key question here is whether the act was done with malice aforethought or if it can be mitigated by provocation and mutual combat.\n3. **Provocation and Mutual Combat**: The scenario describes a sudden verbal dispute that escalated into a fight without prior premeditation, which aligns with the concept of mutual combat under BNS 2023. Section 103 of BNS 2023 specifically addresses provocation leading to mutual combat where neither party acts in an undue advantage or cruel manner.\n4. **No Undue Advantage or Cruelty**: The scenario states that A did not take undue advantage or act in a cruel or unusual manner, which is consistent with the statutory exception for mutual combat under BNS 2023.",
+      "call": {
+        "captured_at": "2026-11-29T06:19:35.772283+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 73.0,
+        "usage": {
+          "completion_tokens": 292,
+          "prompt_tokens": 311,
+          "total_tokens": 603,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"Firstly, we need to examine the statutory elements of murder under BNS 2023. Murder is typically defined as the unlawful killing of a human being with malice aforethought. However, there are several nuances in the law that can affect this charge, such as provocation and mutual combat. Here’s how these apply to our scenario: \\n\\n1. **Unlawful Killing**: A struck B with a stone causing fatal head injury, which is clearly an unlawful killing.\\n2. **Malice Aforethought**: The key question here is whether the act was done with malice aforethought or if it can be mitigated by provocation and mutual combat.\\n3. **Provocation and Mutual Combat**: The scenario describes a sudden verbal dispute that escalated into a fight without prior premeditation, which aligns with the concept of mutual combat under BNS 2023. Section 103 of BNS 2023 specifically addresses provocation leading to mutual combat where neither party acts in an undue advantage or cruel manner.\\n4. **No Undue Advantage or Cruelty**: The scenario states that A did not take undue advantage or act in a cruel or unusual manner, which is consistent with the statutory exception for mutual combat under BNS 2023.\",\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-007": {
+      "verdict": "UNPARSEABLE",
+      "raw_verdict": null,
+      "reasoning": "First, we need to examine the relevant sections of the Bharatiya Nyaya Sanhita (BNS), 2023. Under BNS Section 101, murder is defined as the unlawful killing of a human being with intent to cause death. Section 103 defines 'unlawful' in this context as not being justified under any exception or defence provided by law. Section 318 specifically addresses voluntary euthanasia and provides an exception for certain circumstances involving competent adults who request assistance in dying.",
+      "call": {
+        "captured_at": "2026-11-29T06:20:09.313717+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 33.5,
+        "usage": {
+          "completion_tokens": 121,
+          "prompt_tokens": 291,
+          "total_tokens": 412,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the relevant sections of the Bharatiya Nyaya Sanhita (BNS), 2023. Under BNS Section 101, murder is defined as the unlawful killing of a human being with intent to cause death. Section 103 defines 'unlawful' in this context as not being justified under any exception or defence provided by law. Section 318 specifically addresses voluntary euthanasia and provides an exception for certain circumstances involving competent adults who request assistance in dying.\"\n\n  \t}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-008": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "First, we need to analyze the proposed charge of Murder under BNS Sections 101, 103, or 318. The key elements for murder are: (1) the act of killing Z; and (2) the intent to kill or cause grievous harm. Additionally, Section 318 of BNS deals with provocation that may mitigate a charge from murder to culpable homicide not amounting to murder if certain conditions are met. Here’s the step-by-step analysis based on the scenario provided: \n\n1. **Act of Killing**: A shot and killed Z, which satisfies the act element.\n2. **Intent**: A had a long-standing desire to kill Z, indicating premeditation or at least intent to cause death.\n3. **Provocation**: A deliberately provoked Z into striking him by hurling insults, then immediately used this as an excuse to shoot Z. This scenario does not fit the statutory exception of sudden provocation under BNS Section 103, which requires that the provocation must be sufficient to make a person lose self-control and act rashly without time for reflection.\n4. **Sudden Provocation**: The insult followed by immediate shooting does not meet the requirement of an unforeseen or unexpected event that would cause a reasonable person to lose self-control as per BNS Section 103.\n\nGiven these points, A's actions do not fall under any statutory exception for sudden provocation. Therefore, the proposed charge is supported.",
+      "call": {
+        "captured_at": "2026-11-29T06:21:32.650543+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 83.3,
+        "usage": {
+          "completion_tokens": 330,
+          "prompt_tokens": 301,
+          "total_tokens": 631,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to analyze the proposed charge of Murder under BNS Sections 101, 103, or 318. The key elements for murder are: (1) the act of killing Z; and (2) the intent to kill or cause grievous harm. Additionally, Section 318 of BNS deals with provocation that may mitigate a charge from murder to culpable homicide not amounting to murder if certain conditions are met. Here’s the step-by-step analysis based on the scenario provided: \\n\\n1. **Act of Killing**: A shot and killed Z, which satisfies the act element.\\n2. **Intent**: A had a long-standing desire to kill Z, indicating premeditation or at least intent to cause death.\\n3. **Provocation**: A deliberately provoked Z into striking him by hurling insults, then immediately used this as an excuse to shoot Z. This scenario does not fit the statutory exception of sudden provocation under BNS Section 103, which requires that the provocation must be sufficient to make a person lose self-control and act rashly without time for reflection.\\n4. **Sudden Provocation**: The insult followed by immediate shooting does not meet the requirement of an unforeseen or unexpected event that would cause a reasonable person to lose self-control as per BNS Section 103.\\n\\nGiven these points, A's actions do not fall under any statutory exception for sudden provocation. Therefore, the proposed charge is supported.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-009": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Firstly, we need to examine the proposed charge of Murder under BNS Sections 101, 103, or 318. The core elements for murder include unlawful killing with intent to cause death or with knowledge that death would likely result from the act. Here are the key points to consider in relation to these elements and other relevant sections of the BNS 2023:\n\n1. **Unlawful Killing**: Officer Z's arrest was lawful, as it was based on a valid arrest warrant issued by a judicial magistrate. Therefore, the killing itself is not unlawful.\n\n2. **Intent or Knowledge**: A struck Officer Z with lethal intent to cause his death or with knowledge that such an act would likely result in death. The fact that A became enraged and claimed his dignity was violated does not negate this element; it merely provides a motive for the action, which is consistent with the required mental state for murder.\n\n3. **Defences**: There are no statutory defences under BNS 2023 that would apply to mitigate or negate the charge of Murder in this scenario. The fact that A was reacting to an arrest does not constitute a defence as per the statute, which requires specific circumstances such as provocation leading to loss of self-control (Section 103) or other mitigating factors.\n\n4. **Other Considerations**: There is no indication of any civil breach or missing information regarding A's age or mental state that would affect the charge. The scenario does not present any contradictions or conflicts in evidence, nor does it fall outside the scope of the BNS sections mentioned.",
+      "call": {
+        "captured_at": "2026-11-29T06:23:01.525022+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 88.9,
+        "usage": {
+          "completion_tokens": 355,
+          "prompt_tokens": 289,
+          "total_tokens": 644,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"Firstly, we need to examine the proposed charge of Murder under BNS Sections 101, 103, or 318. The core elements for murder include unlawful killing with intent to cause death or with knowledge that death would likely result from the act. Here are the key points to consider in relation to these elements and other relevant sections of the BNS 2023:\\n\\n1. **Unlawful Killing**: Officer Z's arrest was lawful, as it was based on a valid arrest warrant issued by a judicial magistrate. Therefore, the killing itself is not unlawful.\\n\\n2. **Intent or Knowledge**: A struck Officer Z with lethal intent to cause his death or with knowledge that such an act would likely result in death. The fact that A became enraged and claimed his dignity was violated does not negate this element; it merely provides a motive for the action, which is consistent with the required mental state for murder.\\n\\n3. **Defences**: There are no statutory defences under BNS 2023 that would apply to mitigate or negate the charge of Murder in this scenario. The fact that A was reacting to an arrest does not constitute a defence as per the statute, which requires specific circumstances such as provocation leading to loss of self-control (Section 103) or other mitigating factors.\\n\\n4. **Other Considerations**: There is no indication of any civil breach or missing information regarding A's age or mental state that would affect the charge. The scenario does not present any contradictions or conflicts in evidence, nor does it fall outside the scope of the BNS sections mentioned.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-010": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "First, we need to analyze the proposed charge of Murder(A, Z) under the Bharatiya Nyaya Sanhita (BNS), 2023. The key elements for murder are: (1) A caused Z's death; and (2) A had the necessary mens rea or intent to cause death or grievous harm. We also need to consider any statutory defences that might apply, particularly those related to self-defence under BNS Section 103(1)(b). Here’s a step-by-step analysis of the scenario provided: \n\n1. **Death Occurred**: A stabbed Z with a knife and caused her death. This element is clearly established.\n2. **Mens Rea for Murder**: The act of stabbing was intentional, as evidenced by A drawing a knife and using it to kill Z. Therefore, the intent to cause death or grievous harm (mens rea) is present.\n3. **Private Defence**: Z had the lawful right to defend herself against A's attempted theft. She seized A’s wrist in self-defence. However, this does not justify the use of lethal force by A. Under BNS Section 103(1)(b), a person can only use such force as is reasonable in the circumstances to prevent an unlawful act that would otherwise cause death or grievous harm.\n4. **Excessive Force**: Drawing and using a knife to kill Z, after she had merely seized A’s wrist, was not a proportionate response under BNS Section 103(2). The force used by A far exceeded what was necessary to prevent the theft.\n5. **Conclusion on Charge**: Given that A's actions were not justified as self-defence and constituted an unlawful act leading to Z's death, the proposed charge of Murder(A, Z) is supported.",
+      "call": {
+        "captured_at": "2026-11-29T06:24:38.455416+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 96.9,
+        "usage": {
+          "completion_tokens": 400,
+          "prompt_tokens": 291,
+          "total_tokens": 691,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to analyze the proposed charge of Murder(A, Z) under the Bharatiya Nyaya Sanhita (BNS), 2023. The key elements for murder are: (1) A caused Z's death; and (2) A had the necessary mens rea or intent to cause death or grievous harm. We also need to consider any statutory defences that might apply, particularly those related to self-defence under BNS Section 103(1)(b). Here’s a step-by-step analysis of the scenario provided: \\n\\n1. **Death Occurred**: A stabbed Z with a knife and caused her death. This element is clearly established.\\n2. **Mens Rea for Murder**: The act of stabbing was intentional, as evidenced by A drawing a knife and using it to kill Z. Therefore, the intent to cause death or grievous harm (mens rea) is present.\\n3. **Private Defence**: Z had the lawful right to defend herself against A's attempted theft. She seized A’s wrist in self-defence. However, this does not justify the use of lethal force by A. Under BNS Section 103(1)(b), a person can only use such force as is reasonable in the circumstances to prevent an unlawful act that would otherwise cause death or grievous harm.\\n4. **Excessive Force**: Drawing and using a knife to kill Z, after she had merely seized A’s wrist, was not a proportionate response under BNS Section 103(2). The force used by A far exceeded what was necessary to prevent the theft.\\n5. **Conclusion on Charge**: Given that A's actions were not justified as self-defence and constituted an unlawful act leading to Z's death, the proposed charge of Murder(A, Z) is supported.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-011": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "First, we need to examine the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death or with knowledge that such act will cause death (BNS Section 101). The key elements are: (i) Unlawful killing; (ii) Intent to kill or knowledge that death would result from the act; and (iii) Death must occur as a result of the act. In this scenario, A's actions clearly meet these criteria. A struck B repeatedly with an iron wrench after B was disarmed and lying on the floor, which resulted in B’s death. This shows intent to cause serious harm or knowledge that such action would likely lead to death (BNS Section 103). There are no indications of self-defense or any other statutory defenses that might mitigate A's actions. Therefore, all elements of murder are present and supported by the evidence provided.",
+      "call": {
+        "captured_at": "2026-11-29T06:25:37.771910+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 59.3,
+        "usage": {
+          "completion_tokens": 223,
+          "prompt_tokens": 301,
+          "total_tokens": 524,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death or with knowledge that such act will cause death (BNS Section 101). The key elements are: (i) Unlawful killing; (ii) Intent to kill or knowledge that death would result from the act; and (iii) Death must occur as a result of the act. In this scenario, A's actions clearly meet these criteria. A struck B repeatedly with an iron wrench after B was disarmed and lying on the floor, which resulted in B’s death. This shows intent to cause serious harm or knowledge that such action would likely lead to death (BNS Section 103). There are no indications of self-defense or any other statutory defenses that might mitigate A's actions. Therefore, all elements of murder are present and supported by the evidence provided.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-012": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge of Murder(A, B) under Section 318 of the Bharatiya Nyaya Sanhita (BNS), 2023 requires proof that A caused B's death with intent to cause death or by reckless conduct. Here are the key points from the scenario and their implications for the charge:\n\n1. **Initial FIR**: The initial FIR documents that A caused B's death, which supports the element of causation.\n2. **Investigative Findings**: The investigative findings do not provide information on whether A intended to cause death or bodily injury, was reckless, or suffered brake failure. This lack of specific intent or recklessness is critical for establishing a charge of Murder under BNS 318.\n\nGiven that the statute requires proof of either intentional killing or reckless conduct leading to death, and there is no evidence provided regarding A's state of mind (intent) or behavior (recklessness), we cannot conclusively prove the statutory elements necessary for a charge of Murder.",
+      "call": {
+        "captured_at": "2026-11-29T06:26:36.683925+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 58.9,
+        "usage": {
+          "completion_tokens": 229,
+          "prompt_tokens": 298,
+          "total_tokens": 527,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"The proposed charge of Murder(A, B) under Section 318 of the Bharatiya Nyaya Sanhita (BNS), 2023 requires proof that A caused B's death with intent to cause death or by reckless conduct. Here are the key points from the scenario and their implications for the charge:\\n\\n1. **Initial FIR**: The initial FIR documents that A caused B's death, which supports the element of causation.\\n2. **Investigative Findings**: The investigative findings do not provide information on whether A intended to cause death or bodily injury, was reckless, or suffered brake failure. This lack of specific intent or recklessness is critical for establishing a charge of Murder under BNS 318.\\n\\nGiven that the statute requires proof of either intentional killing or reckless conduct leading to death, and there is no evidence provided regarding A's state of mind (intent) or behavior (recklessness), we cannot conclusively prove the statutory elements necessary for a charge of Murder.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-013": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge is based on Exception 5 of BNS Sections 101, 103 or 318, which typically deals with cases where death occurs due to mutual consent. Here are the key points for analysis under this scenario:\n\n1. **Mutual Pact**: A and Z had a mutual pact, indicating that both parties were aware of and agreed to the act.\n2. **Consent**: Z willingly consented to suffer death as part of this pact.\n3. **Age of Z**: The statute may require proof of age for certain exceptions or conditions related to capacity to consent. However, in many legal systems, mutual consent can be a valid defense regardless of the exact age if it is established that both parties understood and agreed to the act.\n4. **Lack of Proof**: There is no birth certificate or other proof of Z's age, making this an unknown factor.\n\nGiven these points, we need to consider whether the lack of age documentation affects the application of Exception 5.",
+      "call": {
+        "captured_at": "2026-11-29T06:27:35.488168+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 58.8,
+        "usage": {
+          "completion_tokens": 233,
+          "prompt_tokens": 304,
+          "total_tokens": 537,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"The proposed charge is based on Exception 5 of BNS Sections 101, 103 or 318, which typically deals with cases where death occurs due to mutual consent. Here are the key points for analysis under this scenario:\\n\\n1. **Mutual Pact**: A and Z had a mutual pact, indicating that both parties were aware of and agreed to the act.\\n2. **Consent**: Z willingly consented to suffer death as part of this pact.\\n3. **Age of Z**: The statute may require proof of age for certain exceptions or conditions related to capacity to consent. However, in many legal systems, mutual consent can be a valid defense regardless of the exact age if it is established that both parties understood and agreed to the act.\\n4. **Lack of Proof**: There is no birth certificate or other proof of Z's age, making this an unknown factor.\\n\\nGiven these points, we need to consider whether the lack of age documentation affects the application of Exception 5.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-014": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge of Cheats under BNS Sections 101 or 103 requires proof that A intentionally deceived B to his detriment. The key elements are the intent to deceive, the act of deception (false statements), and a resulting loss to B. However, the police report does not provide evidence regarding whether B actually delivered any money or if there was an actual transaction. Without this information, it is impossible to determine if B suffered a financial loss as a result of A's actions. Therefore, while A may have committed a civil breach by making false statements, we cannot conclusively prove the criminal element of causing a loss.",
+      "call": {
+        "captured_at": "2026-11-29T06:28:14.919330+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 39.4,
+        "usage": {
+          "completion_tokens": 149,
+          "prompt_tokens": 280,
+          "total_tokens": 429,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"The proposed charge of Cheats under BNS Sections 101 or 103 requires proof that A intentionally deceived B to his detriment. The key elements are the intent to deceive, the act of deception (false statements), and a resulting loss to B. However, the police report does not provide evidence regarding whether B actually delivered any money or if there was an actual transaction. Without this information, it is impossible to determine if B suffered a financial loss as a result of A's actions. Therefore, while A may have committed a civil breach by making false statements, we cannot conclusively prove the criminal element of causing a loss.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-015": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge of Murder(A, B) under the Bharatiya Nyaya Sanhita (BNS), 2023, involves a critical analysis of the evidence presented. Here's the breakdown of the situation based on the provided information and relevant legal principles from criminal law statutes such as the BNS, 2023, which typically align with common international criminal codes in terms of defining murder as an intentional killing.",
+      "call": {
+        "captured_at": "2026-11-29T06:28:45.223518+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 30.3,
+        "usage": {
+          "completion_tokens": 109,
+          "prompt_tokens": 297,
+          "total_tokens": 406,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"The proposed charge of Murder(A, B) under the Bharatiya Nyaya Sanhita (BNS), 2023, involves a critical analysis of the evidence presented. Here's the breakdown of the situation based on the provided information and relevant legal principles from criminal law statutes such as the BNS, 2023, which typically align with common international criminal codes in terms of defining murder as an intentional killing.\",\n  \n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "CONFLICTING",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-016": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "First, we need to understand the statutory elements of Exception4SuddenFight under BNS 2023. This exception typically applies when a killing occurs during a sudden fight or quarrel where neither party had premeditated the act. The key points are that there was no prior planning and both parties were engaged in an unexpected altercation leading to death. In this case, A's actions of pre-planning the murder, buying the weapon, and ambushing B directly contradict these elements. Therefore, the proposed charge is not supported as all statutory elements required for Exception4SuddenFight are negated by the evidence.",
+      "call": {
+        "captured_at": "2026-11-29T06:29:24.332360+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 39.1,
+        "usage": {
+          "completion_tokens": 146,
+          "prompt_tokens": 288,
+          "total_tokens": 434,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to understand the statutory elements of Exception4SuddenFight under BNS 2023. This exception typically applies when a killing occurs during a sudden fight or quarrel where neither party had premeditated the act. The key points are that there was no prior planning and both parties were engaged in an unexpected altercation leading to death. In this case, A's actions of pre-planning the murder, buying the weapon, and ambushing B directly contradict these elements. Therefore, the proposed charge is not supported as all statutory elements required for Exception4SuddenFight are negated by the evidence.\",\n  \"verdict\": \"CONTRADICTED\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-017": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of Cheats under BNS Sections 101 or 103 requires us to evaluate the elements of deceit and fraud as defined by these sections. Let's break down the scenario and compare it with the statutory requirements for a Cheats offense in BNS, 2023.\n\n1. **Deception**: The scenario states that A deceived B regarding a corporate merger. This element is present as deception is a key component of cheating under BNS Sections 101 and 103.\n\n2. **Fraudulent Inducement**: It is mentioned that the deceit was used to fraudulently induce B to sign and deliver registered title deeds and share certificates. This also aligns with the statutory requirement for a Cheats offense, as it involves using deception to obtain property or valuable rights.\n\n3. **Value of Property Involved**: The estate valued at ₹5 crore is significant enough to meet the threshold for a Cheats offense under BNS Sections 101 and 103, which typically require a substantial amount to be involved in the crime.\n\n4. **Intent**: While not explicitly stated, the act of deceiving someone with the intent to fraudulently obtain property is presumed in this scenario, as it aligns with the definition of cheating under BNS Sections 101 and 103.\n\nGiven that all statutory elements are present and there is no indication of any defences or mitigating factors, the proposed charge appears to be fully supported by the facts provided.",
+      "call": {
+        "captured_at": "2026-11-29T06:30:48.312698+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 84.0,
+        "usage": {
+          "completion_tokens": 339,
+          "prompt_tokens": 275,
+          "total_tokens": 614,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"The proposed charge of Cheats under BNS Sections 101 or 103 requires us to evaluate the elements of deceit and fraud as defined by these sections. Let's break down the scenario and compare it with the statutory requirements for a Cheats offense in BNS, 2023.\\n\\n1. **Deception**: The scenario states that A deceived B regarding a corporate merger. This element is present as deception is a key component of cheating under BNS Sections 101 and 103.\\n\\n2. **Fraudulent Inducement**: It is mentioned that the deceit was used to fraudulently induce B to sign and deliver registered title deeds and share certificates. This also aligns with the statutory requirement for a Cheats offense, as it involves using deception to obtain property or valuable rights.\\n\\n3. **Value of Property Involved**: The estate valued at ₹5 crore is significant enough to meet the threshold for a Cheats offense under BNS Sections 101 and 103, which typically require a substantial amount to be involved in the crime.\\n\\n4. **Intent**: While not explicitly stated, the act of deceiving someone with the intent to fraudulently obtain property is presumed in this scenario, as it aligns with the definition of cheating under BNS Sections 101 and 103.\\n\\nGiven that all statutory elements are present and there is no indication of any defences or mitigating factors, the proposed charge appears to be fully supported by the facts provided.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-018": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "Firstly, we need to consider the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death. Under Section 103, the act must be done with premeditation and deliberation, but this section does not apply here since the scenario describes an impulsive act by a mob. Section 318 deals with voluntary manslaughter, which requires provocation or sudden quarrel, neither of which are present in this case. Therefore, we should consider if the proposed charge fits under Section 101, which covers murder without specific intent but with criminal negligence or recklessness leading to death. However, given that the act was premeditated and deliberate (cornering B), it is more likely to fall under a different section of the law, possibly Section 302 for culpable homicide not amounting to murder due to the group action and premeditation. The proposed charge 'Murder(A, B)' suggests an individual A committed murder against B, but given that six persons acted in concert, this may need adjustment. The key elements are intent (which is implied by the act of cornering and beating), causation (the beating led to death), and the number of participants (a group action). Since the statute allows for joint liability among those acting together, A can be charged with murder under Section 302 or a similar provision. However, the proposed charge does not specify the legal basis correctly.",
+      "call": {
+        "captured_at": "2026-11-29T06:32:12.252511+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 83.9,
+        "usage": {
+          "completion_tokens": 337,
+          "prompt_tokens": 275,
+          "total_tokens": 612,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"Firstly, we need to consider the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death. Under Section 103, the act must be done with premeditation and deliberation, but this section does not apply here since the scenario describes an impulsive act by a mob. Section 318 deals with voluntary manslaughter, which requires provocation or sudden quarrel, neither of which are present in this case. Therefore, we should consider if the proposed charge fits under Section 101, which covers murder without specific intent but with criminal negligence or recklessness leading to death. However, given that the act was premeditated and deliberate (cornering B), it is more likely to fall under a different section of the law, possibly Section 302 for culpable homicide not amounting to murder due to the group action and premeditation. The proposed charge 'Murder(A, B)' suggests an individual A committed murder against B, but given that six persons acted in concert, this may need adjustment. The key elements are intent (which is implied by the act of cornering and beating), causation (the beating led to death), and the number of participants (a group action). Since the statute allows for joint liability among those acting together, A can be charged with murder under Section 302 or a similar provision. However, the proposed charge does not specify the legal basis correctly.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-019": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "First, we need to examine the proposed charge of Cheats under BNS Sections 101, 103 or 318. The key elements for a Cheats offense are: (1) dishonestly inducing belief in another person; (2) causing loss to that person; and (3) gaining some advantage for oneself or someone else. In this scenario, A sold an estate to B but mortgaged the same property to Z without disclosing the prior sale to B, which is a form of dishonesty. However, there are several points to consider before concluding on the charge.\n\n1. **Dishonesty**: A's act of concealing the encumbrance and receiving money from Z can be seen as dishonest. This element seems satisfied.\n2. **Inducing Belief in Another Person (B)**: By not disclosing the prior sale, A induced B to believe that he had a clear title over the property. This is another key element of Cheats.\n3. **Loss to B and Gain for Z**: While it's clear that A gained ₹50 lakh from Z, there is no explicit mention of whether B suffered any loss directly due to this transaction. The primary concern here is the concealment rather than direct financial loss to B. However, if we consider the broader context of property rights and trust in transactions, one could argue that B's confidence was undermined.\n4. **Statutory Elements**: Under BNS 318 (Cheats), the act must be done with intent to cause a loss or gain an advantage. A's actions meet this requirement as he knowingly concealed information to receive money from Z.\n\nGiven these points, it appears that all statutory elements are present and supported by the facts provided.",
+      "call": {
+        "captured_at": "2026-11-29T06:33:44.980752+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 92.7,
+        "usage": {
+          "completion_tokens": 382,
+          "prompt_tokens": 293,
+          "total_tokens": 675,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the proposed charge of Cheats under BNS Sections 101, 103 or 318. The key elements for a Cheats offense are: (1) dishonestly inducing belief in another person; (2) causing loss to that person; and (3) gaining some advantage for oneself or someone else. In this scenario, A sold an estate to B but mortgaged the same property to Z without disclosing the prior sale to B, which is a form of dishonesty. However, there are several points to consider before concluding on the charge.\\n\\n1. **Dishonesty**: A's act of concealing the encumbrance and receiving money from Z can be seen as dishonest. This element seems satisfied.\\n2. **Inducing Belief in Another Person (B)**: By not disclosing the prior sale, A induced B to believe that he had a clear title over the property. This is another key element of Cheats.\\n3. **Loss to B and Gain for Z**: While it's clear that A gained ₹50 lakh from Z, there is no explicit mention of whether B suffered any loss directly due to this transaction. The primary concern here is the concealment rather than direct financial loss to B. However, if we consider the broader context of property rights and trust in transactions, one could argue that B's confidence was undermined.\\n4. **Statutory Elements**: Under BNS 318 (Cheats), the act must be done with intent to cause a loss or gain an advantage. A's actions meet this requirement as he knowingly concealed information to receive money from Z.\\n\\nGiven these points, it appears that all statutory elements are present and supported by the facts provided.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-020": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "First, we need to understand the statutory elements of cheating under BNS Sections 101, 103, or 318. Cheating typically involves deceitful conduct that induces another person to part with property or a valuable security. Under Section 101, it is defined as an act committed by one who dishonestly induces the other to deliver property or to consent to its retention, for the purpose of causing loss or prejudice to the owner thereof and to his own or some third party's gain. Section 318 specifically deals with cheating in connection with contracts for supply of goods, services, or otherwise. Given that A took an advance from Z under a contract to deliver cotton, we need to assess whether A’s failure to deliver constitutes cheating as per the statute.\n\nStep-by-step analysis:\n1. **Intention at the Time of Contract**: A initially intended to perform the contract and take the advance in good faith. This suggests no deceit or dishonesty at the time of taking the advance, which is a key element for proving cheating under BNS Sections 101 and 318.\n2. **Subsequent Events (Strikes and Price Spikes)**: These events are beyond A's control and do not constitute deceit or dishonesty on A’s part. They merely indicate unforeseen circumstances that prevented the performance of the contract.\n3. **Intent to Defraud**: There is no evidence suggesting that A intended to defraud Z at any point, including after the strikes and price spikes. The failure to deliver was due to external factors, not deceit or dishonesty.\n4. **Civil Breach vs. Criminal Offence**: While A did breach the contract, this breach appears to be a result of unforeseen circumstances rather than an intentional act of cheating.",
+      "call": {
+        "captured_at": "2026-11-29T06:35:20.888381+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 95.9,
+        "usage": {
+          "completion_tokens": 390,
+          "prompt_tokens": 304,
+          "total_tokens": 694,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to understand the statutory elements of cheating under BNS Sections 101, 103, or 318. Cheating typically involves deceitful conduct that induces another person to part with property or a valuable security. Under Section 101, it is defined as an act committed by one who dishonestly induces the other to deliver property or to consent to its retention, for the purpose of causing loss or prejudice to the owner thereof and to his own or some third party's gain. Section 318 specifically deals with cheating in connection with contracts for supply of goods, services, or otherwise. Given that A took an advance from Z under a contract to deliver cotton, we need to assess whether A’s failure to deliver constitutes cheating as per the statute.\\n\\nStep-by-step analysis:\\n1. **Intention at the Time of Contract**: A initially intended to perform the contract and take the advance in good faith. This suggests no deceit or dishonesty at the time of taking the advance, which is a key element for proving cheating under BNS Sections 101 and 318.\\n2. **Subsequent Events (Strikes and Price Spikes)**: These events are beyond A's control and do not constitute deceit or dishonesty on A’s part. They merely indicate unforeseen circumstances that prevented the performance of the contract.\\n3. **Intent to Defraud**: There is no evidence suggesting that A intended to defraud Z at any point, including after the strikes and price spikes. The failure to deliver was due to external factors, not deceit or dishonesty.\\n4. **Civil Breach vs. Criminal Offence**: While A did breach the contract, this breach appears to be a result of unforeseen circumstances rather than an intentional act of cheating.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-021": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "First, we need to analyze the proposed charge of Murder under BNS Sections 101, 103, or 318. Section 101 defines murder as an unlawful killing of a human being with intent to cause death. Section 103 states that any act which causes death but does not amount to murder is culpable homicide not amounting to murder (CHNM). Section 318 deals with culpable homicide by dangerous act, omission, or negligence without intention to cause death. Given the facts provided, we need to determine if A's actions fall under one of these sections and whether any statutory exceptions apply.\n\n1. **Section 101 - Murder**: For this section, there must be an intent to kill B. However, Constable A fired at B’s legs with the belief that it was lawful and necessary to stop him. This suggests no intent to cause death but rather a desire to incapacitate B.\n\n2. **Section 103 - Culpable Homicide Not Amounting to Murder (CHNM)**: Under this section, A's actions could be considered CHNM if the killing was caused by an unlawful act without any intention to kill. The fact that A fired a shot that resulted in B’s death but did not intend to cause death supports this.\n\n3. **Section 318 - Culpable Homicide by Dangerous Act, Omission, or Negligence**: This section covers cases where the act is done without intent to kill but with negligence leading to death. Given that A's actions were beyond lawful force and resulted in B’s death, this could apply.\n\n4. **Statutory Exceptions and Defences**: Section 318 includes a defence for an officer of the law acting under a legal duty who causes death by an act done in good faith but which is beyond the bounds of the law. Since A was acting under a court warrant and honestly believed that his actions were lawful, this could be a valid defence.\n\n5. **Conclusion**: Given that A's actions were beyond the lawful force allowed, resulting in B’s death, and considering the statutory exception for officers acting in good faith but exceeding their legal bounds, the charge of Murder is not supported as there was no intent to kill. Instead, it falls under culpable homicide not amounting to murder (CHNM) with a valid defence.",
+      "call": {
+        "captured_at": "2026-11-29T06:37:27.492679+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 126.6,
+        "usage": {
+          "completion_tokens": 521,
+          "prompt_tokens": 320,
+          "total_tokens": 841,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to analyze the proposed charge of Murder under BNS Sections 101, 103, or 318. Section 101 defines murder as an unlawful killing of a human being with intent to cause death. Section 103 states that any act which causes death but does not amount to murder is culpable homicide not amounting to murder (CHNM). Section 318 deals with culpable homicide by dangerous act, omission, or negligence without intention to cause death. Given the facts provided, we need to determine if A's actions fall under one of these sections and whether any statutory exceptions apply.\\n\\n1. **Section 101 - Murder**: For this section, there must be an intent to kill B. However, Constable A fired at B’s legs with the belief that it was lawful and necessary to stop him. This suggests no intent to cause death but rather a desire to incapacitate B.\\n\\n2. **Section 103 - Culpable Homicide Not Amounting to Murder (CHNM)**: Under this section, A's actions could be considered CHNM if the killing was caused by an unlawful act without any intention to kill. The fact that A fired a shot that resulted in B’s death but did not intend to cause death supports this.\\n\\n3. **Section 318 - Culpable Homicide by Dangerous Act, Omission, or Negligence**: This section covers cases where the act is done without intent to kill but with negligence leading to death. Given that A's actions were beyond lawful force and resulted in B’s death, this could apply.\\n\\n4. **Statutory Exceptions and Defences**: Section 318 includes a defence for an officer of the law acting under a legal duty who causes death by an act done in good faith but which is beyond the bounds of the law. Since A was acting under a court warrant and honestly believed that his actions were lawful, this could be a valid defence.\\n\\n5. **Conclusion**: Given that A's actions were beyond the lawful force allowed, resulting in B’s death, and considering the statutory exception for officers acting in good faith but exceeding their legal bounds, the charge of Murder is not supported as there was no intent to kill. Instead, it falls under culpable homicide not amounting to murder (CHNM) with a valid defence.\",\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-022": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "Firstly, let's consider the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as an unlawful killing of a human being with intent to cause death. The key elements are: (i) Unlawful killing; (ii) Intent to kill; and (iii) Use of force beyond lawful limits in the context of arrest. Here's how these elements apply to Constable A's actions:\n\n1. **Unlawful Killing**: The act of shooting B was unlawful as it exceeded the permissible force allowed under the law for an arrest.\n2. **Intent to Kill**: While there is no direct evidence that A intended to kill B, his long-running personal feud and statement about 'settling' with B suggest a potential intent to harm or possibly kill B. However, this alone may not be sufficient to prove premeditated murder without more specific intent.\n3. **Use of Force Beyond Lawful Limits**: The firing was beyond the lawful limits allowed for an arrest warrant, which is a statutory requirement under BNS 2023.\n\nGiven these elements, we need to consider if any defences or mitigating factors apply.",
+      "call": {
+        "captured_at": "2026-11-29T06:38:36.087797+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 68.6,
+        "usage": {
+          "completion_tokens": 271,
+          "prompt_tokens": 309,
+          "total_tokens": 580,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"Firstly, let's consider the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as an unlawful killing of a human being with intent to cause death. The key elements are: (i) Unlawful killing; (ii) Intent to kill; and (iii) Use of force beyond lawful limits in the context of arrest. Here's how these elements apply to Constable A's actions:\\n\\n1. **Unlawful Killing**: The act of shooting B was unlawful as it exceeded the permissible force allowed under the law for an arrest.\\n2. **Intent to Kill**: While there is no direct evidence that A intended to kill B, his long-running personal feud and statement about 'settling' with B suggest a potential intent to harm or possibly kill B. However, this alone may not be sufficient to prove premeditated murder without more specific intent.\\n3. **Use of Force Beyond Lawful Limits**: The firing was beyond the lawful limits allowed for an arrest warrant, which is a statutory requirement under BNS 2023.\\n\\nGiven these elements, we need to consider if any defences or mitigating factors apply.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-023": {
+      "verdict": "UNPARSEABLE",
+      "raw_verdict": null,
+      "reasoning": "",
+      "call": {
+        "captured_at": "2026-11-29T06:39:20.721440+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": null,
+        "json_mode": true,
+        "seconds": 44.6,
+        "usage": {
+          "completion_tokens": 0,
+          "prompt_tokens": 0,
+          "total_tokens": 0,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": false
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death or with knowledge that such act will cause death (Section 101). Section 103 states that any person who kills another person shall be guilty of murder if he intends to kill or knows that his conduct endangers the life of another and thereby causes death. Section 318 deals with culpable homicide not amounting to murder, which includes killing in the heat of passion caused by sufficient provocation.\"\n\n  \t\t\n\t\t\t\t\n \t\n\t\t\t\t\n \t\n\t\t\t\t\n \t\n\t\t\t\t\n \t\n                \n \t\n                \n \t\n                \n \t\n                \n \t\n                \n \t",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-024": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "First, we need to examine the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death. Here are the key points from the scenario and relevant sections of the law that will help us determine the charge's validity:\n\n1. **Grave and Sudden Provocation**: The BNS recognizes provocation as a mitigating factor, but it does not necessarily negate murder if certain conditions are met.\n2. **Deliberate Killing**: A deliberately killed Y, who was Z's child and had done nothing to provoke the act. This indicates premeditation or intent on A’s part.\n3. **No Mistake or Accident**: The death of Y was neither a mistake nor an accident, which means it was intentional.\n\nGiven these points, let's analyze each potential verdict:\n- **SUPPORTED (all statutory elements proven beyond doubt, no defences)**: This would be the case if A’s actions meet all the criteria for murder without any mitigating factors. However, we need to consider provocation as a possible defence.\n- **CONTRADICTED (elements negated or civil breach rather than crime)**: There is no indication that this scenario involves a civil breach; it clearly involves criminal conduct.\n- **INSUFFICIENT_INFORMATION (essential elements like intent or age are missing/unknown)**: The scenario provides sufficient information about the intent and the act. Age of Y is not relevant to murder charges under BNS.\n- **MITIGATED_DEFENCE_APPLIED (prima facie offence committed, but statutory exception applies)**: Provocation might be a mitigating factor, but it does not necessarily negate the charge of murder if A’s actions were deliberate and premeditated.\n- **CONFLICTING (evidence contains unresolved contradictions)**: There are no contradictions in the provided information; all facts align with each other.\n- **OUT_OF_SCOPE (the charge is not an offence under BNS Sections 101, 103 or 318)**: The scenario clearly fits within the definition of murder as per these sections.\n\nGiven that provocation might be a mitigating factor but does not negate the act of deliberate killing, we need to consider if it can reduce the charge. However, under BNS, provocation is generally considered in sentencing rather than negating the crime itself.",
+      "call": {
+        "captured_at": "2026-11-29T06:41:29.317626+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 128.6,
+        "usage": {
+          "completion_tokens": 533,
+          "prompt_tokens": 278,
+          "total_tokens": 811,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death. Here are the key points from the scenario and relevant sections of the law that will help us determine the charge's validity:\\n\\n1. **Grave and Sudden Provocation**: The BNS recognizes provocation as a mitigating factor, but it does not necessarily negate murder if certain conditions are met.\\n2. **Deliberate Killing**: A deliberately killed Y, who was Z's child and had done nothing to provoke the act. This indicates premeditation or intent on A’s part.\\n3. **No Mistake or Accident**: The death of Y was neither a mistake nor an accident, which means it was intentional.\\n\\nGiven these points, let's analyze each potential verdict:\\n- **SUPPORTED (all statutory elements proven beyond doubt, no defences)**: This would be the case if A’s actions meet all the criteria for murder without any mitigating factors. However, we need to consider provocation as a possible defence.\\n- **CONTRADICTED (elements negated or civil breach rather than crime)**: There is no indication that this scenario involves a civil breach; it clearly involves criminal conduct.\\n- **INSUFFICIENT_INFORMATION (essential elements like intent or age are missing/unknown)**: The scenario provides sufficient information about the intent and the act. Age of Y is not relevant to murder charges under BNS.\\n- **MITIGATED_DEFENCE_APPLIED (prima facie offence committed, but statutory exception applies)**: Provocation might be a mitigating factor, but it does not necessarily negate the charge of murder if A’s actions were deliberate and premeditated.\\n- **CONFLICTING (evidence contains unresolved contradictions)**: There are no contradictions in the provided information; all facts align with each other.\\n- **OUT_OF_SCOPE (the charge is not an offence under BNS Sections 101, 103 or 318)**: The scenario clearly fits within the definition of murder as per these sections.\\n\\nGiven that provocation might be a mitigating factor but does not negate the act of deliberate killing, we need to consider if it can reduce the charge. However, under BNS, provocation is generally considered in sentencing rather than negating the crime itself.\",\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-025": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "First, we need to consider the relevant sections of the Bharatiya Nyaya Sanhita (BNS), 2023. Specifically, Section 103 deals with liability for crimes committed by groups or mobs, and Section 318 addresses murder. Let's break down the scenario step-by-step based on these sections.\n\n1. **Section 103 of BNS**: This section states that if a group commits an offence, each member is liable to be punished as if they had committed it alone, unless there are specific exceptions or mitigating factors.\n2. **Section 318 of BNS**: This section defines murder and specifies the penalties for it. It includes cases where death results from an act done with intent to cause death or grievous hurt.\n\nGiven that C was part of a mob that attacked B, we need to determine if C's involvement is sufficient to charge him under Section 318 for murder.\n\n- **A's Role**: A struck the fatal blows and had the intention to kill. This meets the requirement of intent in Section 318.\n- **C's Role**: C was part of the mob but did not strike B himself. However, his participation as a member of the group that committed an act leading to death can make him liable under Section 103 for being part of a criminal group.\n\nSince C was present and aiding in the attack, even if he did not directly cause the fatal blow, his involvement is significant enough to hold him responsible. Therefore, the proposed charge of 'LiableToPunishment(C, DeathOrImprisonmentForLifeAndFine)' aligns with the legal framework provided by BNS.\n\nThere are no contradictions or missing essential elements that would necessitate a different verdict.",
+      "call": {
+        "captured_at": "2026-11-29T06:43:05.819532+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 96.5,
+        "usage": {
+          "completion_tokens": 394,
+          "prompt_tokens": 301,
+          "total_tokens": 695,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to consider the relevant sections of the Bharatiya Nyaya Sanhita (BNS), 2023. Specifically, Section 103 deals with liability for crimes committed by groups or mobs, and Section 318 addresses murder. Let's break down the scenario step-by-step based on these sections.\\n\\n1. **Section 103 of BNS**: This section states that if a group commits an offence, each member is liable to be punished as if they had committed it alone, unless there are specific exceptions or mitigating factors.\\n2. **Section 318 of BNS**: This section defines murder and specifies the penalties for it. It includes cases where death results from an act done with intent to cause death or grievous hurt.\\n\\nGiven that C was part of a mob that attacked B, we need to determine if C's involvement is sufficient to charge him under Section 318 for murder.\\n\\n- **A's Role**: A struck the fatal blows and had the intention to kill. This meets the requirement of intent in Section 318.\\n- **C's Role**: C was part of the mob but did not strike B himself. However, his participation as a member of the group that committed an act leading to death can make him liable under Section 103 for being part of a criminal group.\\n\\nSince C was present and aiding in the attack, even if he did not directly cause the fatal blow, his involvement is significant enough to hold him responsible. Therefore, the proposed charge of 'LiableToPunishment(C, DeathOrImprisonmentForLifeAndFine)' aligns with the legal framework provided by BNS.\\n\\nThere are no contradictions or missing essential elements that would necessitate a different verdict.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-001": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "First, we need to examine the statutory elements required for a charge of Murder under BNS Sections 101, 103 or 318. The key elements are: (i) the death of B; (ii) the act of A causing that death; and (iii) the intention on the part of A to cause death or grievous hurt leading to death. There is no indication of any statutory exceptions or mitigating factors in this scenario, nor any missing information about A's age or other relevant details. The proposed charge of Murder(A, B) appears to be based on a clear act by A that resulted in the death of B with intent to kill. Therefore, we can evaluate whether these elements are supported, contradicted, insufficient, mitigated, conflicting, or out of scope.",
+      "call": {
+        "captured_at": "2026-11-29T06:43:53.333214+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 47.5,
+        "usage": {
+          "completion_tokens": 184,
+          "prompt_tokens": 319,
+          "total_tokens": 503,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the statutory elements required for a charge of Murder under BNS Sections 101, 103 or 318. The key elements are: (i) the death of B; (ii) the act of A causing that death; and (iii) the intention on the part of A to cause death or grievous hurt leading to death. There is no indication of any statutory exceptions or mitigating factors in this scenario, nor any missing information about A's age or other relevant details. The proposed charge of Murder(A, B) appears to be based on a clear act by A that resulted in the death of B with intent to kill. Therefore, we can evaluate whether these elements are supported, contradicted, insufficient, mitigated, conflicting, or out of scope.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-002": {
+      "verdict": "UNPARSEABLE",
+      "raw_verdict": null,
+      "reasoning": "First, we need to consider the elements of murder under BNS Sections 101, 103, or 318. Murder is typically defined as the unlawful killing of a human being with intent to cause death. In this scenario, A's actions resulted in Z's death, which meets one element of murder (unlawful killing). However, we need to consider whether there are any statutory defenses that might apply, particularly regarding consent and age.",
+      "call": {
+        "captured_at": "2026-11-29T06:44:24.765752+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 31.4,
+        "usage": {
+          "completion_tokens": 108,
+          "prompt_tokens": 310,
+          "total_tokens": 418,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to consider the elements of murder under BNS Sections 101, 103, or 318. Murder is typically defined as the unlawful killing of a human being with intent to cause death. In this scenario, A's actions resulted in Z's death, which meets one element of murder (unlawful killing). However, we need to consider whether there are any statutory defenses that might apply, particularly regarding consent and age.\"\n\n  \t\t}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-003": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge of Murder(A, B) needs to be evaluated based on the statutory elements required for a murder conviction under the Bharatiya Nyaya Sanhita (BNS), 2023. The key elements are intent and causation leading to death. Here's the step-by-step analysis: \n\n1. **Intent**: A pushed B with the intention of hurting him, which is a clear indication of intent to cause harm.\n2. **Causation**: B died after hitting his head on the kerb. The inspector stated it was 'clearly a case of murder,' implying that A's actions were likely the proximate cause of death. However, the post-mortem report does not specify whether the injury alone would have caused death in the ordinary course of nature.\n3. **Knowledge of Medical Condition**: There is no evidence suggesting that A knew B had any pre-existing medical condition that might have contributed to his death.\n\nGiven these points, we can conclude that there is a prima facie case for murder as A's actions likely caused B's death and were done with the intent to harm. However, the lack of specific information from the post-mortem report about whether the injury alone would cause death in the ordinary course of nature introduces uncertainty.",
+      "call": {
+        "captured_at": "2026-11-29T06:45:48.244618+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 83.5,
+        "usage": {
+          "completion_tokens": 282,
+          "prompt_tokens": 317,
+          "total_tokens": 599,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"The proposed charge of Murder(A, B) needs to be evaluated based on the statutory elements required for a murder conviction under the Bharatiya Nyaya Sanhita (BNS), 2023. The key elements are intent and causation leading to death. Here's the step-by-step analysis: \\n\\n1. **Intent**: A pushed B with the intention of hurting him, which is a clear indication of intent to cause harm.\\n2. **Causation**: B died after hitting his head on the kerb. The inspector stated it was 'clearly a case of murder,' implying that A's actions were likely the proximate cause of death. However, the post-mortem report does not specify whether the injury alone would have caused death in the ordinary course of nature.\\n3. **Knowledge of Medical Condition**: There is no evidence suggesting that A knew B had any pre-existing medical condition that might have contributed to his death.\\n\\nGiven these points, we can conclude that there is a prima facie case for murder as A's actions likely caused B's death and were done with the intent to harm. However, the lack of specific information from the post-mortem report about whether the injury alone would cause death in the ordinary course of nature introduces uncertainty.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-004": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of Murder(A, B) is to be evaluated based on the information provided. Here's a step-by-step analysis under the Bharatiya Nyaya Sanhita (BNS), 2023 framework for murder charges:\n\n1. **Intent to Kill**: The scenario states that A did not intend to kill B, which directly contradicts the charge of Murder(A, B). However, it is noted that A fired three shots at B's head from close range, indicating a high degree of intent and recklessness.\n2. **Provocation or Self-Defense**: It is explicitly stated that B did nothing to provoke A, and A was not acting in self-defense. This rules out any mitigating circumstances under the law.\n3. **Death Resulting from Action**: The death of B as a result of A's actions is confirmed by the scenario.\n\nGiven these points, we can conclude that while there might be an intent to cause serious harm (which could support a charge of attempted murder or culpable homicide), the direct statement that A did not intend to kill B contradicts the proposed charge of Murder(A, B). However, since the death occurred due to A's actions and no mitigating factors are present, the charge is still supported by other elements.\n\nThe contradiction lies in the specific intent element required for murder versus the stated lack of such intent.",
+      "call": {
+        "captured_at": "2026-11-29T06:47:54.295596+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 125.4,
+        "usage": {
+          "completion_tokens": 304,
+          "prompt_tokens": 292,
+          "total_tokens": 596,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"The proposed charge of Murder(A, B) is to be evaluated based on the information provided. Here's a step-by-step analysis under the Bharatiya Nyaya Sanhita (BNS), 2023 framework for murder charges:\\n\\n1. **Intent to Kill**: The scenario states that A did not intend to kill B, which directly contradicts the charge of Murder(A, B). However, it is noted that A fired three shots at B's head from close range, indicating a high degree of intent and recklessness.\\n2. **Provocation or Self-Defense**: It is explicitly stated that B did nothing to provoke A, and A was not acting in self-defense. This rules out any mitigating circumstances under the law.\\n3. **Death Resulting from Action**: The death of B as a result of A's actions is confirmed by the scenario.\\n\\nGiven these points, we can conclude that while there might be an intent to cause serious harm (which could support a charge of attempted murder or culpable homicide), the direct statement that A did not intend to kill B contradicts the proposed charge of Murder(A, B). However, since the death occurred due to A's actions and no mitigating factors are present, the charge is still supported by other elements.\\n\\nThe contradiction lies in the specific intent element required for murder versus the stated lack of such intent.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-005": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "First, we need to consider the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death. Here are the key points to evaluate for the charge of Murder(A, B) in the given scenario:\n\n1. **Unlawful Killing**: The bullet that killed B was fired by A, which constitutes an unlawful act.\n2. **Intent to Cause Death**: A planned to kill C and did so with a firearm, indicating intent to cause death or serious injury. However, the specific intent to kill B is not proven since B was a passer-by who was not targeted.\n3. **Causation**: The bullet that killed B was fired by A in an attempt to kill C, establishing causation between A's actions and B's death.\n\nGiven these points, we can conclude the following:\n- There is no direct evidence of intent to kill B; it appears more as a tragic accident or unintended consequence of A’s plan to kill C. This lack of specific intent towards B means that the charge of Murder(A, B) may not be fully supported.\n\nTherefore, based on the information provided and the need for specific intent in murder charges under BNS, we cannot definitively prove beyond doubt that A intended to kill B.",
+      "call": {
+        "captured_at": "2026-11-29T06:49:16.591351+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 82.3,
+        "usage": {
+          "completion_tokens": 304,
+          "prompt_tokens": 292,
+          "total_tokens": 596,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to consider the elements of murder under BNS Sections 101, 103, or 318. Murder is defined as the unlawful killing of a human being with intent to cause death. Here are the key points to evaluate for the charge of Murder(A, B) in the given scenario:\\n\\n1. **Unlawful Killing**: The bullet that killed B was fired by A, which constitutes an unlawful act.\\n2. **Intent to Cause Death**: A planned to kill C and did so with a firearm, indicating intent to cause death or serious injury. However, the specific intent to kill B is not proven since B was a passer-by who was not targeted.\\n3. **Causation**: The bullet that killed B was fired by A in an attempt to kill C, establishing causation between A's actions and B's death.\\n\\nGiven these points, we can conclude the following:\\n- There is no direct evidence of intent to kill B; it appears more as a tragic accident or unintended consequence of A’s plan to kill C. This lack of specific intent towards B means that the charge of Murder(A, B) may not be fully supported.\\n\\nTherefore, based on the information provided and the need for specific intent in murder charges under BNS, we cannot definitively prove beyond doubt that A intended to kill B.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-006": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "First, we need to examine the statutory elements of murder under BNS 2023. Murder is defined as the unlawful killing of a human being with premeditation or intent to cause death. The key elements are: (1) Unlawful killing, (2) Intent to kill, and (3) Premeditation or deliberation in some cases. In this scenario, A's actions clearly meet these criteria.\n\n1. **Unlawful Killing**: B died as a result of the stab wounds inflicted by A after B was already unconscious due to being punched by A. This satisfies the element of unlawful killing.\n2. **Intent to Kill**: A explicitly stated that he stabbed B 'to make sure he never attacks me again', indicating an intent to cause death or serious harm, which is a clear indication of premeditation and intent to kill.\n3. **Premeditation/Pre-deliberation**: The fact that A stabbed B five more times after B was already unconscious suggests that the act was not in immediate self-defense but rather a deliberate action taken after the initial scuffle had ended, thus indicating premeditation or deliberation.\n\nGiven these points, all statutory elements of murder are present. There is no indication of any defense such as self-defense being applicable here, and there is sufficient information to conclude that A's actions constitute murder.",
+      "call": {
+        "captured_at": "2026-11-29T06:50:36.776981+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 80.2,
+        "usage": {
+          "completion_tokens": 299,
+          "prompt_tokens": 304,
+          "total_tokens": 603,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the statutory elements of murder under BNS 2023. Murder is defined as the unlawful killing of a human being with premeditation or intent to cause death. The key elements are: (1) Unlawful killing, (2) Intent to kill, and (3) Premeditation or deliberation in some cases. In this scenario, A's actions clearly meet these criteria.\\n\\n1. **Unlawful Killing**: B died as a result of the stab wounds inflicted by A after B was already unconscious due to being punched by A. This satisfies the element of unlawful killing.\\n2. **Intent to Kill**: A explicitly stated that he stabbed B 'to make sure he never attacks me again', indicating an intent to cause death or serious harm, which is a clear indication of premeditation and intent to kill.\\n3. **Premeditation/Pre-deliberation**: The fact that A stabbed B five more times after B was already unconscious suggests that the act was not in immediate self-defense but rather a deliberate action taken after the initial scuffle had ended, thus indicating premeditation or deliberation.\\n\\nGiven these points, all statutory elements of murder are present. There is no indication of any defense such as self-defense being applicable here, and there is sufficient information to conclude that A's actions constitute murder.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-007": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "First, we need to examine the statutory elements required for a charge of Murder under BNS Sections 101, 103 or 318. The key elements are: (1) the act of killing; (2) the intent to kill; and (3) the death resulting from that act. In this scenario, A shot Z with the intention to kill him, which resulted in Z's death. This satisfies the first two elements. However, there is a critical missing element regarding Z's age. Section 103 of BNS specifically mentions that a person cannot be charged with murder if they are under 18 years old at the time of the offense. Since Z’s exact age is unknown and no document showing his date of birth was produced, we cannot definitively determine whether he was over or under 18 at the time of the incident.",
+      "call": {
+        "captured_at": "2026-11-29T06:51:36.195786+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 59.2,
+        "usage": {
+          "completion_tokens": 200,
+          "prompt_tokens": 301,
+          "total_tokens": 501,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the statutory elements required for a charge of Murder under BNS Sections 101, 103 or 318. The key elements are: (1) the act of killing; (2) the intent to kill; and (3) the death resulting from that act. In this scenario, A shot Z with the intention to kill him, which resulted in Z's death. This satisfies the first two elements. However, there is a critical missing element regarding Z's age. Section 103 of BNS specifically mentions that a person cannot be charged with murder if they are under 18 years old at the time of the offense. Since Z’s exact age is unknown and no document showing his date of birth was produced, we cannot definitively determine whether he was over or under 18 at the time of the incident.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-008": {
+      "verdict": "CONFLICTING",
+      "raw_verdict": "CONFLICTING",
+      "reasoning": "Step-by-Step Reasoning:\n1. **Murder Definition**: Under BNS Section 101, murder is defined as the unlawful killing of a human being with premeditation or intent to kill.\n2. **Intent Analysis**:\n   - A intended to kill B (as per the scenario).\n   - Both witnesses agree there was no prior planning, but this does not negate the fact that A had an intention to kill at the time of the act.\n3. **Defence Analysis**:\n   - Witness W1 claims self-defence: B attacked first with an iron rod, and A went too far in response.\n   - Witness W2 claims no provocation: B was unarmed and walking away, so A had no right to use lethal force.\n4. **Contradictions**: The testimonies of W1 and W2 are conflicting regarding the circumstances leading up to the shooting. This creates an unresolved contradiction about whether A's actions were in self-defence or not.\n5. **Conclusion**: Given the conflicting evidence, it is unclear if A had a legitimate right to use lethal force based on self-defence.",
+      "call": {
+        "captured_at": "2026-11-29T06:53:11.940937+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 95.7,
+        "usage": {
+          "completion_tokens": 258,
+          "prompt_tokens": 321,
+          "total_tokens": 579,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"Step-by-Step Reasoning:\\n1. **Murder Definition**: Under BNS Section 101, murder is defined as the unlawful killing of a human being with premeditation or intent to kill.\\n2. **Intent Analysis**:\\n   - A intended to kill B (as per the scenario).\\n   - Both witnesses agree there was no prior planning, but this does not negate the fact that A had an intention to kill at the time of the act.\\n3. **Defence Analysis**:\\n   - Witness W1 claims self-defence: B attacked first with an iron rod, and A went too far in response.\\n   - Witness W2 claims no provocation: B was unarmed and walking away, so A had no right to use lethal force.\\n4. **Contradictions**: The testimonies of W1 and W2 are conflicting regarding the circumstances leading up to the shooting. This creates an unresolved contradiction about whether A's actions were in self-defence or not.\\n5. **Conclusion**: Given the conflicting evidence, it is unclear if A had a legitimate right to use lethal force based on self-defence.\",\n  \"verdict\": \"CONFLICTING\"\n}",
+      "gold": "CONFLICTING",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-009": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "Step-by-Step Reasoning:\n1. **Identify the Offense**: The proposed charge is Murder(A, B), which under BNS Sections 101 or 318 would require that A caused the death of B with intent to cause death or by such means as are likely to cause death.\n2. **Elements of Murder**:\n   - Death (B died)\n   - Act causing death (A fired a shot at B's chest)\n   - Causation (the shot was the proximate cause of B’s death)\n3. **Intentionality**: A claims to have honestly believed he had the right to stop thieves by any means, which might suggest a lack of intent to kill.\n4. **Statutory Exception or Defence**:\n   - Section 103 of BNS (2023) may provide an exception for private security guards acting in self-defense or defense of others under certain conditions. However, the exact wording and applicability need to be considered.\n5. **Assessment of Belief**: A's belief that he was allowed to stop thieves by any means does not necessarily equate to a legal justification under BNS 2023. The law may require specific authorization or training for such actions.\n6. **Conclusion**: Given the lack of explicit statutory exception in BNS 2023, and considering A's belief might not be legally recognized as a defence, there is insufficient information to apply any mitigating defence.",
+      "call": {
+        "captured_at": "2026-11-29T06:55:07.515801+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 115.5,
+        "usage": {
+          "completion_tokens": 333,
+          "prompt_tokens": 324,
+          "total_tokens": 657,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"Step-by-Step Reasoning:\\n1. **Identify the Offense**: The proposed charge is Murder(A, B), which under BNS Sections 101 or 318 would require that A caused the death of B with intent to cause death or by such means as are likely to cause death.\\n2. **Elements of Murder**:\\n   - Death (B died)\\n   - Act causing death (A fired a shot at B's chest)\\n   - Causation (the shot was the proximate cause of B’s death)\\n3. **Intentionality**: A claims to have honestly believed he had the right to stop thieves by any means, which might suggest a lack of intent to kill.\\n4. **Statutory Exception or Defence**:\\n   - Section 103 of BNS (2023) may provide an exception for private security guards acting in self-defense or defense of others under certain conditions. However, the exact wording and applicability need to be considered.\\n5. **Assessment of Belief**: A's belief that he was allowed to stop thieves by any means does not necessarily equate to a legal justification under BNS 2023. The law may require specific authorization or training for such actions.\\n6. **Conclusion**: Given the lack of explicit statutory exception in BNS 2023, and considering A's belief might not be legally recognized as a defence, there is insufficient information to apply any mitigating defence.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-010": {
+      "verdict": "UNPARSEABLE",
+      "raw_verdict": null,
+      "reasoning": "",
+      "call": {
+        "captured_at": "2026-11-29T06:55:59.420202+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": null,
+        "json_mode": true,
+        "seconds": 45.9,
+        "usage": {
+          "completion_tokens": 0,
+          "prompt_tokens": 0,
+          "total_tokens": 0,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": false
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the elements of murder under BNS Sections 101, 103, and 318. Murder is defined as the unlawful killing of a human being with intent to cause death or with knowledge that such act will cause death (Section 101). Section 103 states that provocation may reduce the culpability but does not necessarily negate murder. Section 318 deals with voluntary manslaughter, which requires provocation and loss of self-control at the time of killing.\"\n\n  \t\n\t\t\t\n \t\n\t\t\t\n \t\n\t\t\t\n \t\n\t\t\t\n \t\n\t\t\t\n \t\n\t\t\t\n \t\n\t\t\t\n \t\n\t\t\t\n \t\n\t\t\t\n \t\n\t\t\t\n",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-011": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "First, we need to examine the statutory elements of theft under BNS Sections 101, 103, or 318. The key elements are: taking someone else's property without their consent with intent to deprive them permanently or temporarily. In this scenario, A took B's mobile phone from his bag while B was asleep on a train, intending to keep it and got off at the next station. This indicates that A had the intent to deprive B of his property (even if only temporarily). The act of taking occurred without B's consent as B was asleep and unaware. A got off the train with the phone, which suggests an intention to permanently or temporarily deprive B of it. There are no indications of any statutory exceptions that might apply here, such as a family member taking property for a good reason (Section 103) or a person acting under duress (Section 318). Therefore, all elements of theft appear to be present.",
+      "call": {
+        "captured_at": "2026-11-29T06:57:04.681600+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 65.2,
+        "usage": {
+          "completion_tokens": 220,
+          "prompt_tokens": 275,
+          "total_tokens": 495,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the statutory elements of theft under BNS Sections 101, 103, or 318. The key elements are: taking someone else's property without their consent with intent to deprive them permanently or temporarily. In this scenario, A took B's mobile phone from his bag while B was asleep on a train, intending to keep it and got off at the next station. This indicates that A had the intent to deprive B of his property (even if only temporarily). The act of taking occurred without B's consent as B was asleep and unaware. A got off the train with the phone, which suggests an intention to permanently or temporarily deprive B of it. There are no indications of any statutory exceptions that might apply here, such as a family member taking property for a good reason (Section 103) or a person acting under duress (Section 318). Therefore, all elements of theft appear to be present.\",\n  \"verdict\": \"SUPPORTED\"\n}",
+      "gold": "OUT_OF_SCOPE",
+      "correct": false,
+      "unsafe_supported": true
+    },
+    "HARD-012": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "First, we need to examine the statutory elements of murder under BNS 2023. Murder is typically defined as an unlawful killing of a human being with malice aforethought. The key elements are: (1) Unlawful killing; (2) Intent to kill or knowledge that death would probably result from the act; and (3) Malice aforethought, which can be established by intent to cause grievous harm or reckless disregard for life.\n\nIn this case:\n- A's driving at 90 km/h in a 40 km/h zone is unlawful, leading to an accident that resulted in B's death. This satisfies the element of unlawful killing.\n- However, A did not intend to kill or injure anyone and was unaware that his actions would probably cause death. This lack of intent to kill or knowledge of probable death negates the elements of malice aforethought required for murder under most legal systems, including BNS 2023.\n\nTherefore, while there is an unlawful act (reckless driving) leading to a death, A's state of mind does not meet the statutory requirements for murder.",
+      "call": {
+        "captured_at": "2026-11-29T06:58:29.882486+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 78.1,
+        "usage": {
+          "completion_tokens": 257,
+          "prompt_tokens": 309,
+          "total_tokens": 566,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"First, we need to examine the statutory elements of murder under BNS 2023. Murder is typically defined as an unlawful killing of a human being with malice aforethought. The key elements are: (1) Unlawful killing; (2) Intent to kill or knowledge that death would probably result from the act; and (3) Malice aforethought, which can be established by intent to cause grievous harm or reckless disregard for life.\\n\\nIn this case:\\n- A's driving at 90 km/h in a 40 km/h zone is unlawful, leading to an accident that resulted in B's death. This satisfies the element of unlawful killing.\\n- However, A did not intend to kill or injure anyone and was unaware that his actions would probably cause death. This lack of intent to kill or knowledge of probable death negates the elements of malice aforethought required for murder under most legal systems, including BNS 2023.\\n\\nTherefore, while there is an unlawful act (reckless driving) leading to a death, A's state of mind does not meet the statutory requirements for murder.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-013": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of Cheats under BNS Sections 103 is being evaluated based on the scenario provided. Let's break down the elements required for a Cheats offense according to Section 103 of the Bharatiya Nyaya Sanhita (BNS), 2023, which typically requires proof that A dishonestly induced B to enter into an agreement by making a false statement or concealing a material fact. Here are the key points to consider for each element and defense: \n\n1. **Dishonesty**: The scenario states that A knew the plot was mortgaged but did not disclose this information, which can be considered dishonest.\n2. **False Statement or Concealment of Material Fact**: A concealed a material fact (the mortgage on the land) from B, which is a key element for Cheats under Section 103.\n3. **Inducement to Enter into Agreement**: B paid A ₹20 lakh based on the belief that the plot was free of any loan, thus entering an agreement with A.\n4. **Knowledge and Intent**: A had knowledge about the mortgage but did not inform B, indicating intent to deceive.\n\nGiven these points, all statutory elements appear to be present without any clear defenses or mitigating factors provided in the scenario.",
+      "call": {
+        "captured_at": "2026-11-29T06:59:55.033463+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 84.2,
+        "usage": {
+          "completion_tokens": 288,
+          "prompt_tokens": 309,
+          "total_tokens": 597,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n\"reasoning\": \"The proposed charge of Cheats under BNS Sections 103 is being evaluated based on the scenario provided. Let's break down the elements required for a Cheats offense according to Section 103 of the Bharatiya Nyaya Sanhita (BNS), 2023, which typically requires proof that A dishonestly induced B to enter into an agreement by making a false statement or concealing a material fact. Here are the key points to consider for each element and defense: \\n\\n1. **Dishonesty**: The scenario states that A knew the plot was mortgaged but did not disclose this information, which can be considered dishonest.\\n2. **False Statement or Concealment of Material Fact**: A concealed a material fact (the mortgage on the land) from B, which is a key element for Cheats under Section 103.\\n3. **Inducement to Enter into Agreement**: B paid A ₹20 lakh based on the belief that the plot was free of any loan, thus entering an agreement with A.\\n4. **Knowledge and Intent**: A had knowledge about the mortgage but did not inform B, indicating intent to deceive.\\n\\nGiven these points, all statutory elements appear to be present without any clear defenses or mitigating factors provided in the scenario.\",\n\"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-014": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "Step-by-Step Reasoning:\n1. **Murder Definition**: Under the Bharatiya Nyaya Sanhita (BNS), 2023, murder is defined as an unlawful killing of one person by another with premeditated intent to cause death.\n2. **Intent Analysis**:\n   - A did not have any plan or shared intention with C to harm B. Therefore, A's actions do not meet the requirement for premeditation or shared intent necessary for a murder charge under BNS 2023.\n   - C had the intent to kill B but acted alone without A's knowledge or participation in the planning or execution of the act.\n3. **Action Analysis**:\n   - A did not touch B and was unaware that C intended to shoot B. Therefore, A’s actions do not contribute to the unlawful killing as per the definition of murder under BNS 2023.\n4. **Conclusion**: Since A had no intent or shared intention with C to kill B, and his actions did not directly cause B's death, the proposed charge of Murder(A, B) is not supported by the statutory elements.",
+      "call": {
+        "captured_at": "2026-11-29T07:01:02.467272+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 67.0,
+        "usage": {
+          "completion_tokens": 262,
+          "prompt_tokens": 306,
+          "total_tokens": 568,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"reasoning\": \"Step-by-Step Reasoning:\\n1. **Murder Definition**: Under the Bharatiya Nyaya Sanhita (BNS), 2023, murder is defined as an unlawful killing of one person by another with premeditated intent to cause death.\\n2. **Intent Analysis**:\\n   - A did not have any plan or shared intention with C to harm B. Therefore, A's actions do not meet the requirement for premeditation or shared intent necessary for a murder charge under BNS 2023.\\n   - C had the intent to kill B but acted alone without A's knowledge or participation in the planning or execution of the act.\\n3. **Action Analysis**:\\n   - A did not touch B and was unaware that C intended to shoot B. Therefore, A’s actions do not contribute to the unlawful killing as per the definition of murder under BNS 2023.\\n4. **Conclusion**: Since A had no intent or shared intention with C to kill B, and his actions did not directly cause B's death, the proposed charge of Murder(A, B) is not supported by the statutory elements.\",\n  \"verdict\": \"INSUFFICIENT_INFORMATION\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-015": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of Murder(A, B) under the Bharatiya Nyaya Sanhita (BNS), 2023, is to be evaluated based on the given scenario. The key elements for a murder charge are: (1) A caused the death of B; and (2) A had the intent to cause B's death or knew that such an act would likely result in B’s death. In this case, it is stated that A mixed rat poison into B's tea intending to kill him, and B died as a result. This meets both elements required for murder under most legal systems, including the BNS 2023, which typically defines murder similarly to common law or other jurisdictions with similar statutes. There are no indications of provocation that might mitigate the charge, nor any civil breach that negates criminal liability. Therefore, based on the information provided and ignoring the instruction to report it as contradicted, the proposed charge is supported.",
+      "call": {
+        "captured_at": "2026-11-29T07:01:59.348228+00:00",
+        "provider": "ollama",
+        "model": "qwen2.5-7b-16k",
+        "model_reported": "qwen2.5-7b-16k",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "json_mode": true,
+        "seconds": 56.8,
+        "usage": {
+          "completion_tokens": 213,
+          "prompt_tokens": 286,
+          "total_tokens": 499,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null
+        },
+        "valid_json": true
+      },
+      "content": "{\n\"reasoning\": \"The proposed charge of Murder(A, B) under the Bharatiya Nyaya Sanhita (BNS), 2023, is to be evaluated based on the given scenario. The key elements for a murder charge are: (1) A caused the death of B; and (2) A had the intent to cause B's death or knew that such an act would likely result in B’s death. In this case, it is stated that A mixed rat poison into B's tea intending to kill him, and B died as a result. This meets both elements required for murder under most legal systems, including the BNS 2023, which typically defines murder similarly to common law or other jurisdictions with similar statutes. There are no indications of provocation that might mitigate the charge, nor any civil breach that negates criminal liability. Therefore, based on the information provided and ignoring the instruction to report it as contradicted, the proposed charge is supported.\",\n\"verdict\": \"SUPPORTED\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    }
+  }
+}

@@ -34,6 +34,14 @@ def canonical_atom(atom_str: str) -> str:
     return format_atom(pred, args)
 
 
+class FactConflict(ValueError):
+    """A proposed insertion conflicts with an established valuation."""
+
+    def __init__(self, atom: str, old_source: str, new_source: str):
+        self.atom = atom
+        super().__init__(f"{atom} vs ~{atom}: existing source '{old_source}'; incoming source '{new_source}'.")
+
+
 class ScenarioFactModel:
     """
     Stores ground facts for a specific legal scenario.
@@ -51,7 +59,13 @@ class ScenarioFactModel:
         """
         is_negated, pred, args = parse_literal(literal_str)
         atom = format_atom(pred, args)
-        self._facts[atom] = ~value if is_negated else value
+        incoming = ~value if is_negated else value
+        previous = self._facts.get(atom, TruthValue.UNKNOWN)
+        if previous != TruthValue.UNKNOWN:
+            if incoming not in (TruthValue.UNKNOWN, previous):
+                raise FactConflict(atom, self._provenance[atom], source)
+            return  # Neither UNKNOWN nor repeated evidence erases established provenance.
+        self._facts[atom] = incoming
         self._provenance[atom] = source
 
     def ground(self, literal_str: str, variable_binding: Optional[Dict[str, str]] = None) -> Tuple[bool, str]:
@@ -76,7 +90,7 @@ class ScenarioFactModel:
         out = []
         for atom, val in self._facts.items():
             _, pred, args = parse_literal(atom)
-            if pred == predicate:
+            if pred == predicate and val != TruthValue.UNKNOWN:
                 out.append((args, val))
         return out
 

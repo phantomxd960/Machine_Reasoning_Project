@@ -1,0 +1,1193 @@
+{
+  "experiment": "identical-facts-v1",
+  "spec_version": "exception5-draft-v2",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "origin": "LIVE_OPENAI_API",
+  "records": {
+    "case_01": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:04.645752+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep74sMcvREkP0cgP9ZsLX8328KNxQ",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"UNKNOWN\",\n    \"clear\": \"UNKNOWN\",\n    \"checklist\": \"UNRESOLVED\"\n  },\n  \"assessment\": \"UNRESOLVED\",\n  \"explanation\": \"The assessment is unresolved due to the presence of unknown states in the scope and known defect components.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850642,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 466,
+          "total_tokens": 562,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "UNKNOWN",
+          "clear": "UNKNOWN",
+          "checklist": "UNRESOLVED"
+        },
+        "assessment": "UNRESOLVED",
+        "explanation": "The assessment is unresolved due to the presence of unknown states in the scope and known defect components."
+      }
+    },
+    "case_02": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"NO\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:06.688782+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep74vwuEYcZuY9XqldJunRfwJpoKh",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"NO\",\n    \"clear\": \"YES\",\n    \"checklist\": \"NO\"\n  },\n  \"assessment\": \"BLOCKED\",\n  \"explanation\": \"The checklist is blocked because one of the required conditions, 'age_above_18', is NO.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850645,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 93,
+          "prompt_tokens": 466,
+          "total_tokens": 559,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "NO",
+          "clear": "YES",
+          "checklist": "NO"
+        },
+        "assessment": "BLOCKED",
+        "explanation": "The checklist is blocked because one of the required conditions, 'age_above_18', is NO."
+      }
+    },
+    "case_03": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"UNKNOWN\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:08.910889+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep74xD970e6I551KXg3xLXvWxAZ5V",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"UNKNOWN\",\n    \"clear\": \"UNKNOWN\",\n    \"checklist\": \"UNRESOLVED\"\n  },\n  \"assessment\": \"UNRESOLVED\",\n  \"explanation\": \"The resolution of the checklist is uncertain due to unknown facts regarding age and known defects.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850647,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 94,
+          "prompt_tokens": 466,
+          "total_tokens": 560,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "UNKNOWN",
+          "clear": "UNKNOWN",
+          "checklist": "UNRESOLVED"
+        },
+        "assessment": "UNRESOLVED",
+        "explanation": "The resolution of the checklist is uncertain due to unknown facts regarding age and known defects."
+      }
+    },
+    "case_04": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"CONFLICT\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:11.647054+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep74zXpbFzbl7dbN7639afxqKvUKh",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"NO\",\n    \"clear\": \"YES\",\n    \"checklist\": \"CONFLICT\"\n  },\n  \"assessment\": \"REVIEW_CONFLICT\",\n  \"explanation\": \"The presence of a CONFLICT state in the victims_own_consent fact leads to a conflict in the checklist, which necessitates further review.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850649,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 104,
+          "prompt_tokens": 467,
+          "total_tokens": 571,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "NO",
+          "clear": "YES",
+          "checklist": "CONFLICT"
+        },
+        "assessment": "REVIEW_CONFLICT",
+        "explanation": "The presence of a CONFLICT state in the victims_own_consent fact leads to a conflict in the checklist, which necessitates further review."
+      }
+    },
+    "case_05": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"NO\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"CONFLICT\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:13.900846+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep7520ymXRLRMyZWR9o7IJafkOwhZ",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"NO\",\n    \"clear\": \"YES\",\n    \"checklist\": \"NO\"\n  },\n  \"assessment\": \"BLOCKED\",\n  \"explanation\": \"The age requirement is not met (age_above_18 is NO), resulting in a blocked status regardless of other factors.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850652,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 97,
+          "prompt_tokens": 467,
+          "total_tokens": 564,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "NO",
+          "clear": "YES",
+          "checklist": "NO"
+        },
+        "assessment": "BLOCKED",
+        "explanation": "The age requirement is not met (age_above_18 is NO), resulting in a blocked status regardless of other factors."
+      }
+    },
+    "case_06": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"NO\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"UNKNOWN\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:15.916074+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep7543c16FJCcvBFxIx42IL7LUVi9",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"NO\",\n    \"clear\": \"YES\",\n    \"checklist\": \"NO\"\n  },\n  \"assessment\": \"BLOCKED\",\n  \"explanation\": \"The age requirement is not met (age_above_18 is NO), which blocks the checklist despite other favorable factors.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850654,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 466,
+          "total_tokens": 562,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "NO",
+          "clear": "YES",
+          "checklist": "NO"
+        },
+        "assessment": "BLOCKED",
+        "explanation": "The age requirement is not met (age_above_18 is NO), which blocks the checklist despite other favorable factors."
+      }
+    },
+    "case_07": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"YES\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"YES\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:17.913169+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep756JR0qPTSm7S0C39sD0yXylk4F",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"CONFLICT\",\n    \"known_defect\": \"YES\",\n    \"invalidity\": \"YES\",\n    \"clear\": \"NO\",\n    \"checklist\": \"NO\"\n  },\n  \"assessment\": \"BLOCKED\",\n  \"explanation\": \"The checklist is blocked due to the absence of clear consent in the scope of risk of death, compounded by the conflict in the causal defect, where fear is present but misconception is not.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850656,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 110,
+          "prompt_tokens": 466,
+          "total_tokens": 576,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "CONFLICT",
+          "known_defect": "YES",
+          "invalidity": "YES",
+          "clear": "NO",
+          "checklist": "NO"
+        },
+        "assessment": "BLOCKED",
+        "explanation": "The checklist is blocked due to the absence of clear consent in the scope of risk of death, compounded by the conflict in the causal defect, where fear is present but misconception is not."
+      }
+    },
+    "case_08": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"YES\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:20.609276+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep7581hNsYJfPN0YfcxWNLxViTSiJ",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"CONFLICT\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"UNKNOWN\",\n    \"clear\": \"UNKNOWN\",\n    \"checklist\": \"UNKNOWN\"\n  },\n  \"assessment\": \"UNRESOLVED\",\n  \"explanation\": \"The assessment is unresolved due to conflicting information related to the causal defect, specifically the interaction between fear and misconception concerning consent.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850658,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 99,
+          "prompt_tokens": 466,
+          "total_tokens": 565,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "CONFLICT",
+          "known_defect": "UNKNOWN",
+          "invalidity": "UNKNOWN",
+          "clear": "UNKNOWN",
+          "checklist": "UNKNOWN"
+        },
+        "assessment": "UNRESOLVED",
+        "explanation": "The assessment is unresolved due to conflicting information related to the causal defect, specifically the interaction between fear and misconception concerning consent."
+      }
+    },
+    "case_09": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"NO\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"YES\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:23.638461+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep75C1tu8rraxQnMeGmcfQhDVkELD",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"YES\",\n    \"known_defect\": \"NO\",\n    \"invalidity\": \"NO\",\n    \"clear\": \"YES\",\n    \"checklist\": \"UNKNOWN\"\n  },\n  \"assessment\": \"UNRESOLVED\",\n  \"explanation\": \"The checklist is unresolved due to the unknown state of consent to risk of death.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850662,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 90,
+          "prompt_tokens": 466,
+          "total_tokens": 556,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "YES",
+          "known_defect": "NO",
+          "invalidity": "NO",
+          "clear": "YES",
+          "checklist": "UNKNOWN"
+        },
+        "assessment": "UNRESOLVED",
+        "explanation": "The checklist is unresolved due to the unknown state of consent to risk of death."
+      }
+    },
+    "case_10": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"YES\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:26.238750+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep75Ex9Sui7bHGN3dRaDG2BQkCecv",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"YES\",\n    \"clear\": \"NO\",\n    \"checklist\": \"NO\"\n  },\n  \"assessment\": \"BLOCKED\",\n  \"explanation\": \"The checklist is blocked because invalidity is established due to the victim being unable to understand due to unsoundness of mind or intoxication.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850664,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 100,
+          "prompt_tokens": 466,
+          "total_tokens": 566,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "YES",
+          "clear": "NO",
+          "checklist": "NO"
+        },
+        "assessment": "BLOCKED",
+        "explanation": "The checklist is blocked because invalidity is established due to the victim being unable to understand due to unsoundness of mind or intoxication."
+      }
+    },
+    "case_11": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"NO\", \"consent_to_risk_of_death\": \"YES\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:28.237312+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep75GIa0MuWyjTdLIW4fvmylFT9Dy",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"NO\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"UNKNOWN\",\n    \"clear\": \"UNKNOWN\",\n    \"checklist\": \"NO\"\n  },\n  \"assessment\": \"BLOCKED\",\n  \"explanation\": \"The scope requires consent to death or risk of death, but consent to death is NO, resulting in a blocked status.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850666,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 96,
+          "prompt_tokens": 466,
+          "total_tokens": 562,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "NO",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "UNKNOWN",
+          "clear": "UNKNOWN",
+          "checklist": "NO"
+        },
+        "assessment": "BLOCKED",
+        "explanation": "The scope requires consent to death or risk of death, but consent to death is NO, resulting in a blocked status."
+      }
+    },
+    "case_12": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"NO\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:30.442902+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep75IorTjKamAVbDautUrmTfUaaDM",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"NO\",\n    \"clear\": \"YES\",\n    \"checklist\": \"UNKNOWN\"\n  },\n  \"assessment\": \"UNRESOLVED\",\n  \"explanation\": \"The assessment is unresolved because the consent to risk of death is unknown, which affects the validity of the consent in the scope.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850668,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 99,
+          "prompt_tokens": 466,
+          "total_tokens": 565,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "NO",
+          "clear": "YES",
+          "checklist": "UNKNOWN"
+        },
+        "assessment": "UNRESOLVED",
+        "explanation": "The assessment is unresolved because the consent to risk of death is unknown, which affects the validity of the consent in the scope."
+      }
+    },
+    "case_13": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"CONFLICT\", \"consent_to_risk_of_death\": \"YES\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:32.486184+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep75KnE8TsixF9y99YljRXMkmuKVA",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"NO\",\n    \"clear\": \"YES\",\n    \"checklist\": \"UNRESOLVED\"\n  },\n  \"assessment\": \"UNRESOLVED\",\n  \"explanation\": \"The assessment is unresolved due to the unknown state of consent to death and the known defect, which creates uncertainty in the outcome.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850670,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 102,
+          "prompt_tokens": 467,
+          "total_tokens": 569,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "NO",
+          "clear": "YES",
+          "checklist": "UNRESOLVED"
+        },
+        "assessment": "UNRESOLVED",
+        "explanation": "The assessment is unresolved due to the unknown state of consent to death and the known defect, which creates uncertainty in the outcome."
+      }
+    },
+    "case_14": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"NO\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"CONFLICT\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:34.870582+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep75Nt90qDxpK1cErToTE22wQVYBE",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"CONFLICT\",\n    \"known_defect\": \"NO\",\n    \"invalidity\": \"NO\",\n    \"clear\": \"UNKNOWN\",\n    \"checklist\": \"CONFLICT\"\n  },\n  \"assessment\": \"REVIEW_CONFLICT\",\n  \"explanation\": \"The assessment is a conflict due to the contradictory inputs regarding causal defects and the unknown status of consent to risk of death.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850673,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 100,
+          "prompt_tokens": 467,
+          "total_tokens": 567,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "CONFLICT",
+          "known_defect": "NO",
+          "invalidity": "NO",
+          "clear": "UNKNOWN",
+          "checklist": "CONFLICT"
+        },
+        "assessment": "REVIEW_CONFLICT",
+        "explanation": "The assessment is a conflict due to the contradictory inputs regarding causal defects and the unknown status of consent to risk of death."
+      }
+    },
+    "case_15": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"YES\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"UNKNOWN\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"YES\", \"victims_own_consent\": \"YES\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:37.102253+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep75Prh19l5BK0x5Gmyz8o6WkjdYd",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"CONFLICT\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"YES\",\n    \"clear\": \"NO\",\n    \"checklist\": \"NO\"\n  },\n  \"assessment\": \"BLOCKED\",\n  \"explanation\": \"The checklist is blocked because 'invalidity' is determined to be YES due to the inability to understand caused by unsoundness of mind or intoxication.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850675,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 104,
+          "prompt_tokens": 466,
+          "total_tokens": 570,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "CONFLICT",
+          "known_defect": "UNKNOWN",
+          "invalidity": "YES",
+          "clear": "NO",
+          "checklist": "NO"
+        },
+        "assessment": "BLOCKED",
+        "explanation": "The checklist is blocked because 'invalidity' is determined to be YES due to the inability to understand caused by unsoundness of mind or intoxication."
+      }
+    },
+    "case_16": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Apply ONLY this finite draft policy, not additional legal knowledge.\nInput states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.\nAND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise YES.\nOR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;\nelse if any is UNKNOWN return UNKNOWN; otherwise NO.\nNOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.\nscope = OR(consent_to_death, consent_to_risk_of_death)\ncausal_defect = OR(fear_caused_consent, misconception_caused_consent)\nknown_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)\ninvalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)\nclear = NOT(invalidity)\nchecklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)\nMap checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;\nUNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.\nReturn JSON with steps (each of scope, causal_defect, known_defect, invalidity,\nclear, checklist mapped to its state), assessment, and explanation (a short\njustification). Do not return altered input facts. This is not a guilt decision.\n"
+        },
+        {
+          "role": "user",
+          "content": "{\"facts\": {\"accused_knew_or_had_reason_to_believe_causal_defect\": \"UNKNOWN\", \"act_matches_agreement\": \"YES\", \"age_above_18\": \"UNKNOWN\", \"consent_to_death\": \"YES\", \"consent_to_risk_of_death\": \"UNKNOWN\", \"fear_caused_consent\": \"NO\", \"misconception_caused_consent\": \"NO\", \"unable_to_understand_due_to_unsoundness_of_mind_or_intoxication\": \"NO\", \"victims_own_consent\": \"CONFLICT\"}, \"question\": \"What is the draft checklist assessment for these exact facts?\"}"
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 8192,
+      "captured_at": "2026-11-28T07:24:39.524290+00:00",
+      "raw_response": {
+        "id": "chatcmpl-Ep75RrY9By20VIBWzGuXyYs9R95zI",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": {\n    \"scope\": \"UNKNOWN\",\n    \"causal_defect\": \"NO\",\n    \"known_defect\": \"UNKNOWN\",\n    \"invalidity\": \"NO\",\n    \"clear\": \"YES\",\n    \"checklist\": \"CONFLICT\"\n  },\n  \"assessment\": \"REVIEW_CONFLICT\",\n  \"explanation\": \"The presence of a CONFLICT in the victims' own consent leads to a review of the situation, despite other factors aligning positively.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": [],
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795850677,
+        "model": "gpt-4o-mini-2024-07-18",
+        "object": "chat.completion",
+        "metadata": null,
+        "moderation": null,
+        "service_tier": "default",
+        "system_fingerprint": "fp_e7b4d9a9a9",
+        "usage": {
+          "completion_tokens": 101,
+          "prompt_tokens": 467,
+          "total_tokens": 568,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "text_tokens": null
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null
+          }
+        }
+      },
+      "answer": {
+        "steps": {
+          "scope": "UNKNOWN",
+          "causal_defect": "NO",
+          "known_defect": "UNKNOWN",
+          "invalidity": "NO",
+          "clear": "YES",
+          "checklist": "CONFLICT"
+        },
+        "assessment": "REVIEW_CONFLICT",
+        "explanation": "The presence of a CONFLICT in the victims' own consent leads to a review of the situation, despite other factors aligning positively."
+      }
+    }
+  }
+}

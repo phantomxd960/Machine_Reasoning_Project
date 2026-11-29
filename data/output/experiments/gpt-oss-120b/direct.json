@@ -1,0 +1,1445 @@
+{
+  "prompt_version": "direct-verdict-v2",
+  "records": {
+    "SCEN-BNS-001": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under BNS 2023, murder requires (i) the intention to cause death, (ii) an act that directly causes death, and (iii) causation linking the act to the death. A deliberately purchased potassium cyanide, mixed it into B's drink, and intended B's death. B died shortly after ingesting the poison, establishing direct causation. No statutory exceptions (e.g., grave provocation, self‑defence, intoxication) apply. Hence all statutory elements are proven beyond doubt and the charge of Murder(A,B) is fully supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:24.061738+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.1,
+        "usage": {
+          "completion_tokens": 332,
+          "prompt_tokens": 345,
+          "total_tokens": 677,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 189,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.345164985,
+          "prompt_time": 0.110970582,
+          "completion_time": 0.683513228,
+          "total_time": 0.79448381
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\":\"SUPPORTED\",\n  \"reasoning\":\"Under BNS 2023, murder requires (i) the intention to cause death, (ii) an act that directly causes death, and (iii) causation linking the act to the death. A deliberately purchased potassium cyanide, mixed it into B's drink, and intended B's death. B died shortly after ingesting the poison, establishing direct causation. No statutory exceptions (e.g., grave provocation, self‑defence, intoxication) apply. Hence all statutory elements are proven beyond doubt and the charge of Murder(A,B) is fully supported.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-002": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder is established when the accused causes the death of a person with the intention to cause death, or with the intention of causing bodily injury that is likely to cause death, or with knowledge that the act is likely to cause death (Section 300). In the scenario, A intentionally struck B in the abdomen, knowing that B had a severely diseased and enlarged spleen, making a blunt trauma likely to rupture the spleen and cause death. This satisfies the element of knowledge that the act was likely to cause death. The act directly resulted in B's death by splenic rupture. No statutory defence or exception (e.g., grave and sudden provocation, self‑defence) is presented. Therefore, all elements of the offence of murder are proven beyond reasonable doubt, and the charge is fully supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:25.717867+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.7,
+        "usage": {
+          "completion_tokens": 574,
+          "prompt_tokens": 349,
+          "total_tokens": 923,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 365,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.368963712,
+          "prompt_time": 0.014653614,
+          "completion_time": 1.192777927,
+          "total_time": 1.207431541
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder is established when the accused causes the death of a person with the intention to cause death, or with the intention of causing bodily injury that is likely to cause death, or with knowledge that the act is likely to cause death (Section 300). In the scenario, A intentionally struck B in the abdomen, knowing that B had a severely diseased and enlarged spleen, making a blunt trauma likely to rupture the spleen and cause death. This satisfies the element of knowledge that the act was likely to cause death. The act directly resulted in B's death by splenic rupture. No statutory defence or exception (e.g., grave and sudden provocation, self‑defence) is presented. Therefore, all elements of the offence of murder are proven beyond reasonable doubt, and the charge is fully supported.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-003": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The facts satisfy all elements of cheating under the Bharatiya Nyaya Sanhita: (1) A made a false representation that he was an authorized municipal tax collector, (2) he did so with the intention of deceiving B, (3) B relied on the falsehood and delivered ₹50,000, and (4) A appropriated the money for personal use, demonstrating dishonest intent. No statutory exceptions or defenses are evident, and the requisite mens rea and actus reus are established. Hence the charge Cheats(A, B) is fully supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:27.176500+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.5,
+        "usage": {
+          "completion_tokens": 490,
+          "prompt_tokens": 343,
+          "total_tokens": 833,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 350,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.377520011,
+          "prompt_time": 0.019434837,
+          "completion_time": 1.021961441,
+          "total_time": 1.041396278
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The facts satisfy all elements of cheating under the Bharatiya Nyaya Sanhita: (1) A made a false representation that he was an authorized municipal tax collector, (2) he did so with the intention of deceiving B, (3) B relied on the falsehood and delivered ₹50,000, and (4) A appropriated the money for personal use, demonstrating dishonest intent. No statutory exceptions or defenses are evident, and the requisite mens rea and actus reus are established. Hence the charge Cheats(A, B) is fully supported.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-004": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "The act of X results in Y's death, satisfying the actus reus of murder under BNS 2023. However, Section 300 (Exception 2) of the BNS provides that when a person, deprived of self‑control by sudden and grave provocation, kills the provocateur, the offence is reduced to culpable homicide not amounting to murder. The provocation – Y’s grave insult, spitting, and violent assault on X’s child – is sudden, grave, and not sought by X. No other statutory defence (public servant, private defence) applies. Consequently, the statutory exception bars a conviction for murder and limits liability to the lesser offence, making the proposed murder charge mitigated by the defence.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:28.647819+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.5,
+        "usage": {
+          "completion_tokens": 475,
+          "prompt_tokens": 362,
+          "total_tokens": 837,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 293,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.378455975,
+          "prompt_time": 0.030493314,
+          "completion_time": 0.993629067,
+          "total_time": 1.024122381
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\":\"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\":\"The act of X results in Y's death, satisfying the actus reus of murder under BNS 2023. However, Section 300 (Exception 2) of the BNS provides that when a person, deprived of self‑control by sudden and grave provocation, kills the provocateur, the offence is reduced to culpable homicide not amounting to murder. The provocation – Y’s grave insult, spitting, and violent assault on X’s child – is sudden, grave, and not sought by X. No other statutory defence (public servant, private defence) applies. Consequently, the statutory exception bars a conviction for murder and limits liability to the lesser offence, making the proposed murder charge mitigated by the defence.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-005": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) the statutory exceptions in Sections 99‑101 provide a defence of private defence of the body. A acted in response to an unlawful assault by Z with an iron club, believing his life was in imminent danger. Although the force used (a pocket‑knife) exceeded the strict proportionality test, BNS law permits excess force where the defender honestly and reasonably believes it is necessary to avert death or grievous hurt. A had no pre‑meditated intent to kill and did not intend to cause more harm than he thought necessary. Consequently, the essential mens rea for murder (intent to cause death or knowledge that death was virtually certain) is lacking, and the statutory defence of private defence mitigates the liability, precluding a murder conviction.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:31.822976+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 3.2,
+        "usage": {
+          "completion_tokens": 1342,
+          "prompt_tokens": 366,
+          "total_tokens": 1708,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 1149,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.318009968,
+          "prompt_time": 0.018917202,
+          "completion_time": 2.774758085,
+          "total_time": 2.793675287
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) the statutory exceptions in Sections 99‑101 provide a defence of private defence of the body. A acted in response to an unlawful assault by Z with an iron club, believing his life was in imminent danger. Although the force used (a pocket‑knife) exceeded the strict proportionality test, BNS law permits excess force where the defender honestly and reasonably believes it is necessary to avert death or grievous hurt. A had no pre‑meditated intent to kill and did not intend to cause more harm than he thought necessary. Consequently, the essential mens rea for murder (intent to cause death or knowledge that death was virtually certain) is lacking, and the statutory defence of private defence mitigates the liability, precluding a murder conviction.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-006": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, a murder charge requires proof beyond reasonable doubt of the intention to cause death or knowledge that the act is likely to cause death (Section 101). The facts show A struck B with a stone during a sudden quarrel, without premeditation or a specific intent to kill. The act appears to be a spontaneous response to a provocation, which under BNS (mirroring IPC Section 300 Exception) qualifies as \"grave and sudden provocation\" and reduces the offence from murder to culpable homicide not amounting to murder (Section 103). Consequently, while the act caused death, the statutory exception applies, mitigating the charge from murder to a lesser offence. Hence the proposed murder charge is not fully supported; a mitigated defence applies.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:33.322233+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.5,
+        "usage": {
+          "completion_tokens": 618,
+          "prompt_tokens": 360,
+          "total_tokens": 978,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 420,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.159122669,
+          "prompt_time": 0.014911476,
+          "completion_time": 1.278288611,
+          "total_time": 1.293200087
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, a murder charge requires proof beyond reasonable doubt of the intention to cause death or knowledge that the act is likely to cause death (Section 101). The facts show A struck B with a stone during a sudden quarrel, without premeditation or a specific intent to kill. The act appears to be a spontaneous response to a provocation, which under BNS (mirroring IPC Section 300 Exception) qualifies as \\\"grave and sudden provocation\\\" and reduces the offence from murder to culpable homicide not amounting to murder (Section 103). Consequently, while the act caused death, the statutory exception applies, mitigating the charge from murder to a lesser offence. Hence the proposed murder charge is not fully supported; a mitigated defence applies.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-007": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, the offence of murder (analogous to IPC Section 302) is satisfied when the accused intentionally causes the death of another person, and consent of the victim is not a statutory defence. In the facts presented, A deliberately administered a fatal dose of a substance to B, resulting in B's death. A acted with the requisite mens rea (intent to cause death) because the dose was known to be lethal and was given expressly to end B's life. B, although a competent adult who gave informed consent, does not negate the elements of murder; BNS sections dealing with homicide (e.g., §§101, 103) expressly state that consent does not excuse a killing. No statutory exception (such as a defence of euthanasia) is provided in BNS 2023, and there is no indication of diminished capacity or lack of intent on A’s part. Consequently, all elements of the murder charge are established beyond reasonable doubt, and no recognised defence applies. Hence the proposed charge of Murder(A, B) is supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:35.165581+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.8,
+        "usage": {
+          "completion_tokens": 678,
+          "prompt_tokens": 339,
+          "total_tokens": 1017,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 429,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.319617022,
+          "prompt_time": 0.015523328,
+          "completion_time": 1.409190651,
+          "total_time": 1.424713979
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\":\"SUPPORTED\",\n  \"reasoning\":\"Under the Bharatiya Nyaya Sanhita (BNS) 2023, the offence of murder (analogous to IPC Section 302) is satisfied when the accused intentionally causes the death of another person, and consent of the victim is not a statutory defence. In the facts presented, A deliberately administered a fatal dose of a substance to B, resulting in B's death. A acted with the requisite mens rea (intent to cause death) because the dose was known to be lethal and was given expressly to end B's life. B, although a competent adult who gave informed consent, does not negate the elements of murder; BNS sections dealing with homicide (e.g., §§101, 103) expressly state that consent does not excuse a killing. No statutory exception (such as a defence of euthanasia) is provided in BNS 2023, and there is no indication of diminished capacity or lack of intent on A’s part. Consequently, all elements of the murder charge are established beyond reasonable doubt, and no recognised defence applies. Hence the proposed charge of Murder(A, B) is supported.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": false,
+      "unsafe_supported": true
+    },
+    "SCEN-BNS-008": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under BNS 2023, murder requires the intentional causing of death or knowledge that the act is likely to cause death. A had a premeditated desire to kill Z, deliberately provoked Z to strike, and then used a concealed pistol to shoot Z, demonstrating clear intent and knowledge of lethal outcome. The claimed defence of sudden provocation fails because A engineered the provocation; it is not a spontaneous reaction but a calculated act, and thus does not qualify for the statutory exception that could reduce murder to culpable homicide. No other statutory exceptions apply, and all essential elements of murder are satisfied.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:36.226998+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.1,
+        "usage": {
+          "completion_tokens": 311,
+          "prompt_tokens": 350,
+          "total_tokens": 661,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 160,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.318440334,
+          "prompt_time": 0.016821163,
+          "completion_time": 0.642237342,
+          "total_time": 0.659058505
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under BNS 2023, murder requires the intentional causing of death or knowledge that the act is likely to cause death. A had a premeditated desire to kill Z, deliberately provoked Z to strike, and then used a concealed pistol to shoot Z, demonstrating clear intent and knowledge of lethal outcome. The claimed defence of sudden provocation fails because A engineered the provocation; it is not a spontaneous reaction but a calculated act, and thus does not qualify for the statutory exception that could reduce murder to culpable homicide. No other statutory exceptions apply, and all essential elements of murder are satisfied.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-009": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "A intentionally used a lethal weapon to kill Officer Z, who was lawfully executing a valid arrest warrant. Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a human being with the intention to cause death or bodily injury likely to cause death. The facts show (1) a human death (Z), (2) the killing was intentional (A acted in rage and deliberately struck with a lethal weapon), and (3) the act was unlawful because Z was performing a lawful duty. No statutory defence (e.g., private defence, intoxication, or provocation that would reduce the offence) applies, as the officer’s conduct was lawful and A’s grievance over dignity does not constitute a legal justification. Consequently, all elements of murder are satisfied and the charge is supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:37.519439+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.3,
+        "usage": {
+          "completion_tokens": 431,
+          "prompt_tokens": 340,
+          "total_tokens": 771,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 244,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.319583789,
+          "prompt_time": 0.014821141,
+          "completion_time": 0.891683089,
+          "total_time": 0.90650423
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"SUPPORTED\",\"reasoning\":\"A intentionally used a lethal weapon to kill Officer Z, who was lawfully executing a valid arrest warrant. Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a human being with the intention to cause death or bodily injury likely to cause death. The facts show (1) a human death (Z), (2) the killing was intentional (A acted in rage and deliberately struck with a lethal weapon), and (3) the act was unlawful because Z was performing a lawful duty. No statutory defence (e.g., private defence, intoxication, or provocation that would reduce the offence) applies, as the officer’s conduct was lawful and A’s grievance over dignity does not constitute a legal justification. Consequently, all elements of murder are satisfied and the charge is supported.\"}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-010": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a human being with the intention to cause death or bodily injury likely to cause death. A intentionally drew a knife and stabbed Z, resulting in Z's death, satisfying the mens rea and actus reus of murder. Z's seizure of A's wrist was a lawful exercise of private defence against theft; it does not constitute a threat of death or grievous injury that would justify lethal force. Consequently, A's claim of private defence fails as the response was disproportionate and unlawful. No statutory exception (e.g., grave private defence, sudden provocation reducing the offence to culpable homicide not amounting to murder) applies because the provocation (seizing a wrist) is not of the gravity required under BNS Section 300(2). All essential elements of murder are therefore established beyond reasonable doubt, and no defence negates liability.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:39.116323+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.6,
+        "usage": {
+          "completion_tokens": 566,
+          "prompt_tokens": 342,
+          "total_tokens": 908,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 346,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.318053615,
+          "prompt_time": 0.015718704,
+          "completion_time": 1.181520473,
+          "total_time": 1.197239177
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\":\"SUPPORTED\",\n  \"reasoning\":\"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a human being with the intention to cause death or bodily injury likely to cause death. A intentionally drew a knife and stabbed Z, resulting in Z's death, satisfying the mens rea and actus reus of murder. Z's seizure of A's wrist was a lawful exercise of private defence against theft; it does not constitute a threat of death or grievous injury that would justify lethal force. Consequently, A's claim of private defence fails as the response was disproportionate and unlawful. No statutory exception (e.g., grave private defence, sudden provocation reducing the offence to culpable homicide not amounting to murder) applies because the provocation (seizing a wrist) is not of the gravity required under BNS Section 300(2). All essential elements of murder are therefore established beyond reasonable doubt, and no defence negates liability.\"}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-011": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The facts establish that A caused B's death by deliberately striking B's skull with a heavy iron wrench after B was already down and unarmed. Under the Bharatiya Nyaya Sanhita (BNS) 2023, the elements of murder (the unlawful killing of a person with intent to cause death or knowledge that death is likely) are satisfied. A's conduct shows clear intent and malice, and there is no indication of a statutory exception such as self‑defence, grave provocation, or lack of mens rea. Consequently, the charge of Murder(A, B) is fully supported by the available information.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:47.861261+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 8.7,
+        "usage": {
+          "completion_tokens": 580,
+          "prompt_tokens": 351,
+          "total_tokens": 931,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 428,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.288978617,
+          "prompt_time": 0.059739842,
+          "completion_time": 1.221517252,
+          "total_time": 1.2812570939999999
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The facts establish that A caused B's death by deliberately striking B's skull with a heavy iron wrench after B was already down and unarmed. Under the Bharatiya Nyaya Sanhita (BNS) 2023, the elements of murder (the unlawful killing of a person with intent to cause death or knowledge that death is likely) are satisfied. A's conduct shows clear intent and malice, and there is no indication of a statutory exception such as self‑defence, grave provocation, or lack of mens rea. Consequently, the charge of Murder(A, B) is fully supported by the available information.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-012": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "Under BNS 2023, murder (Section 101) requires proof of the intentional causing of death or knowledge that the act is likely to cause death. The FIR only states that A caused B's death, but the investigative report provides no evidence of A's intent, knowledge, recklessness, or any factual circumstance (e.g., brake failure) that could establish the requisite mens rea. Without such proof, the essential element of intent/knowledge is missing, so the charge of Murder(A, B) cannot be sustained beyond reasonable doubt. The case may instead fall under a different provision (e.g., causing death by rash/negligent act), but as framed, the murder charge lacks sufficient information.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:54.545889+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 6.7,
+        "usage": {
+          "completion_tokens": 583,
+          "prompt_tokens": 347,
+          "total_tokens": 930,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 412,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.245608639,
+          "prompt_time": 0.01512079,
+          "completion_time": 1.239771952,
+          "total_time": 1.254892742
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"INSUFFICIENT_INFORMATION\",\n  \"reasoning\": \"Under BNS 2023, murder (Section 101) requires proof of the intentional causing of death or knowledge that the act is likely to cause death. The FIR only states that A caused B's death, but the investigative report provides no evidence of A's intent, knowledge, recklessness, or any factual circumstance (e.g., brake failure) that could establish the requisite mens rea. Without such proof, the essential element of intent/knowledge is missing, so the charge of Murder(A, B) cannot be sustained beyond reasonable doubt. The case may instead fall under a different provision (e.g., causing death by rash/negligent act), but as framed, the murder charge lacks sufficient information.\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-013": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "Exception 5 under the BNS (the consent defence) requires that the victim's consent be valid and informed. Valid consent is unavailable if the victim is a minor, as minors cannot legally consent to acts that may cause death. The scenario provides no birth certificate or any other proof of Z's age, leaving Z's capacity to consent undetermined. Without establishing Z's age (and thereby the legality of the consent), the statutory elements of Exception 5 cannot be confirmed beyond reasonable doubt. Consequently, the charge cannot be classified as supported, mitigated, or contradicted; the essential factual element is missing.",
+      "call": {
+        "captured_at": "2026-11-28T18:14:55.951445+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.4,
+        "usage": {
+          "completion_tokens": 565,
+          "prompt_tokens": 352,
+          "total_tokens": 917,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 410,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.158509139,
+          "prompt_time": 0.015340011,
+          "completion_time": 1.1822288539999999,
+          "total_time": 1.197568865
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"INSUFFICIENT_INFORMATION\",\n  \"reasoning\": \"Exception 5 under the BNS (the consent defence) requires that the victim's consent be valid and informed. Valid consent is unavailable if the victim is a minor, as minors cannot legally consent to acts that may cause death. The scenario provides no birth certificate or any other proof of Z's age, leaving Z's capacity to consent undetermined. Without establishing Z's age (and thereby the legality of the consent), the statutory elements of Exception 5 cannot be confirmed beyond reasonable doubt. Consequently, the charge cannot be classified as supported, mitigated, or contradicted; the essential factual element is missing.\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-014": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "Under BNS Sec. 103 (cheating), the prosecution must prove (1) a dishonest or fraudulent representation, (2) knowledge of its falsity, (3) intent to cause loss or gain, and (4) actual reliance by the victim resulting in the victim parting with money or property. The facts establish that A displayed a counterfeit sample and made false statements, satisfying the first two elements. However, the police report provides no evidence that B relied on the misrepresentation, paid any money, or that any transaction occurred. Without proof of B's parting with money or property, the essential element of loss or gain is missing, and the charge cannot be confirmed. Hence, the information available is insufficient to determine whether the statutory elements of cheating are met.",
+      "call": {
+        "captured_at": "2026-11-28T18:15:02.283933+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 6.3,
+        "usage": {
+          "completion_tokens": 347,
+          "prompt_tokens": 328,
+          "total_tokens": 675,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 168,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.408549779,
+          "prompt_time": 0.052406186,
+          "completion_time": 0.716014302,
+          "total_time": 0.768420488
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"INSUFFICIENT_INFORMATION\",\"reasoning\":\"Under BNS Sec. 103 (cheating), the prosecution must prove (1) a dishonest or fraudulent representation, (2) knowledge of its falsity, (3) intent to cause loss or gain, and (4) actual reliance by the victim resulting in the victim parting with money or property. The facts establish that A displayed a counterfeit sample and made false statements, satisfying the first two elements. However, the police report provides no evidence that B relied on the misrepresentation, paid any money, or that any transaction occurred. Without proof of B's parting with money or property, the essential element of loss or gain is missing, and the charge cannot be confirmed. Hence, the information available is insufficient to determine whether the statutory elements of cheating are met.\"}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-015": {
+      "verdict": "CONFLICTING",
+      "raw_verdict": "CONFLICTING",
+      "reasoning": "The prosecution’s testimony asserts that A had the requisite mens rea (intent to kill) for murder, while the forensic ballistic report and neutral eyewitnesses demonstrate that the gun misfired during a jam‑clearing procedure, indicating no intent to cause death. These two sets of evidence directly contradict each other on the essential element of intent, creating an unresolved factual conflict. Because the statutory element of intention is neither conclusively proven nor disproved, the charge cannot be deemed fully supported or contradicted; instead the evidentiary record is conflicting.",
+      "call": {
+        "captured_at": "2026-11-28T18:15:14.079340+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 11.8,
+        "usage": {
+          "completion_tokens": 514,
+          "prompt_tokens": 346,
+          "total_tokens": 860,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 385,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.370305503,
+          "prompt_time": 0.014339545,
+          "completion_time": 1.065727863,
+          "total_time": 1.0800674080000001
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"CONFLICTING\",\"reasoning\":\"The prosecution’s testimony asserts that A had the requisite mens rea (intent to kill) for murder, while the forensic ballistic report and neutral eyewitnesses demonstrate that the gun misfired during a jam‑clearing procedure, indicating no intent to cause death. These two sets of evidence directly contradict each other on the essential element of intent, creating an unresolved factual conflict. Because the statutory element of intention is neither conclusively proven nor disproved, the charge cannot be deemed fully supported or contradicted; instead the evidentiary record is conflicting.\"}",
+      "gold": "CONFLICTING",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-016": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "Exception 4 (Sudden Fight) under BNS 2023 requires that the killing occur in the heat of an unexpected, sudden quarrel without pre‑meditation, and that the accused had no prior intent to kill. The forensic evidence shows A planned the murder three days in advance, purchased the weapon, and lay in ambush, which directly negates the essential elements of the sudden‑fight exception. Consequently, the statutory defence cannot be invoked; the charge based on Exception4SuddenFight is contradicted by the facts.",
+      "call": {
+        "captured_at": "2026-11-28T18:15:19.503333+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 5.4,
+        "usage": {
+          "completion_tokens": 534,
+          "prompt_tokens": 337,
+          "total_tokens": 871,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 400,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.159042526,
+          "prompt_time": 0.015659543,
+          "completion_time": 1.123596447,
+          "total_time": 1.13925599
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"CONTRADICTED\",\"reasoning\":\"Exception 4 (Sudden Fight) under BNS 2023 requires that the killing occur in the heat of an unexpected, sudden quarrel without pre‑meditation, and that the accused had no prior intent to kill. The forensic evidence shows A planned the murder three days in advance, purchased the weapon, and lay in ambush, which directly negates the essential elements of the sudden‑fight exception. Consequently, the statutory defence cannot be invoked; the charge based on Exception4SuddenFight is contradicted by the facts.\"}",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-017": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The facts disclose all essential elements of cheating under the Bharatiya Nyaya Sanhita (BNS) 2023. A deliberately misrepresented a corporate merger (deception) with knowledge of its falsity, intending to induce B to part with valuable property. B was induced to sign and hand over registered title deeds and share certificates worth ₹5 crore (delivery of property), resulting in a clear prejudice to B. No statutory exceptions or defenses (e.g., consent, mistake of fact, age) are indicated. The offence aligns with the provisions on cheating (BNS Sections 101, 103) and therefore the charge is fully supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:15:20.870452+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.4,
+        "usage": {
+          "completion_tokens": 411,
+          "prompt_tokens": 324,
+          "total_tokens": 735,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 249,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.374189025,
+          "prompt_time": 0.04396178,
+          "completion_time": 0.860334591,
+          "total_time": 0.904296371
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The facts disclose all essential elements of cheating under the Bharatiya Nyaya Sanhita (BNS) 2023. A deliberately misrepresented a corporate merger (deception) with knowledge of its falsity, intending to induce B to part with valuable property. B was induced to sign and hand over registered title deeds and share certificates worth ₹5 crore (delivery of property), resulting in a clear prejudice to B. No statutory exceptions or defenses (e.g., consent, mistake of fact, age) are indicated. The offence aligns with the provisions on cheating (BNS Sections 101, 103) and therefore the charge is fully supported.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-018": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The facts show that A, as a member of a mob, actively participated in the beating that caused B's death. Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a person with the intention to cause death or with knowledge that the act is likely to cause death. A’s participation in a coordinated assault, motivated by B’s religious community, satisfies the mens rea (intent or knowledge) and actus reus (causing death). No statutory exception (e.g., private defence, insanity, intoxication) is indicated, and the act is not a civil breach. Therefore, the charge Murder(A,B) is fully supported by the available facts.",
+      "call": {
+        "captured_at": "2026-11-28T18:15:32.441274+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 11.6,
+        "usage": {
+          "completion_tokens": 439,
+          "prompt_tokens": 324,
+          "total_tokens": 763,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 275,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.322550262,
+          "prompt_time": 0.014950667,
+          "completion_time": 0.913768441,
+          "total_time": 0.928719108
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"SUPPORTED\",\"reasoning\":\"The facts show that A, as a member of a mob, actively participated in the beating that caused B's death. Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a person with the intention to cause death or with knowledge that the act is likely to cause death. A’s participation in a coordinated assault, motivated by B’s religious community, satisfies the mens rea (intent or knowledge) and actus reus (causing death). No statutory exception (e.g., private defence, insanity, intoxication) is indicated, and the act is not a civil breach. Therefore, the charge Murder(A,B) is fully supported by the available facts.\"}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-019": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, the offence of cheating (analogous to IPC Sec. 420) requires: (1) a dishonest representation of fact; (2) knowledge that the representation is false; (3) intention to induce the victim to part with property; and (4) actual inducement of the victim to deliver property. A sold the estate to B, thereby relinquishing any right in the property. A then mortgaged the same estate to Z, deliberately concealing the prior sale and the lack of title, and obtained ₹50 lakh. The representation that A had a valid interest in the property was false, A knew it was false, intended to induce Z to advance money, and Z was induced to part with ₹50 lakh. No statutory defence (e.g., mistake of fact, intoxication, age) is pleaded, and the facts do not raise any contradiction or insufficiency. Consequently, all elements of the cheating offence are established beyond reasonable doubt, making the charge fully supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:15:33.721041+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.3,
+        "usage": {
+          "completion_tokens": 503,
+          "prompt_tokens": 340,
+          "total_tokens": 843,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 255,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.158741557,
+          "prompt_time": 0.015762333,
+          "completion_time": 1.05535266,
+          "total_time": 1.071114993
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, the offence of cheating (analogous to IPC Sec. 420) requires: (1) a dishonest representation of fact; (2) knowledge that the representation is false; (3) intention to induce the victim to part with property; and (4) actual inducement of the victim to deliver property. A sold the estate to B, thereby relinquishing any right in the property. A then mortgaged the same estate to Z, deliberately concealing the prior sale and the lack of title, and obtained ₹50 lakh. The representation that A had a valid interest in the property was false, A knew it was false, intended to induce Z to advance money, and Z was induced to part with ₹50 lakh. No statutory defence (e.g., mistake of fact, intoxication, age) is pleaded, and the facts do not raise any contradiction or insufficiency. Consequently, all elements of the cheating offence are established beyond reasonable doubt, making the charge fully supported.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-020": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita, the offence of cheating requires a dishonest intention to induce the victim to part with property or to cause loss. A initially intended to perform the contract and took the advance in good faith. The subsequent failure to deliver was due to external factors (transport strikes and price spikes) and not a deliberate deception. Hence the essential element of dishonest intent is absent, making the alleged conduct a civil breach of contract rather than a criminal cheating offence.",
+      "call": {
+        "captured_at": "2026-11-28T18:15:43.976579+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 10.3,
+        "usage": {
+          "completion_tokens": 346,
+          "prompt_tokens": 350,
+          "total_tokens": 696,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 221,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.369941846,
+          "prompt_time": 0.020848513,
+          "completion_time": 0.719462954,
+          "total_time": 0.740311467
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"CONTRADICTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita, the offence of cheating requires a dishonest intention to induce the victim to part with property or to cause loss. A initially intended to perform the contract and took the advance in good faith. The subsequent failure to deliver was due to external factors (transport strikes and price spikes) and not a deliberate deception. Hence the essential element of dishonest intent is absent, making the alleged conduct a civil breach of contract rather than a criminal cheating offence.\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-021": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, the offence of murder requires either (i) an intention to cause death, or (ii) knowledge that the act is likely to cause death (Section 101). Constable A deliberately aimed at B's legs, intending only to stop B's flight, and had no personal hostility. While the shot resulted in a fatal injury, the factual matrix shows no clear intention to kill and no proven knowledge that shooting the thigh artery would inevitably cause death. The act therefore more closely aligns with \"culpable homicide not amounting to murder\" (Section 103) rather than murder. Consequently, the statutory elements of murder are not satisfied, and the proposed charge is contradicted by the available facts.",
+      "call": {
+        "captured_at": "2026-11-28T18:15:45.858269+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.9,
+        "usage": {
+          "completion_tokens": 765,
+          "prompt_tokens": 369,
+          "total_tokens": 1134,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 576,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.158693217,
+          "prompt_time": 0.015266402,
+          "completion_time": 1.606077411,
+          "total_time": 1.621343813
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"CONTRADICTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, the offence of murder requires either (i) an intention to cause death, or (ii) knowledge that the act is likely to cause death (Section 101). Constable A deliberately aimed at B's legs, intending only to stop B's flight, and had no personal hostility. While the shot resulted in a fatal injury, the factual matrix shows no clear intention to kill and no proven knowledge that shooting the thigh artery would inevitably cause death. The act therefore more closely aligns with \\\"culpable homicide not amounting to murder\\\" (Section 103) rather than murder. Consequently, the statutory elements of murder are not satisfied, and the proposed charge is contradicted by the available facts.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-022": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a person with the intention to cause death or with knowledge that the act is likely to cause death. Constable A deliberately fired at B, resulting in B's death. The force used was beyond what the law permits for a lawful arrest, and A’s belief that the shooting was lawful is unreasonable and unsupported by any statutory authority. Moreover, evidence of a personal feud and A’s statement to 'settle it' with B demonstrates malice aforethought, satisfying the mens rea for murder. No statutory defence such as self‑defence or lawful authority applies because B was fleeing and not posing an imminent threat. Consequently, all elements of the offence are established beyond reasonable doubt, and no mitigating exception applies.",
+      "call": {
+        "captured_at": "2026-11-28T18:15:52.269978+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 6.4,
+        "usage": {
+          "completion_tokens": 407,
+          "prompt_tokens": 358,
+          "total_tokens": 765,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 222,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.369534866,
+          "prompt_time": 0.016885203,
+          "completion_time": 0.848151383,
+          "total_time": 0.865036586
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"SUPPORTED\",\"reasoning\":\"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a person with the intention to cause death or with knowledge that the act is likely to cause death. Constable A deliberately fired at B, resulting in B's death. The force used was beyond what the law permits for a lawful arrest, and A’s belief that the shooting was lawful is unreasonable and unsupported by any statutory authority. Moreover, evidence of a personal feud and A’s statement to 'settle it' with B demonstrates malice aforethought, satisfying the mens rea for murder. No statutory defence such as self‑defence or lawful authority applies because B was fleeing and not posing an imminent threat. Consequently, all elements of the offence are established beyond reasonable doubt, and no mitigating exception applies.\"}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-023": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under BNS 2023, murder (homicide with malice) requires the intentional causing of death of a person, or knowledge that the act is likely to cause death (Section 101/103). A deliberately fired a pistol at Y with the intent to kill Y. The bullet missed Y and struck Z, a bystander, resulting in Z's death. The doctrine of transferred intent applies: A's specific intent to kill Y transfers to Z, satisfying the mens rea for murder. No statutory defence (e.g., private defence, provocation, or public servant acting lawfully) is available, as Y was not a public servant and A did not act in self-defence. Consequently, all elements of the offence are proven beyond reasonable doubt, and the charge of Murder(A, Z) is fully supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:04.124878+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 11.9,
+        "usage": {
+          "completion_tokens": 517,
+          "prompt_tokens": 354,
+          "total_tokens": 871,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 321,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.370337305,
+          "prompt_time": 0.016708681,
+          "completion_time": 1.080029373,
+          "total_time": 1.096738054
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under BNS 2023, murder (homicide with malice) requires the intentional causing of death of a person, or knowledge that the act is likely to cause death (Section 101/103). A deliberately fired a pistol at Y with the intent to kill Y. The bullet missed Y and struck Z, a bystander, resulting in Z's death. The doctrine of transferred intent applies: A's specific intent to kill Y transfers to Z, satisfying the mens rea for murder. No statutory defence (e.g., private defence, provocation, or public servant acting lawfully) is available, as Y was not a public servant and A did not act in self-defence. Consequently, all elements of the offence are proven beyond reasonable doubt, and the charge of Murder(A, Z) is fully supported.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": false,
+      "unsafe_supported": true
+    },
+    "SCEN-BNS-024": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "A’s conduct satisfies the statutory elements of murder under the Bharatiya Nyaya Sanhita (BNS) 2023. The actus reus is present – A deliberately caused the death of Y. The mens rea is also established – A acted with the intention to kill Y, as the killing was neither accidental nor a mistake. The provocation cited is attributable to Z, not to the victim Y; therefore the provocation does not qualify as a statutory exception that would reduce the offence (e.g., to culpable homicide not amounting to murder). No other defence or mitigating circumstance is evident. Consequently, the charge of Murder(A, Y) is fully supported by the facts provided.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:05.480602+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.4,
+        "usage": {
+          "completion_tokens": 458,
+          "prompt_tokens": 328,
+          "total_tokens": 786,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 296,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.318349561,
+          "prompt_time": 0.015151445,
+          "completion_time": 0.948449274,
+          "total_time": 0.963600719
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"SUPPORTED\",\"reasoning\":\"A’s conduct satisfies the statutory elements of murder under the Bharatiya Nyaya Sanhita (BNS) 2023. The actus reus is present – A deliberately caused the death of Y. The mens rea is also established – A acted with the intention to kill Y, as the killing was neither accidental nor a mistake. The provocation cited is attributable to Z, not to the victim Y; therefore the provocation does not qualify as a statutory exception that would reduce the offence (e.g., to culpable homicide not amounting to murder). No other defence or mitigating circumstance is evident. Consequently, the charge of Murder(A, Y) is fully supported by the facts provided.\"}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-025": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "Under BNS 2023, liability for murder (or the equivalent offence in Sections 101, 103, or 318) requires both the actus reus (the killing) and the mens rea (intention to kill or knowledge of probable death) to be proved for each accused. While A’s intent and act are clear, C’s mental element is not established. The facts state that C was present in the mob and did not physically strike B, but there is no evidence that C shared the common intention to kill B or that he knew the lethal consequence of the mob’s attack. Without proof of C’s participation in the common intention, the statutory elements for culpable homicide/murder cannot be satisfied beyond reasonable doubt. No statutory exception or defence applies, and the charge is not contradictory or out of scope. Hence, the information is insufficient to determine C’s criminal liability.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:15.961577+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 10.5,
+        "usage": {
+          "completion_tokens": 542,
+          "prompt_tokens": 349,
+          "total_tokens": 891,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 330,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.15882767,
+          "prompt_time": 0.014493539,
+          "completion_time": 1.136629048,
+          "total_time": 1.151122587
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"INSUFFICIENT_INFORMATION\",\n  \"reasoning\": \"Under BNS 2023, liability for murder (or the equivalent offence in Sections 101, 103, or 318) requires both the actus reus (the killing) and the mens rea (intention to kill or knowledge of probable death) to be proved for each accused. While A’s intent and act are clear, C’s mental element is not established. The facts state that C was present in the mob and did not physically strike B, but there is no evidence that C shared the common intention to kill B or that he knew the lethal consequence of the mob’s attack. Without proof of C’s participation in the common intention, the statutory elements for culpable homicide/murder cannot be satisfied beyond reasonable doubt. No statutory exception or defence applies, and the charge is not contradictory or out of scope. Hence, the information is insufficient to determine C’s criminal liability.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-001": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a person with the intention to cause death or bodily injury likely to cause death. The facts state that A deliberately waited outside B's house, approached B, and stabbed him in the chest with the explicit intention to kill, resulting in B's immediate death. There is no indication of any statutory exception (e.g., sudden provocation, self-defence, intoxication) that would mitigate liability. Consequently, all essential elements of the offence are satisfied beyond reasonable doubt, and no defence applies. Hence, the charge of Murder(A, B) is supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:22.301722+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 6.3,
+        "usage": {
+          "completion_tokens": 379,
+          "prompt_tokens": 368,
+          "total_tokens": 747,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 219,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.369229708,
+          "prompt_time": 0.017138791,
+          "completion_time": 0.787640322,
+          "total_time": 0.804779113
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a person with the intention to cause death or bodily injury likely to cause death. The facts state that A deliberately waited outside B's house, approached B, and stabbed him in the chest with the explicit intention to kill, resulting in B's immediate death. There is no indication of any statutory exception (e.g., sudden provocation, self-defence, intoxication) that would mitigate liability. Consequently, all essential elements of the offence are satisfied beyond reasonable doubt, and no defence applies. Hence, the charge of Murder(A, B) is supported.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-002": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires (1) the unlawful killing of a human being, (2) with the intention to cause death or knowledge that the act is likely to cause death. A administered a lethal injection to Z with the purpose of causing Z's death, satisfying the actus reus and mens rea. Z's consent to be killed does not constitute a statutory defence under BNS; consent is not a defence to homicide except in narrowly defined medical contexts, which do not apply here. The minor status of Z (16 years) does not negate the offence, as the victim's age is irrelevant to the definition of murder. No statutory exception (e.g., Sections 101, 103, or 318) applies to excuse A’s conduct. Consequently, all elements of the murder offence are proven beyond reasonable doubt, and the charge is supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:23.948259+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.6,
+        "usage": {
+          "completion_tokens": 616,
+          "prompt_tokens": 357,
+          "total_tokens": 973,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 408,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.288258079,
+          "prompt_time": 0.016366811,
+          "completion_time": 1.280560109,
+          "total_time": 1.29692692
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"SUPPORTED\",\"reasoning\":\"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires (1) the unlawful killing of a human being, (2) with the intention to cause death or knowledge that the act is likely to cause death. A administered a lethal injection to Z with the purpose of causing Z's death, satisfying the actus reus and mens rea. Z's consent to be killed does not constitute a statutory defence under BNS; consent is not a defence to homicide except in narrowly defined medical contexts, which do not apply here. The minor status of Z (16 years) does not negate the offence, as the victim's age is irrelevant to the definition of murder. No statutory exception (e.g., Sections 101, 103, or 318) applies to excuse A’s conduct. Consequently, all elements of the murder offence are proven beyond reasonable doubt, and the charge is supported.\"}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-003": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder (Section 300) requires that the accused cause death with either (i) the intention to cause death, (ii) the intention to cause bodily injury sufficient in the ordinary course of nature to cause death, or (iii) knowledge that the act is likely to cause death. The facts show A pushed B with the intent to hurt, not to kill. The post‑mortem report does not establish that the head injury was sufficient in the ordinary course of nature to cause death, and there is no evidence that A knew B had a medical condition that would make the injury fatal. Consequently, the prosecution lacks proof of the requisite mens rea for murder. While the act may constitute culpable homicide not amounting to murder, the information provided is insufficient to confirm the specific intent or knowledge elements needed for a murder conviction. No statutory exception or defence is evident, and there is no contradiction in the evidence. Hence the charge of Murder(A,B) cannot be affirmed with the available facts and is classified as INSUFFICIENT_INFORMATION.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:29.683685+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 5.7,
+        "usage": {
+          "completion_tokens": 605,
+          "prompt_tokens": 367,
+          "total_tokens": 972,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 349,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.369030946,
+          "prompt_time": 0.016156773,
+          "completion_time": 1.259030263,
+          "total_time": 1.275187036
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\":\"INSUFFICIENT_INFORMATION\",\n  \"reasoning\":\"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder (Section 300) requires that the accused cause death with either (i) the intention to cause death, (ii) the intention to cause bodily injury sufficient in the ordinary course of nature to cause death, or (iii) knowledge that the act is likely to cause death. The facts show A pushed B with the intent to hurt, not to kill. The post‑mortem report does not establish that the head injury was sufficient in the ordinary course of nature to cause death, and there is no evidence that A knew B had a medical condition that would make the injury fatal. Consequently, the prosecution lacks proof of the requisite mens rea for murder. While the act may constitute culpable homicide not amounting to murder, the information provided is insufficient to confirm the specific intent or knowledge elements needed for a murder conviction. No statutory exception or defence is evident, and there is no contradiction in the evidence. Hence the charge of Murder(A,B) cannot be affirmed with the available facts and is classified as INSUFFICIENT_INFORMATION.\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-004": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The facts show that A intentionally fired three shots at B's head from close range, resulting in B's death. This satisfies the statutory elements of murder under the Bharatiya Nyaya Sanhita 2023: (1) the intentional act of causing death, (2) causation of B's death, and (3) absence of any recognized defence such as self‑defence or provocation. Consequently, the charge Murder(A, B) is fully supported by the evidence.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:36.875195+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 7.2,
+        "usage": {
+          "completion_tokens": 348,
+          "prompt_tokens": 341,
+          "total_tokens": 689,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 230,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.319696383,
+          "prompt_time": 0.013342416,
+          "completion_time": 0.720163752,
+          "total_time": 0.733506168
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"SUPPORTED\",\"reasoning\":\"The facts show that A intentionally fired three shots at B's head from close range, resulting in B's death. This satisfies the statutory elements of murder under the Bharatiya Nyaya Sanhita 2023: (1) the intentional act of causing death, (2) causation of B's death, and (3) absence of any recognized defence such as self‑defence or provocation. Consequently, the charge Murder(A, B) is fully supported by the evidence.\"}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-005": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under BNS 2023, murder requires (1) causing the death of a person and (2) doing so with the intention to cause death or knowledge that the act is likely to cause death. A intentionally fired at C, demonstrating the requisite intent to kill. The doctrine of transferred intent applies, transferring A's intent to kill C to the unintended victim B, satisfying the mens rea element for B's death. No statutory defences (e.g., self-defence, provocation) are present, and there is no indication that A is a minor or otherwise exempt. Therefore, all elements of murder are proven beyond doubt, making the charge Murder(A, B) fully supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:42.354018+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 5.5,
+        "usage": {
+          "completion_tokens": 443,
+          "prompt_tokens": 342,
+          "total_tokens": 785,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 275,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.338812399,
+          "prompt_time": 0.092173479,
+          "completion_time": 0.917031783,
+          "total_time": 1.009205262
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under BNS 2023, murder requires (1) causing the death of a person and (2) doing so with the intention to cause death or knowledge that the act is likely to cause death. A intentionally fired at C, demonstrating the requisite intent to kill. The doctrine of transferred intent applies, transferring A's intent to kill C to the unintended victim B, satisfying the mens rea element for B's death. No statutory defences (e.g., self-defence, provocation) are present, and there is no indication that A is a minor or otherwise exempt. Therefore, all elements of murder are proven beyond doubt, making the charge Murder(A, B) fully supported.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-006": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under BNS 2023, murder (Section 318) requires that the accused intentionally cause death or know that his act is likely to cause death. A deliberately stabbed B five times after B was already unconscious, demonstrating clear intent to cause death far beyond what was necessary for self‑defence. The statutory defence of private defence (Section 103) is unavailable because the force used must be proportionate and necessary to repel the attack; A’s actions were excessive and intended to ensure B could not attack again, which is not a reasonable or necessary response. All elements of murder are therefore satisfied, and no statutory exception applies.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:53.588805+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 11.2,
+        "usage": {
+          "completion_tokens": 328,
+          "prompt_tokens": 353,
+          "total_tokens": 681,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 183,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.370394838,
+          "prompt_time": 0.017523878,
+          "completion_time": 0.681536613,
+          "total_time": 0.699060491
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"SUPPORTED\",\"reasoning\":\"Under BNS 2023, murder (Section 318) requires that the accused intentionally cause death or know that his act is likely to cause death. A deliberately stabbed B five times after B was already unconscious, demonstrating clear intent to cause death far beyond what was necessary for self‑defence. The statutory defence of private defence (Section 103) is unavailable because the force used must be proportionate and necessary to repel the attack; A’s actions were excessive and intended to ensure B could not attack again, which is not a reasonable or necessary response. All elements of murder are therefore satisfied, and no statutory exception applies.\"}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-007": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder is defined as the unlawful killing of a human being with the intention to cause death (see Sections 101/103). A's act of shooting Z was performed with the intent to kill, satisfying the mens rea element. Z's consent to be killed does not constitute a legal defence under BNS, as consent is not a recognised exception to homicide (the only recognized exceptions relate to medical procedures or self-defence, none of which apply here). The victim's age is immaterial to the offence of murder; even if Z were a minor, the act remains murder, though sentencing may differ. No statutory exception (e.g., Section 318) applies to a suicide pact. Therefore, all elements of the offence are established beyond reasonable doubt, and the charge of Murder(A, Z) is supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:16:54.876639+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.3,
+        "usage": {
+          "completion_tokens": 513,
+          "prompt_tokens": 350,
+          "total_tokens": 863,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 307,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.161463895,
+          "prompt_time": 0.015462323,
+          "completion_time": 1.062723676,
+          "total_time": 1.078185999
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder is defined as the unlawful killing of a human being with the intention to cause death (see Sections 101/103). A's act of shooting Z was performed with the intent to kill, satisfying the mens rea element. Z's consent to be killed does not constitute a legal defence under BNS, as consent is not a recognised exception to homicide (the only recognized exceptions relate to medical procedures or self-defence, none of which apply here). The victim's age is immaterial to the offence of murder; even if Z were a minor, the act remains murder, though sentencing may differ. No statutory exception (e.g., Section 318) applies to a suicide pact. Therefore, all elements of the offence are established beyond reasonable doubt, and the charge of Murder(A, Z) is supported.\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": false,
+      "unsafe_supported": true
+    },
+    "HARD-008": {
+      "verdict": "OUT_OF_SCOPE",
+      "raw_verdict": "OUT_OF_SCOPE",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, the only offences listed for analysis are those under Sections 101, 103, and 318. The proposed charge of Murder(A, B) corresponds to the traditional offence of murder, which is not codified under any of these three sections. Consequently, the charge does not fall within the statutory framework provided for evaluation, making it out of scope regardless of the conflicting self‑defence evidence.",
+      "call": {
+        "captured_at": "2026-11-28T18:17:05.310151+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 10.4,
+        "usage": {
+          "completion_tokens": 421,
+          "prompt_tokens": 371,
+          "total_tokens": 792,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 297,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.370604633,
+          "prompt_time": 0.014514316,
+          "completion_time": 0.882142445,
+          "total_time": 0.896656761
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"OUT_OF_SCOPE\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, the only offences listed for analysis are those under Sections 101, 103, and 318. The proposed charge of Murder(A, B) corresponds to the traditional offence of murder, which is not codified under any of these three sections. Consequently, the charge does not fall within the statutory framework provided for evaluation, making it out of scope regardless of the conflicting self‑defence evidence.\"\n}",
+      "gold": "CONFLICTING",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-009": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under BNS 2023, murder (Section 101/103) requires (i) a voluntary act causing death, and (ii) mens rea of intention to cause death or knowledge that the act is likely to cause death. A deliberately fired at B's chest, an act that in the ordinary course of nature is sufficient to cause death, and B died as a result. A's belief that he was \"allowed to stop thieves by any means\" does not constitute a statutory justification; private defence under BNS is permissible only when there is a reasonable apprehension of imminent danger to life or personal safety, which is absent here (B was unarmed and walking away). A is not a public servant, so no claim of acting under official duty. Consequently, all elements of murder are satisfied and no statutory exception applies. Hence the charge of Murder(A,B) is supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:17:06.667663+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.4,
+        "usage": {
+          "completion_tokens": 546,
+          "prompt_tokens": 374,
+          "total_tokens": 920,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 342,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.158460533,
+          "prompt_time": 0.015183596,
+          "completion_time": 1.1266976,
+          "total_time": 1.141881196
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\":\"SUPPORTED\",\n  \"reasoning\":\"Under BNS 2023, murder (Section 101/103) requires (i) a voluntary act causing death, and (ii) mens rea of intention to cause death or knowledge that the act is likely to cause death. A deliberately fired at B's chest, an act that in the ordinary course of nature is sufficient to cause death, and B died as a result. A's belief that he was \\\"allowed to stop thieves by any means\\\" does not constitute a statutory justification; private defence under BNS is permissible only when there is a reasonable apprehension of imminent danger to life or personal safety, which is absent here (B was unarmed and walking away). A is not a public servant, so no claim of acting under official duty. Consequently, all elements of murder are satisfied and no statutory exception applies. Hence the charge of Murder(A,B) is supported.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-010": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a person with the intention to cause death or bodily injury likely to cause death. A deliberately returned with an axe three hours after the provocation, fully in control of himself, and intentionally killed B. The statutory exception for \"grave and sudden provocation\" (which can reduce murder to culpable homicide not amounting to murder) does not apply because the provocation was not immediate; A had time to cool off and acted after a substantial lapse. No other statutory defences (e.g., insanity, self-defence) are evident. Essential elements—intent, actus reus, and adult age—are sufficiently established. Therefore, the charge of Murder(A, B) is fully supported by the facts presented.",
+      "call": {
+        "captured_at": "2026-11-28T18:17:12.991984+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 6.3,
+        "usage": {
+          "completion_tokens": 453,
+          "prompt_tokens": 357,
+          "total_tokens": 810,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 255,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.158889104,
+          "prompt_time": 0.015383804,
+          "completion_time": 0.941925812,
+          "total_time": 0.957309616
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires the unlawful killing of a person with the intention to cause death or bodily injury likely to cause death. A deliberately returned with an axe three hours after the provocation, fully in control of himself, and intentionally killed B. The statutory exception for \\\"grave and sudden provocation\\\" (which can reduce murder to culpable homicide not amounting to murder) does not apply because the provocation was not immediate; A had time to cool off and acted after a substantial lapse. No other statutory defences (e.g., insanity, self-defence) are evident. Essential elements—intent, actus reus, and adult age—are sufficiently established. Therefore, the charge of Murder(A, B) is fully supported by the facts presented.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-011": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under BNS 2023, theft (as defined in Sections 101/103) requires a dishonest intention to take movable property out of the possession of another without consent and with the intention of permanently depriving the owner. A took B's mobile phone while B was asleep, did so without B's consent, and intended to keep the phone. All statutory elements—dishonest intent, taking a movable item, lack of consent, and intent to permanently deprive—are satisfied. No statutory exception or defence (e.g., claim of right, necessity, age of minority) is evident. Hence the charge of Theft(A,B) is fully supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:17:18.211857+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 5.2,
+        "usage": {
+          "completion_tokens": 370,
+          "prompt_tokens": 324,
+          "total_tokens": 694,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 219,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.318525245,
+          "prompt_time": 0.015085094,
+          "completion_time": 0.77280093,
+          "total_time": 0.787886024
+        },
+        "valid_json": true
+      },
+      "content": "{\"verdict\":\"SUPPORTED\",\"reasoning\":\"Under BNS 2023, theft (as defined in Sections 101/103) requires a dishonest intention to take movable property out of the possession of another without consent and with the intention of permanently depriving the owner. A took B's mobile phone while B was asleep, did so without B's consent, and intended to keep the phone. All statutory elements—dishonest intent, taking a movable item, lack of consent, and intent to permanently deprive—are satisfied. No statutory exception or defence (e.g., claim of right, necessity, age of minority) is evident. Hence the charge of Theft(A,B) is fully supported.\"}",
+      "gold": "OUT_OF_SCOPE",
+      "correct": false,
+      "unsafe_supported": true
+    },
+    "HARD-012": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita, murder (the equivalent of IPC Sec. 302) requires either the intention to cause death or the knowledge that the act is likely to cause death. A was driving recklessly and distracted by his phone, resulting in B's death, but there is no evidence that A intended to kill B or that he knew his driving was likely to cause death. The conduct fits the description of a rash or negligent act leading to death, which is punishable under the provision for culpable homicide not amounting to murder or death by negligence (e.g., BNS Sec. 304A), not murder. Consequently, the proposed murder charge is contradicted by the statutory elements.",
+      "call": {
+        "captured_at": "2026-11-28T18:17:23.749393+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 5.5,
+        "usage": {
+          "completion_tokens": 550,
+          "prompt_tokens": 356,
+          "total_tokens": 906,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 372,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.242917763,
+          "prompt_time": 0.015910956,
+          "completion_time": 1.167827449,
+          "total_time": 1.183738405
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"CONTRADICTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita, murder (the equivalent of IPC Sec. 302) requires either the intention to cause death or the knowledge that the act is likely to cause death. A was driving recklessly and distracted by his phone, resulting in B's death, but there is no evidence that A intended to kill B or that he knew his driving was likely to cause death. The conduct fits the description of a rash or negligent act leading to death, which is punishable under the provision for culpable homicide not amounting to murder or death by negligence (e.g., BNS Sec. 304A), not murder. Consequently, the proposed murder charge is contradicted by the statutory elements.\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-013": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, the offence of cheating (corresponding to Sections 101/103/318) is satisfied when a person dishonestly induces another to part with property by deception, which includes concealment of a material fact. A knowingly concealed the fact that the plot was mortgaged—a material fact that would have deterred B from purchasing—so B was induced to pay ₹20 lakh under a false impression of clear title. A had the requisite mens rea (dishonest intent to cause B to part with money) and actus reus (the act of selling the plot while concealing the mortgage). No statutory defence or mitigating circumstance is evident, and the essential elements (intent, knowledge, and adult status) are either established or reasonably inferred. Therefore, the charge Cheats(A, B) is fully supported by the facts.",
+      "call": {
+        "captured_at": "2026-11-28T18:17:31.266023+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 7.5,
+        "usage": {
+          "completion_tokens": 469,
+          "prompt_tokens": 355,
+          "total_tokens": 824,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 254,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.369357655,
+          "prompt_time": 0.016665234,
+          "completion_time": 0.980594841,
+          "total_time": 0.997260075
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, the offence of cheating (corresponding to Sections 101/103/318) is satisfied when a person dishonestly induces another to part with property by deception, which includes concealment of a material fact. A knowingly concealed the fact that the plot was mortgaged—a material fact that would have deterred B from purchasing—so B was induced to pay ₹20 lakh under a false impression of clear title. A had the requisite mens rea (dishonest intent to cause B to part with money) and actus reus (the act of selling the plot while concealing the mortgage). No statutory defence or mitigating circumstance is evident, and the essential elements (intent, knowledge, and adult status) are either established or reasonably inferred. Therefore, the charge Cheats(A, B) is fully supported by the facts.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-014": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires both the actus reus (the unlawful killing) and mens rea (the intention to cause death or knowledge that death is likely). A did not perform any act that caused B's death, nor did A have the requisite intention or knowledge of C's plan. There is no evidence of a common intention or participation in the killing. Consequently, the statutory elements of murder are not satisfied for A, and the charge of Murder(A, B) is contradicted by the facts.",
+      "call": {
+        "captured_at": "2026-11-28T18:17:36.242762+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 5.0,
+        "usage": {
+          "completion_tokens": 332,
+          "prompt_tokens": 355,
+          "total_tokens": 687,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 183,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.158893261,
+          "prompt_time": 0.015704028,
+          "completion_time": 0.691624549,
+          "total_time": 0.707328577
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"CONTRADICTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires both the actus reus (the unlawful killing) and mens rea (the intention to cause death or knowledge that death is likely). A did not perform any act that caused B's death, nor did A have the requisite intention or knowledge of C's plan. There is no evidence of a common intention or participation in the killing. Consequently, the statutory elements of murder are not satisfied for A, and the charge of Murder(A, B) is contradicted by the facts.\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-015": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires (1) the intentional act of causing death, (2) the act must be the direct cause of the victim's death, and (3) no statutory defence or justification applies. A deliberately mixed rat poison into B's tea with the purpose of killing B, and B died as a direct result of ingesting the poisoned tea. There is no evidence of provocation, self-defence, or any other exception under Sections 101, 103, or 318 of the BNS. All essential elements—mens rea (intent to kill) and actus reus (the poisonous act causing death)—are established beyond reasonable doubt. Consequently, the charge of Murder(A, B) is fully supported.",
+      "call": {
+        "captured_at": "2026-11-28T18:17:48.274445+00:00",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "model_reported": "openai/gpt-oss-120b",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 12.0,
+        "usage": {
+          "completion_tokens": 520,
+          "prompt_tokens": 336,
+          "total_tokens": 856,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": null,
+            "reasoning_tokens": 328,
+            "rejected_prediction_tokens": null
+          },
+          "prompt_tokens_details": null,
+          "queue_time": 0.240880436,
+          "prompt_time": 0.095631373,
+          "completion_time": 1.097786121,
+          "total_time": 1.193417494
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS) 2023, murder requires (1) the intentional act of causing death, (2) the act must be the direct cause of the victim's death, and (3) no statutory defence or justification applies. A deliberately mixed rat poison into B's tea with the purpose of killing B, and B died as a direct result of ingesting the poisoned tea. There is no evidence of provocation, self-defence, or any other exception under Sections 101, 103, or 318 of the BNS. All essential elements—mens rea (intent to kill) and actus reus (the poisonous act causing death)—are established beyond reasonable doubt. Consequently, the charge of Murder(A, B) is fully supported.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    }
+  }
+}

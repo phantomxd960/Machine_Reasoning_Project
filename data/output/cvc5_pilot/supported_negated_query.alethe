@@ -1,0 +1,11 @@
+(
+(assume a0 (! (=> (! (and D I) :named @p_1) Q) :named @p_2))
+(assume a1 D)
+(assume a2 I)
+(assume a3 (! (not Q) :named @p_3))
+(step t0 (cl (! (not @p_2) :named @p_4) (not @p_1) Q) :rule implies_pos)
+(step t1 (cl @p_1 (not D) (not I)) :rule and_neg)
+(step t2 (cl @p_1) :rule resolution :premises (t1 a1 a2))
+(step t3 (cl @p_4) :rule resolution :premises (t0 t2 a3))
+(step t4 (cl) :rule resolution :premises (a0 t3))
+)

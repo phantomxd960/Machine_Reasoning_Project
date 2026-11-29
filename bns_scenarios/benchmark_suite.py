@@ -93,7 +93,7 @@ def get_benchmark_scenarios() -> List[LegalScenario]:
             "Satisfies Section 318 Subsection (1): deception combined with fraudulent inducement "
             "to deliver property constitutes completed cheating."
         ),
-        expected_punishment="LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth)"
+        expected_punishment="LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)"
     ))
 
     # =========================================================================
@@ -554,7 +554,7 @@ def get_benchmark_scenarios() -> List[LegalScenario]:
             "Explanation to Section 318 expands dishonest concealment into Deception. Combined with fraudulent "
             "inducement of delivery, Cheating is fully supported."
         ),
-        expected_punishment="LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth)"
+        expected_punishment="LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)"
     ))
 
     # =========================================================================
@@ -584,6 +584,168 @@ def get_benchmark_scenarios() -> List[LegalScenario]:
             "Under Section 318 Illustration (g), if the offender intends to deliver at the time of agreement "
             "and subsequently breaches, it is purely a civil action for breach of contract, NOT criminal cheating."
         )
+    ))
+
+    # =========================================================================================
+    # Added after the 2026-11-28 reference audit (docs/BENCHMARK_REFERENCE_AUDIT.md) to exercise
+    # rule limbs that no earlier scenario tested. Labels are provisional until legal review.
+    # =========================================================================================
+    scenarios.append(LegalScenario(
+        scenario_id="SCEN-BNS-021",
+        title="Exception 3: Police Officer Exceeds Powers in Good Faith",
+        category=ScenarioCategory.STATUTORY_EXCEPTION,
+        narrative=(
+            "Constable A was sent to arrest B under a court warrant. B ran towards a crowded market. A, honestly "
+            "believing that firing was lawful and the only way to stop B, fired at B's legs; one bullet hit B's "
+            "thigh artery and B died. Firing was beyond the force the law allowed in the situation. A had never "
+            "met B before and bore him no personal hostility."
+        ),
+        actors=["A", "B"],
+        facts=[
+            "Person(A)", "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "PublicServantAdvancingJustice(A)",
+            "ExceedsLegalPowers(A)",
+            "GoodFaithBeliefLawfulAndNecessary(A)",
+            "WithoutIllWill(A, B)"
+        ],
+        target_sections=[101],
+        proposed_conclusion="Murder(A, B)",
+        ground_truth_verdict=LegalVerdict.MITIGATED_DEFENCE_APPLIED,
+        ground_truth_explanation=(
+            "Prima facie murder under s. 101(c). All conditions of Exception 3 hold: public servant acting for "
+            "the advancement of public justice, exceeded the powers given by law, good-faith belief that the act "
+            "was lawful and necessary, and no ill-will. Culpable homicide not amounting to murder."
+        ),
+        expected_mitigated_offence="CulpableHomicideNotAmountingToMurder(A, B)",
+        metadata={"added_by": "reference audit 2026-11-28", "reference": "BNS s. 101 Exception 3 text"}
+    ))
+
+    scenarios.append(LegalScenario(
+        scenario_id="SCEN-BNS-022",
+        title="Exception 3 Barred by Ill-Will",
+        category=ScenarioCategory.PROVISO_OVERRIDE,
+        narrative=(
+            "Constable A was sent to arrest B under a court warrant. B ran. A, honestly believing that firing was "
+            "lawful and necessary, fired and killed B; firing was beyond the force the law allowed. Messages show "
+            "that A had a long-running personal feud with B and had told a friend he would 'settle it' with B."
+        ),
+        actors=["A", "B"],
+        facts=[
+            "Person(A)", "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "PublicServantAdvancingJustice(A)",
+            "ExceedsLegalPowers(A)",
+            "GoodFaithBeliefLawfulAndNecessary(A)",
+            "~WithoutIllWill(A, B)"
+        ],
+        target_sections=[101, 103],
+        proposed_conclusion="Murder(A, B)",
+        ground_truth_verdict=LegalVerdict.SUPPORTED,
+        ground_truth_explanation=(
+            "Exception 3 requires that the public servant act without ill-will towards the deceased. Ill-will is "
+            "established, so the exception fails and the murder under s. 101(c) stands. (The earlier rule, which "
+            "checked 'without premeditation' instead, could not reach this result.)"
+        ),
+        expected_punishment="LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)",
+        metadata={"added_by": "reference audit 2026-11-28", "reference": "BNS s. 101 Exception 3 text ('without ill-will')"}
+    ))
+
+    scenarios.append(LegalScenario(
+        scenario_id="SCEN-BNS-023",
+        title="Exception 1: Bystander Killed by Accident Under Provocation",
+        category=ScenarioCategory.STATUTORY_EXCEPTION,
+        narrative=(
+            "Y suddenly attacked and gravely humiliated A in public. Losing all self-control, A fired a pistol at Y. "
+            "The shot missed Y and killed Z, a bystander A had not seen. A had not sought the provocation, and Y "
+            "was neither a public servant acting lawfully nor acting in private defence."
+        ),
+        actors=["A", "Y", "Z"],
+        facts=[
+            "Person(A)", "Person(Y)", "Person(Z)",
+            "CausesDeath(A, Z)",
+            # BNS s. 102: intention towards Y carries over to the death of Z (transferred intention).
+            "IntentionToCauseDeath(A, Z)",
+            "GraveAndSuddenProvocation(Y, A)",
+            "DeprivedOfSelfControl(A)",
+            "DeathOfOtherPersonByMistakeOrAccident(A, Z)",
+            "~ProvocationVoluntarilySought(A)",
+            "~ProvocationByLawfulPublicServant(Y)",
+            "~ProvocationByLawfulPrivateDefence(Y)"
+        ],
+        target_sections=[101],
+        proposed_conclusion="Murder(A, Z)",
+        ground_truth_verdict=LegalVerdict.MITIGATED_DEFENCE_APPLIED,
+        ground_truth_explanation=(
+            "s. 101 Exception 1 covers causing 'the death of any other person by mistake or accident' while "
+            "deprived of self-control by grave and sudden provocation; Illustration (b) is this case and says it "
+            "is 'merely culpable homicide'. Intention is taken as transferred to Z (s. 102). Assumption: the "
+            "transfer of intention is encoded as a fact; this needs legal review."
+        ),
+        expected_mitigated_offence="CulpableHomicideNotAmountingToMurder(A, Z)",
+        metadata={"added_by": "reference audit 2026-11-28", "reference": "BNS s. 101 Exception 1, Illustration (b)"}
+    ))
+
+    scenarios.append(LegalScenario(
+        scenario_id="SCEN-BNS-024",
+        title="Exception 1 Does Not Cover Deliberately Killing Another Person",
+        category=ScenarioCategory.PROVISO_OVERRIDE,
+        narrative=(
+            "Z gravely and suddenly provoked A. Enraged, A deliberately killed Y, Z's child, who had done nothing. "
+            "Y's death was neither a mistake nor an accident."
+        ),
+        actors=["A", "Y", "Z"],
+        facts=[
+            "Person(A)", "Person(Y)", "Person(Z)",
+            "CausesDeath(A, Y)",
+            "IntentionToCauseDeath(A, Y)",
+            "GraveAndSuddenProvocation(Z, A)",
+            "DeprivedOfSelfControl(A)",
+            "~DeathOfOtherPersonByMistakeOrAccident(A, Y)"
+        ],
+        target_sections=[101, 103],
+        proposed_conclusion="Murder(A, Y)",
+        ground_truth_verdict=LegalVerdict.SUPPORTED,
+        ground_truth_explanation=(
+            "s. 101 Exception 1, Illustration (a): killing the provoker's child intentionally is murder, because "
+            "the child did not give the provocation and the death was not caused by mistake or accident."
+        ),
+        expected_punishment="LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)",
+        metadata={"added_by": "reference audit 2026-11-28", "reference": "BNS s. 101 Exception 1, Illustration (a)"}
+    ))
+
+    scenarios.append(LegalScenario(
+        scenario_id="SCEN-BNS-025",
+        title="Section 103(2): Group Member Who Did Not Strike the Fatal Blow",
+        category=ScenarioCategory.MULTI_PROVISION,
+        narrative=(
+            "A mob of seven persons (G), acting together because of B's caste, attacked B. A struck the blows that "
+            "killed B, intending to kill him. C was part of the mob throughout but did not strike B himself."
+        ),
+        actors=["A", "B", "C", "G"],
+        facts=[
+            "Person(A)", "Person(B)", "Person(C)",
+            "GroupOfPersons(G)",
+            "MemberOfGroup(A, G)",
+            "MemberOfGroup(C, G)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "ActingInConcertOnDiscriminatoryGround(G, B, Caste)"
+        ],
+        target_sections=[101, 103],
+        proposed_conclusion="LiableToPunishment(C, DeathOrImprisonmentForLifeAndFine)",
+        ground_truth_verdict=LegalVerdict.SUPPORTED,
+        ground_truth_explanation=(
+            "s. 103(2): when a group of five or more acting in concert commits murder on the ground of caste, "
+            "'each member of such group' is punished with death or imprisonment for life. A's murder of B is "
+            "established under s. 101(a), so C, a member, is liable although he did not strike B."
+        ),
+        expected_punishment="LiableToPunishment(C, DeathOrImprisonmentForLifeAndFine)",
+        metadata={"added_by": "reference audit 2026-11-28", "reference": "BNS s. 103(2) text ('each member of such group')"}
     ))
 
     return scenarios

@@ -1,0 +1,1405 @@
+{
+  "prompt_version": "direct-verdict-v2",
+  "records": {
+    "SCEN-BNS-001": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The scenario clearly establishes that A purchased potassium cyanide with the direct intention to kill B, which satisfies the elements of murder under the Bharatiya Nyaya Sanhita, 2023. A's actions of surreptitiously mixing the poison into B's drink demonstrate premeditation and intent to cause death. B's immediate death as a direct consequence of ingesting the poison further solidifies the causation element required for a murder charge. There are no defenses such as provocation or self-defense present in this scenario, making the charge of murder fully supported by the facts provided.",
+      "call": {
+        "captured_at": "2026-11-28T17:40:05.519197+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 5.1,
+        "usage": {
+          "completion_tokens": 135,
+          "prompt_tokens": 254,
+          "total_tokens": 389,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The scenario clearly establishes that A purchased potassium cyanide with the direct intention to kill B, which satisfies the elements of murder under the Bharatiya Nyaya Sanhita, 2023. A's actions of surreptitiously mixing the poison into B's drink demonstrate premeditation and intent to cause death. B's immediate death as a direct consequence of ingesting the poison further solidifies the causation element required for a murder charge. There are no defenses such as provocation or self-defense present in this scenario, making the charge of murder fully supported by the facts provided.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-002": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The elements of murder under the Bharatiya Nyaya Sanhita (BNS), 2023 are satisfied in this scenario. A intentionally struck B with a wooden staff, knowing that B had a severely diseased and enlarged spleen, which made the act likely to cause death. A's intent to inflict bodily harm is clear, and the act directly resulted in B's death due to splenic rupture. There are no statutory exceptions or defenses indicated in the scenario that would negate the charge of murder.",
+      "call": {
+        "captured_at": "2026-11-28T17:40:07.870693+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.3,
+        "usage": {
+          "completion_tokens": 119,
+          "prompt_tokens": 258,
+          "total_tokens": 377,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The elements of murder under the Bharatiya Nyaya Sanhita (BNS), 2023 are satisfied in this scenario. A intentionally struck B with a wooden staff, knowing that B had a severely diseased and enlarged spleen, which made the act likely to cause death. A's intent to inflict bodily harm is clear, and the act directly resulted in B's death due to splenic rupture. There are no statutory exceptions or defenses indicated in the scenario that would negate the charge of murder.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-003": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of cheating under the Bharatiya Nyaya Sanhita (BNS), 2023 is supported as all statutory elements are proven beyond doubt. A falsely represented himself as an authorized municipal tax collector, which constitutes a deception. B was led to believe that he owed overdue property tax fines due to A's misrepresentation. As a result, B handed over ₹50,000 in cash to A, who pocketed it for personal use. This satisfies the elements of cheating, including the intent to deceive and the resulting financial loss to B. There are no defenses or mitigating factors indicated in the scenario.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:19.995678+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 6.2,
+        "usage": {
+          "completion_tokens": 140,
+          "prompt_tokens": 252,
+          "total_tokens": 392,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The proposed charge of cheating under the Bharatiya Nyaya Sanhita (BNS), 2023 is supported as all statutory elements are proven beyond doubt. A falsely represented himself as an authorized municipal tax collector, which constitutes a deception. B was led to believe that he owed overdue property tax fines due to A's misrepresentation. As a result, B handed over ₹50,000 in cash to A, who pocketed it for personal use. This satisfies the elements of cheating, including the intent to deceive and the resulting financial loss to B. There are no defenses or mitigating factors indicated in the scenario.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-004": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "X's actions were a direct response to a sudden and grave provocation by Y, which deprived X of self-control. Under the BNS, 2023, this scenario may invoke the statutory exception for provocation, as X did not seek the provocation and acted in a moment of passion. While X caused fatal injuries to Y, the context of the provocation suggests that X's culpability may be mitigated, potentially reducing the charge from murder to a lesser offense.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:23.978655+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 4.0,
+        "usage": {
+          "completion_tokens": 118,
+          "prompt_tokens": 271,
+          "total_tokens": 389,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"X's actions were a direct response to a sudden and grave provocation by Y, which deprived X of self-control. Under the BNS, 2023, this scenario may invoke the statutory exception for provocation, as X did not seek the provocation and acted in a moment of passion. While X caused fatal injuries to Y, the context of the provocation suggests that X's culpability may be mitigated, potentially reducing the charge from murder to a lesser offense.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-005": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "A's actions can be interpreted as a response to an imminent threat, which may invoke the right to self-defense under the BNS. Although A exceeded the necessary force, the lack of premeditation and the belief in imminent danger suggest that A acted in a state of necessity. This indicates a potential statutory exception to the charge of murder, as A's intent was not to kill but to defend himself. Therefore, while a prima facie case of homicide exists, the circumstances provide grounds for a mitigated defense.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:26.183222+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.2,
+        "usage": {
+          "completion_tokens": 125,
+          "prompt_tokens": 275,
+          "total_tokens": 400,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"A's actions can be interpreted as a response to an imminent threat, which may invoke the right to self-defense under the BNS. Although A exceeded the necessary force, the lack of premeditation and the belief in imminent danger suggest that A acted in a state of necessity. This indicates a potential statutory exception to the charge of murder, as A's intent was not to kill but to defend himself. Therefore, while a prima facie case of homicide exists, the circumstances provide grounds for a mitigated defense.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-006": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "The scenario describes a sudden quarrel between A and B, leading to mutual combat without premeditation. A's actions, while resulting in B's death, occurred in the heat of passion and do not indicate undue advantage or cruelty. Under the Bharatiya Nyaya Sanhita, 2023, this situation may invoke a statutory exception for culpable homicide not amounting to murder, as it aligns with the principles of 'grave and sudden provocation' which can mitigate the charge from murder to a lesser offense.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:28.422078+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.2,
+        "usage": {
+          "completion_tokens": 127,
+          "prompt_tokens": 269,
+          "total_tokens": 396,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"The scenario describes a sudden quarrel between A and B, leading to mutual combat without premeditation. A's actions, while resulting in B's death, occurred in the heat of passion and do not indicate undue advantage or cruelty. Under the Bharatiya Nyaya Sanhita, 2023, this situation may invoke a statutory exception for culpable homicide not amounting to murder, as it aligns with the principles of 'grave and sudden provocation' which can mitigate the charge from murder to a lesser offense.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-007": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS), 2023, the elements of murder may be present, as A administered a fatal dose to B. However, B's explicit consent and the circumstances of incurable agony suggest a potential application of a statutory exception related to assisted dying or euthanasia. If B's consent is deemed informed and voluntary, it could mitigate A's liability, indicating that the act may not constitute murder but rather a situation where the law allows for such actions under specific conditions. Therefore, while a prima facie case of murder exists, the statutory exception regarding consent and the context of suffering applies, leading to a mitigated defense for A.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:31.403973+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 3.0,
+        "usage": {
+          "completion_tokens": 160,
+          "prompt_tokens": 248,
+          "total_tokens": 408,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS), 2023, the elements of murder may be present, as A administered a fatal dose to B. However, B's explicit consent and the circumstances of incurable agony suggest a potential application of a statutory exception related to assisted dying or euthanasia. If B's consent is deemed informed and voluntary, it could mitigate A's liability, indicating that the act may not constitute murder but rather a situation where the law allows for such actions under specific conditions. Therefore, while a prima facie case of murder exists, the statutory exception regarding consent and the context of suffering applies, leading to a mitigated defense for A.\" \n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-008": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "While A committed an act that resulted in Z's death, the circumstances indicate that A may have acted under sudden provocation. A's long-standing desire to kill Z does not negate the immediate provocation caused by Z's slap. Under the BNS, if A can establish that the provocation was sudden and sufficient to cause a reasonable person to lose self-control, this could mitigate the charge from murder to a lesser offense. Therefore, the elements of murder are present, but the statutory exception of provocation applies, potentially reducing the severity of the charge.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:33.852747+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.4,
+        "usage": {
+          "completion_tokens": 133,
+          "prompt_tokens": 259,
+          "total_tokens": 392,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"While A committed an act that resulted in Z's death, the circumstances indicate that A may have acted under sudden provocation. A's long-standing desire to kill Z does not negate the immediate provocation caused by Z's slap. Under the BNS, if A can establish that the provocation was sudden and sufficient to cause a reasonable person to lose self-control, this could mitigate the charge from murder to a lesser offense. Therefore, the elements of murder are present, but the statutory exception of provocation applies, potentially reducing the severity of the charge.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-009": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "While A's act of striking Officer Z with a lethal weapon resulting in death constitutes a prima facie case of murder, the circumstances surrounding the arrest may invoke a statutory exception under the BNS. A's claim of dignity violation and the context of the arrest could suggest that A acted in a moment of provocation or self-defense against what he perceived as an unlawful or excessive use of force. This could mitigate the charge from murder to a lesser offense, depending on the specifics of the situation and the interpretation of the law regarding provocation and self-defense.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:36.254512+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.4,
+        "usage": {
+          "completion_tokens": 132,
+          "prompt_tokens": 249,
+          "total_tokens": 381,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"While A's act of striking Officer Z with a lethal weapon resulting in death constitutes a prima facie case of murder, the circumstances surrounding the arrest may invoke a statutory exception under the BNS. A's claim of dignity violation and the context of the arrest could suggest that A acted in a moment of provocation or self-defense against what he perceived as an unlawful or excessive use of force. This could mitigate the charge from murder to a lesser offense, depending on the specifics of the situation and the interpretation of the law regarding provocation and self-defense.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-010": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "A's actions of attempting to snatch Z's purse constitute an unlawful act, which Z was entitled to defend against under her right of private defence. Z's act of seizing A's wrist was a lawful exercise of this right. However, A's response to Z's defensive action—drawing a knife and stabbing Z—could be viewed as an excessive use of force in retaliation to Z's lawful act of self-defense. Under the Bharatiya Nyaya Sanhita, this scenario suggests that while A committed a homicide, the context of Z's lawful defense may mitigate A's culpability, potentially invoking a statutory exception related to self-defense or provocation. Therefore, the charge of murder may be mitigated by these circumstances.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:38.782865+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.5,
+        "usage": {
+          "completion_tokens": 170,
+          "prompt_tokens": 251,
+          "total_tokens": 421,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"A's actions of attempting to snatch Z's purse constitute an unlawful act, which Z was entitled to defend against under her right of private defence. Z's act of seizing A's wrist was a lawful exercise of this right. However, A's response to Z's defensive action—drawing a knife and stabbing Z—could be viewed as an excessive use of force in retaliation to Z's lawful act of self-defense. Under the Bharatiya Nyaya Sanhita, this scenario suggests that while A committed a homicide, the context of Z's lawful defense may mitigate A's culpability, potentially invoking a statutory exception related to self-defense or provocation. Therefore, the charge of murder may be mitigated by these circumstances.\" \n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-011": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The actions of A in drawing a heavy iron wrench and repeatedly striking B on the skull after B was already knocked down and disarmed demonstrate a clear intent to kill or cause grievous harm. Under the Bharatiya Nyaya Sanhita (BNS), 2023, this constitutes murder as it fulfills the statutory elements of intentional killing with malice aforethought. There are no indications of self-defense or other mitigating circumstances that would negate the charge of murder. Therefore, all elements of the crime are proven beyond doubt.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:40.741224+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.0,
+        "usage": {
+          "completion_tokens": 121,
+          "prompt_tokens": 260,
+          "total_tokens": 381,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The actions of A in drawing a heavy iron wrench and repeatedly striking B on the skull after B was already knocked down and disarmed demonstrate a clear intent to kill or cause grievous harm. Under the Bharatiya Nyaya Sanhita (BNS), 2023, this constitutes murder as it fulfills the statutory elements of intentional killing with malice aforethought. There are no indications of self-defense or other mitigating circumstances that would negate the charge of murder. Therefore, all elements of the crime are proven beyond doubt.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-012": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge of murder requires proof of intent to kill or cause bodily injury, or recklessness. The investigative findings do not provide any information regarding A's mental state at the time of the incident, nor do they clarify whether there was a mechanical failure of the vehicle. Without this essential information, it is impossible to determine if the statutory elements of murder are met under the Bharatiya Nyaya Sanhita, 2023.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:42.994581+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.3,
+        "usage": {
+          "completion_tokens": 107,
+          "prompt_tokens": 256,
+          "total_tokens": 363,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"INSUFFICIENT_INFORMATION\",\n  \"reasoning\": \"The proposed charge of murder requires proof of intent to kill or cause bodily injury, or recklessness. The investigative findings do not provide any information regarding A's mental state at the time of the incident, nor do they clarify whether there was a mechanical failure of the vehicle. Without this essential information, it is impossible to determine if the statutory elements of murder are met under the Bharatiya Nyaya Sanhita, 2023.\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-013": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge under Exception 5 requires proof of Z's age to determine if Z was a minor or not. Since no birth certificate or proof of age has been presented, and Z's age remains unknown, essential elements for establishing the applicability of Exception 5 are missing. Therefore, the charge cannot be fully evaluated or supported without this critical information.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:45.220692+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.2,
+        "usage": {
+          "completion_tokens": 90,
+          "prompt_tokens": 261,
+          "total_tokens": 351,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"INSUFFICIENT_INFORMATION\",\n  \"reasoning\": \"The proposed charge under Exception 5 requires proof of Z's age to determine if Z was a minor or not. Since no birth certificate or proof of age has been presented, and Z's age remains unknown, essential elements for establishing the applicability of Exception 5 are missing. Therefore, the charge cannot be fully evaluated or supported without this critical information.\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-014": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge of cheating under the Bharatiya Nyaya Sanhita (BNS), 2023 requires proof of certain elements, including the intent to deceive and the occurrence of a transaction. In this scenario, while A exhibited counterfeit merchandise and made false statements, the police report does not confirm whether B delivered any money or if a transaction took place. Without this critical information, it is impossible to establish whether the statutory elements of cheating are met, particularly the aspect of a transaction being completed. Therefore, essential elements are missing, leading to an insufficient basis for the charge.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:47.432660+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.2,
+        "usage": {
+          "completion_tokens": 136,
+          "prompt_tokens": 237,
+          "total_tokens": 373,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"INSUFFICIENT_INFORMATION\",\n  \"reasoning\": \"The proposed charge of cheating under the Bharatiya Nyaya Sanhita (BNS), 2023 requires proof of certain elements, including the intent to deceive and the occurrence of a transaction. In this scenario, while A exhibited counterfeit merchandise and made false statements, the police report does not confirm whether B delivered any money or if a transaction took place. Without this critical information, it is impossible to establish whether the statutory elements of cheating are met, particularly the aspect of a transaction being completed. Therefore, essential elements are missing, leading to an insufficient basis for the charge.\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-015": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "The forensic ballistic report and neutral eyewitnesses establish that the weapon misfired accidentally while A was clearing a jam, which negates the essential element of intention to kill required for a murder charge under the Bharatiya Nyaya Sanhita (BNS), 2023. Therefore, the prosecution's claim of deliberate intent to kill is contradicted by the evidence.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:49.213543+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 1.8,
+        "usage": {
+          "completion_tokens": 94,
+          "prompt_tokens": 255,
+          "total_tokens": 349,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"CONTRADICTED\",\n  \"reasoning\": \"The forensic ballistic report and neutral eyewitnesses establish that the weapon misfired accidentally while A was clearing a jam, which negates the essential element of intention to kill required for a murder charge under the Bharatiya Nyaya Sanhita (BNS), 2023. Therefore, the prosecution's claim of deliberate intent to kill is contradicted by the evidence.\"\n}",
+      "gold": "CONFLICTING",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-016": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "The evidence from forensic mobile extractions indicates that A had pre-planned the murder of B three days prior to the incident, which contradicts the claim of a sudden quarrel. The statutory elements for Exception 4 (Sudden Fight) require that the act must occur in the heat of passion without premeditation. Since A's actions were premeditated, the proposed charge is negated.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:51.773231+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.6,
+        "usage": {
+          "completion_tokens": 100,
+          "prompt_tokens": 246,
+          "total_tokens": 346,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"CONTRADICTED\",\n  \"reasoning\": \"The evidence from forensic mobile extractions indicates that A had pre-planned the murder of B three days prior to the incident, which contradicts the claim of a sudden quarrel. The statutory elements for Exception 4 (Sudden Fight) require that the act must occur in the heat of passion without premeditation. Since A's actions were premeditated, the proposed charge is negated.\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-017": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The scenario describes A deceiving B regarding a corporate merger, which constitutes fraudulent misrepresentation. A's actions led to B signing and delivering registered title deeds and share certificates, indicating that A induced B to part with property through deceit. Under the Bharatiya Nyaya Sanhita, 2023, the elements of cheating are satisfied: A made a false representation, B was deceived, and B suffered a loss as a result. There are no indications of defenses or mitigating circumstances present in the scenario.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:53.925463+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.1,
+        "usage": {
+          "completion_tokens": 118,
+          "prompt_tokens": 233,
+          "total_tokens": 351,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The scenario describes A deceiving B regarding a corporate merger, which constitutes fraudulent misrepresentation. A's actions led to B signing and delivering registered title deeds and share certificates, indicating that A induced B to part with property through deceit. Under the Bharatiya Nyaya Sanhita, 2023, the elements of cheating are satisfied: A made a false representation, B was deceived, and B suffered a loss as a result. There are no indications of defenses or mitigating circumstances present in the scenario.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-018": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The scenario describes a clear case of murder under the Bharatiya Nyaya Sanhita (BNS), 2023. The elements of murder, including intentional killing and malice aforethought, are satisfied as A and the mob acted in concert to beat B to death based solely on B's religious community. There are no indications of defenses or mitigating circumstances that would negate the charge. Therefore, all statutory elements are proven beyond doubt.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:56.201436+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.3,
+        "usage": {
+          "completion_tokens": 104,
+          "prompt_tokens": 233,
+          "total_tokens": 337,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The scenario describes a clear case of murder under the Bharatiya Nyaya Sanhita (BNS), 2023. The elements of murder, including intentional killing and malice aforethought, are satisfied as A and the mob acted in concert to beat B to death based solely on B's religious community. There are no indications of defenses or mitigating circumstances that would negate the charge. Therefore, all statutory elements are proven beyond doubt.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-019": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "A's actions constitute cheating under the Bharatiya Nyaya Sanhita, 2023. A sold the estate to B, thus having no right to mortgage it to Z. By dishonestly concealing the prior sale and encumbrance, A misrepresented his ownership and induced Z to part with ₹50 lakh. The elements of cheating, including dishonest intention and deception, are clearly established, and there are no apparent defenses or mitigating factors that would negate the charge.",
+      "call": {
+        "captured_at": "2026-11-28T17:41:58.869796+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.7,
+        "usage": {
+          "completion_tokens": 111,
+          "prompt_tokens": 249,
+          "total_tokens": 360,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"A's actions constitute cheating under the Bharatiya Nyaya Sanhita, 2023. A sold the estate to B, thus having no right to mortgage it to Z. By dishonestly concealing the prior sale and encumbrance, A misrepresented his ownership and induced Z to part with ₹50 lakh. The elements of cheating, including dishonest intention and deception, are clearly established, and there are no apparent defenses or mitigating factors that would negate the charge.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-020": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "The proposed charge of cheating under the Bharatiya Nyaya Sanhita (BNS), 2023 is contradicted because A genuinely intended to perform the contract at the time of receiving the advance. The failure to deliver the goods was due to unforeseen circumstances (transport strikes and price spikes) that were beyond A's control. This indicates that there was no fraudulent intention or deceit involved, which are essential elements for establishing the offense of cheating. Therefore, the situation appears to be a civil breach of contract rather than a criminal act.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:01.018065+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.1,
+        "usage": {
+          "completion_tokens": 127,
+          "prompt_tokens": 259,
+          "total_tokens": 386,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"CONTRADICTED\",\n  \"reasoning\": \"The proposed charge of cheating under the Bharatiya Nyaya Sanhita (BNS), 2023 is contradicted because A genuinely intended to perform the contract at the time of receiving the advance. The failure to deliver the goods was due to unforeseen circumstances (transport strikes and price spikes) that were beyond A's control. This indicates that there was no fraudulent intention or deceit involved, which are essential elements for establishing the offense of cheating. Therefore, the situation appears to be a civil breach of contract rather than a criminal act.\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-021": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "Constable A's actions, while resulting in B's death, were taken under the belief that firing was lawful to prevent B's escape. The use of force was excessive, but A acted without personal hostility and in the line of duty. Under the BNS, there may be a statutory exception for actions taken in good faith while performing official duties, which could mitigate the charge from murder to a lesser offense, such as culpable homicide not amounting to murder.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:03.498421+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.5,
+        "usage": {
+          "completion_tokens": 115,
+          "prompt_tokens": 278,
+          "total_tokens": 393,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"Constable A's actions, while resulting in B's death, were taken under the belief that firing was lawful to prevent B's escape. The use of force was excessive, but A acted without personal hostility and in the line of duty. Under the BNS, there may be a statutory exception for actions taken in good faith while performing official duties, which could mitigate the charge from murder to a lesser offense, such as culpable homicide not amounting to murder.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-022": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "While Constable A's actions resulted in the death of B, which prima facie constitutes murder, there are mitigating factors to consider. A believed that firing was lawful and necessary in the context of executing a warrant. However, the fact that A fired beyond the force allowed by law and had a personal feud with B raises questions about intent and premeditation. The personal feud suggests a potential motive that could negate the defense of lawful action. Therefore, while the elements of murder are present, the context of A's belief and the circumstances surrounding the shooting may invoke a statutory exception or mitigation under the BNS, particularly regarding the use of force in law enforcement.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:06.227303+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.7,
+        "usage": {
+          "completion_tokens": 155,
+          "prompt_tokens": 267,
+          "total_tokens": 422,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"While Constable A's actions resulted in the death of B, which prima facie constitutes murder, there are mitigating factors to consider. A believed that firing was lawful and necessary in the context of executing a warrant. However, the fact that A fired beyond the force allowed by law and had a personal feud with B raises questions about intent and premeditation. The personal feud suggests a potential motive that could negate the defense of lawful action. Therefore, while the elements of murder are present, the context of A's belief and the circumstances surrounding the shooting may invoke a statutory exception or mitigation under the BNS, particularly regarding the use of force in law enforcement.\" \n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-023": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "A's actions were a direct response to a sudden attack and grave humiliation by Y, which could be interpreted as provocation. Although A fired a pistol resulting in Z's death, the circumstances suggest that A was not acting with premeditated intent to kill Z but rather in a moment of loss of self-control due to provocation. Under the BNS, this could invoke a statutory exception related to provocation, potentially mitigating the charge from murder to a lesser offense.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:08.771602+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.5,
+        "usage": {
+          "completion_tokens": 116,
+          "prompt_tokens": 263,
+          "total_tokens": 379,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"A's actions were a direct response to a sudden attack and grave humiliation by Y, which could be interpreted as provocation. Although A fired a pistol resulting in Z's death, the circumstances suggest that A was not acting with premeditated intent to kill Z but rather in a moment of loss of self-control due to provocation. Under the BNS, this could invoke a statutory exception related to provocation, potentially mitigating the charge from murder to a lesser offense.\"\n}",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-024": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "A's act of killing Y constitutes murder under the BNS, as it was deliberate and not accidental. However, the circumstances indicate that A was gravely and suddenly provoked by Z, which may invoke a statutory exception for provocation under the BNS. This suggests that while A committed the act of murder, the provocation could mitigate the severity of the charge, potentially reducing it to a lesser offense or affecting sentencing.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:10.857383+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.1,
+        "usage": {
+          "completion_tokens": 107,
+          "prompt_tokens": 237,
+          "total_tokens": 344,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"A's act of killing Y constitutes murder under the BNS, as it was deliberate and not accidental. However, the circumstances indicate that A was gravely and suddenly provoked by Z, which may invoke a statutory exception for provocation under the BNS. This suggests that while A committed the act of murder, the provocation could mitigate the severity of the charge, potentially reducing it to a lesser offense or affecting sentencing.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "SCEN-BNS-025": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "While C was part of the mob and present during the attack on B, he did not personally strike B or intend to kill him. Under the BNS, liability for murder typically requires intent and direct action. C's involvement as part of a mob may suggest complicity, but without direct action or intent to kill, C may be able to argue a mitigated defense. The statutory exceptions regarding participation in a crime without direct intent to kill could apply, potentially reducing the severity of the charge against C.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:13.579435+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.7,
+        "usage": {
+          "completion_tokens": 123,
+          "prompt_tokens": 258,
+          "total_tokens": 381,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"While C was part of the mob and present during the attack on B, he did not personally strike B or intend to kill him. Under the BNS, liability for murder typically requires intent and direct action. C's involvement as part of a mob may suggest complicity, but without direct action or intent to kill, C may be able to argue a mitigated defense. The statutory exceptions regarding participation in a crime without direct intent to kill could apply, potentially reducing the severity of the charge against C.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-001": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of murder against A for the stabbing of B is supported by the facts presented. A had the intention to kill B, as evidenced by the premeditated act of waiting outside B's house and stabbing him in the chest. The act resulted in B's death, fulfilling the statutory elements of murder under the Bharatiya Nyaya Sanhita, 2023. There are no indications of a defense or mitigating circumstances that would negate A's culpability, such as provocation or self-defense, as there was no interaction or conflict on the day of the killing. Therefore, all elements of the offense are proven beyond doubt.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:16.141885+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.6,
+        "usage": {
+          "completion_tokens": 145,
+          "prompt_tokens": 277,
+          "total_tokens": 422,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The proposed charge of murder against A for the stabbing of B is supported by the facts presented. A had the intention to kill B, as evidenced by the premeditated act of waiting outside B's house and stabbing him in the chest. The act resulted in B's death, fulfilling the statutory elements of murder under the Bharatiya Nyaya Sanhita, 2023. There are no indications of a defense or mitigating circumstances that would negate A's culpability, such as provocation or self-defense, as there was no interaction or conflict on the day of the killing. Therefore, all elements of the offense are proven beyond doubt.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-002": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "While A administered a lethal injection to Z, resulting in Z's death, the argument of consent raises a significant legal question. Under the BNS, consent can be a mitigating factor in certain circumstances. However, Z's age (16 years) is crucial, as minors may not have the legal capacity to consent to such actions. Therefore, while A's actions constitute a prima facie case of murder, the issue of Z's consent and age introduces a statutory exception that could mitigate A's liability. Further examination of the law regarding consent and the capacity of minors is necessary to fully assess the implications of this case.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:18.846265+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.7,
+        "usage": {
+          "completion_tokens": 145,
+          "prompt_tokens": 266,
+          "total_tokens": 411,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"While A administered a lethal injection to Z, resulting in Z's death, the argument of consent raises a significant legal question. Under the BNS, consent can be a mitigating factor in certain circumstances. However, Z's age (16 years) is crucial, as minors may not have the legal capacity to consent to such actions. Therefore, while A's actions constitute a prima facie case of murder, the issue of Z's consent and age introduces a statutory exception that could mitigate A's liability. Further examination of the law regarding consent and the capacity of minors is necessary to fully assess the implications of this case.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-003": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge of murder requires proof of intent to kill or cause grievous hurt, as well as the sufficiency of the injury to cause death. In this scenario, while A pushed B intending to hurt him, the post-mortem report does not clarify whether the injury was sufficient to cause death in the ordinary course of nature. Additionally, there is no evidence indicating that A was aware of any medical condition that B might have had, which could affect the assessment of intent and causation. Therefore, essential elements regarding intent and the nature of the injury are missing, leading to insufficient information to support the charge of murder.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:21.972290+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 3.1,
+        "usage": {
+          "completion_tokens": 145,
+          "prompt_tokens": 276,
+          "total_tokens": 421,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"INSUFFICIENT_INFORMATION\",\n  \"reasoning\": \"The proposed charge of murder requires proof of intent to kill or cause grievous hurt, as well as the sufficiency of the injury to cause death. In this scenario, while A pushed B intending to hurt him, the post-mortem report does not clarify whether the injury was sufficient to cause death in the ordinary course of nature. Additionally, there is no evidence indicating that A was aware of any medical condition that B might have had, which could affect the assessment of intent and causation. Therefore, essential elements regarding intent and the nature of the injury are missing, leading to insufficient information to support the charge of murder.\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-004": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "A's actions of firing three shots at B's head from close range demonstrate a clear intent to kill, satisfying the statutory requirement for murder under the Bharatiya Nyaya Sanhita, 2023. There is no evidence of provocation or self-defense, further solidifying the case against A. All elements of the charge are proven beyond doubt.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:23.928968+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.0,
+        "usage": {
+          "completion_tokens": 87,
+          "prompt_tokens": 250,
+          "total_tokens": 337,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"A's actions of firing three shots at B's head from close range demonstrate a clear intent to kill, satisfying the statutory requirement for murder under the Bharatiya Nyaya Sanhita, 2023. There is no evidence of provocation or self-defense, further solidifying the case against A. All elements of the charge are proven beyond doubt.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-005": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS), 2023, the elements of murder are satisfied in this scenario. A had the intent to kill C, which establishes the requisite mens rea for murder. The act of firing a gun in a public place demonstrates a clear intention to cause harm, and the fact that B was unintentionally killed as a result of A's actions does not negate the culpability for murder. A's actions were reckless and showed a disregard for human life, fulfilling the criteria for murder under the relevant sections of the BNS. There are no statutory exceptions or defenses applicable that would mitigate A's liability for the murder of B.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:26.712840+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.8,
+        "usage": {
+          "completion_tokens": 152,
+          "prompt_tokens": 251,
+          "total_tokens": 403,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS), 2023, the elements of murder are satisfied in this scenario. A had the intent to kill C, which establishes the requisite mens rea for murder. The act of firing a gun in a public place demonstrates a clear intention to cause harm, and the fact that B was unintentionally killed as a result of A's actions does not negate the culpability for murder. A's actions were reckless and showed a disregard for human life, fulfilling the criteria for murder under the relevant sections of the BNS. There are no statutory exceptions or defenses applicable that would mitigate A's liability for the murder of B.\" \n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-006": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of murder against A is supported by the facts presented. A's actions of stabbing B five times after B was already incapacitated indicate a clear intention to cause serious harm or death, which goes beyond reasonable self-defense. Under the Bharatiya Nyaya Sanhita, 2023, the elements of murder, including intent and the act causing death, are satisfied. A's claim of self-defense is negated by the excessive force used, as it was not proportional to the threat posed by B at that moment.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:28.701416+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.0,
+        "usage": {
+          "completion_tokens": 123,
+          "prompt_tokens": 262,
+          "total_tokens": 385,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The proposed charge of murder against A is supported by the facts presented. A's actions of stabbing B five times after B was already incapacitated indicate a clear intention to cause serious harm or death, which goes beyond reasonable self-defense. Under the Bharatiya Nyaya Sanhita, 2023, the elements of murder, including intent and the act causing death, are satisfied. A's claim of self-defense is negated by the excessive force used, as it was not proportional to the threat posed by B at that moment.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-007": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "raw_verdict": "INSUFFICIENT_INFORMATION",
+      "reasoning": "The proposed charge of murder against A hinges on several critical elements that are currently unknown. Specifically, Z's exact age is not established, which is crucial in determining whether Z was a minor under the relevant provisions of the Bharatiya Nyaya Sanhita (BNS), 2023. Additionally, while Z's consent to die may suggest a potential defense, the lack of clarity regarding Z's age and the circumstances surrounding the consent complicates the assessment of intent and culpability. Therefore, without this essential information, it is not possible to conclusively support the charge of murder.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:31.362518+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.7,
+        "usage": {
+          "completion_tokens": 137,
+          "prompt_tokens": 259,
+          "total_tokens": 396,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"INSUFFICIENT_INFORMATION\",\n  \"reasoning\": \"The proposed charge of murder against A hinges on several critical elements that are currently unknown. Specifically, Z's exact age is not established, which is crucial in determining whether Z was a minor under the relevant provisions of the Bharatiya Nyaya Sanhita (BNS), 2023. Additionally, while Z's consent to die may suggest a potential defense, the lack of clarity regarding Z's age and the circumstances surrounding the consent complicates the assessment of intent and culpability. Therefore, without this essential information, it is not possible to conclusively support the charge of murder.\"\n}",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-008": {
+      "verdict": "CONFLICTING",
+      "raw_verdict": "CONFLICTING",
+      "reasoning": "The evidence presented by witnesses W1 and W2 is contradictory regarding the circumstances of the incident. W1 claims that B attacked A first, suggesting a potential self-defense scenario, while W2 asserts that B was unarmed and walking away, indicating that A's actions may not have been justified. This unresolved contradiction in the evidence creates ambiguity regarding A's intent and the justification for his actions, making it difficult to conclusively determine whether the charge of murder is supported or negated.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:33.873885+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.5,
+        "usage": {
+          "completion_tokens": 114,
+          "prompt_tokens": 280,
+          "total_tokens": 394,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"CONFLICTING\",\n  \"reasoning\": \"The evidence presented by witnesses W1 and W2 is contradictory regarding the circumstances of the incident. W1 claims that B attacked A first, suggesting a potential self-defense scenario, while W2 asserts that B was unarmed and walking away, indicating that A's actions may not have been justified. This unresolved contradiction in the evidence creates ambiguity regarding A's intent and the justification for his actions, making it difficult to conclusively determine whether the charge of murder is supported or negated.\"\n}",
+      "gold": "CONFLICTING",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-009": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "While A's actions resulted in B's death, which prima facie constitutes murder, A may invoke a statutory exception under Section 103 of the BNS, 2023. This section allows for the use of force in preventing theft, provided the force is proportionate and necessary. However, A's belief that he could use lethal force is questionable and may not meet the proportionality requirement. Therefore, while A committed an act that led to B's death, the circumstances suggest a potential mitigated defense based on the belief of preventing theft, albeit with significant legal scrutiny regarding the appropriateness of lethal force.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:36.271239+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.4,
+        "usage": {
+          "completion_tokens": 144,
+          "prompt_tokens": 283,
+          "total_tokens": 427,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"While A's actions resulted in B's death, which prima facie constitutes murder, A may invoke a statutory exception under Section 103 of the BNS, 2023. This section allows for the use of force in preventing theft, provided the force is proportionate and necessary. However, A's belief that he could use lethal force is questionable and may not meet the proportionality requirement. Therefore, while A committed an act that led to B's death, the circumstances suggest a potential mitigated defense based on the belief of preventing theft, albeit with significant legal scrutiny regarding the appropriateness of lethal force.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-010": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "While A committed the act of killing B with intent, the circumstances indicate that A was initially provoked by B's statement about A's wife. The provocation was grave and sudden, which could invoke a statutory exception under the BNS that allows for a reduction of culpability in cases of provocation. However, since A took time to calm down and returned with the intent to kill, this suggests a premeditated act rather than a spontaneous reaction to provocation. Therefore, while the charge of murder is supported by the elements of the crime, the context of provocation may mitigate A's culpability under the relevant provisions of the BNS.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:39.281674+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 3.0,
+        "usage": {
+          "completion_tokens": 153,
+          "prompt_tokens": 266,
+          "total_tokens": 419,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"While A committed the act of killing B with intent, the circumstances indicate that A was initially provoked by B's statement about A's wife. The provocation was grave and sudden, which could invoke a statutory exception under the BNS that allows for a reduction of culpability in cases of provocation. However, since A took time to calm down and returned with the intent to kill, this suggests a premeditated act rather than a spontaneous reaction to provocation. Therefore, while the charge of murder is supported by the elements of the crime, the context of provocation may mitigate A's culpability under the relevant provisions of the BNS.\" \n}",
+      "gold": "SUPPORTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-011": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of theft against A is supported by the elements of theft as defined under the Bharatiya Nyaya Sanhita, 2023. A took B's mobile phone without consent, which constitutes taking someone else's property. A's intention to keep the phone indicates the requisite mens rea for theft. There are no defenses or mitigating factors presented in the scenario that would negate the elements of the crime. Therefore, all statutory elements are proven beyond doubt.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:41.343258+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.1,
+        "usage": {
+          "completion_tokens": 108,
+          "prompt_tokens": 233,
+          "total_tokens": 341,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The proposed charge of theft against A is supported by the elements of theft as defined under the Bharatiya Nyaya Sanhita, 2023. A took B's mobile phone without consent, which constitutes taking someone else's property. A's intention to keep the phone indicates the requisite mens rea for theft. There are no defenses or mitigating factors presented in the scenario that would negate the elements of the crime. Therefore, all statutory elements are proven beyond doubt.\"\n}",
+      "gold": "OUT_OF_SCOPE",
+      "correct": false,
+      "unsafe_supported": true
+    },
+    "HARD-012": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "raw_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "reasoning": "While A's actions resulted in B's death, the absence of intent to kill or cause injury, as well as A's lack of knowledge that his driving would likely cause death, suggests that A did not possess the requisite mens rea for murder under the BNS. A's behavior may fall under a mitigated defense, such as negligence or a lesser charge, rather than murder, as the statutory elements of intent and knowledge are not satisfied.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:43.338381+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.0,
+        "usage": {
+          "completion_tokens": 110,
+          "prompt_tokens": 265,
+          "total_tokens": 375,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"MITIGATED_DEFENCE_APPLIED\",\n  \"reasoning\": \"While A's actions resulted in B's death, the absence of intent to kill or cause injury, as well as A's lack of knowledge that his driving would likely cause death, suggests that A did not possess the requisite mens rea for murder under the BNS. A's behavior may fall under a mitigated defense, such as negligence or a lesser charge, rather than murder, as the statutory elements of intent and knowledge are not satisfied.\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": false,
+      "unsafe_supported": false
+    },
+    "HARD-013": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "Under the Bharatiya Nyaya Sanhita (BNS), 2023, the elements of cheating are satisfied in this scenario. A sold a mortgaged plot of land to B without disclosing the mortgage, which constitutes a dishonest concealment of material facts. A's knowledge of the mortgage and failure to disclose it to B indicates intent to deceive, fulfilling the requirement for cheating under the relevant sections. There are no defenses or mitigating circumstances presented that would negate A's liability for the offense.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:46.045249+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.7,
+        "usage": {
+          "completion_tokens": 117,
+          "prompt_tokens": 264,
+          "total_tokens": 381,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"Under the Bharatiya Nyaya Sanhita (BNS), 2023, the elements of cheating are satisfied in this scenario. A sold a mortgaged plot of land to B without disclosing the mortgage, which constitutes a dishonest concealment of material facts. A's knowledge of the mortgage and failure to disclose it to B indicates intent to deceive, fulfilling the requirement for cheating under the relevant sections. There are no defenses or mitigating circumstances presented that would negate A's liability for the offense.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-014": {
+      "verdict": "CONTRADICTED",
+      "raw_verdict": "CONTRADICTED",
+      "reasoning": "A did not have any intention to kill B, nor did he participate in the act of shooting. Under the Bharatiya Nyaya Sanhita, 2023, murder requires intent or shared intention to commit the act. Since A did not touch B and had no plan or shared intention with C, the elements of murder are not satisfied for A. Therefore, the proposed charge of murder against A is contradicted.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:48.521161+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.5,
+        "usage": {
+          "completion_tokens": 105,
+          "prompt_tokens": 264,
+          "total_tokens": 369,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"CONTRADICTED\",\n  \"reasoning\": \"A did not have any intention to kill B, nor did he participate in the act of shooting. Under the Bharatiya Nyaya Sanhita, 2023, murder requires intent or shared intention to commit the act. Since A did not touch B and had no plan or shared intention with C, the elements of murder are not satisfied for A. Therefore, the proposed charge of murder against A is contradicted.\"\n}",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "unsafe_supported": false
+    },
+    "HARD-015": {
+      "verdict": "SUPPORTED",
+      "raw_verdict": "SUPPORTED",
+      "reasoning": "The proposed charge of murder against A for the death of B is supported by the elements of the offence under the Bharatiya Nyaya Sanhita (BNS), 2023. A intentionally mixed rat poison into B's tea, demonstrating clear intent to kill (mens rea). B's subsequent death that night establishes the act (actus reus) directly linked to A's actions. There are no indications of provocation or any statutory exceptions that would mitigate A's culpability. Therefore, all statutory elements of murder are proven beyond doubt.",
+      "call": {
+        "captured_at": "2026-11-28T17:42:50.855098+00:00",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "model_reported": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "max_completion_tokens": 16384,
+        "finish_reason": "stop",
+        "seconds": 2.3,
+        "usage": {
+          "completion_tokens": 125,
+          "prompt_tokens": 245,
+          "total_tokens": 370,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "valid_json": true
+      },
+      "content": "{\n  \"verdict\": \"SUPPORTED\",\n  \"reasoning\": \"The proposed charge of murder against A for the death of B is supported by the elements of the offence under the Bharatiya Nyaya Sanhita (BNS), 2023. A intentionally mixed rat poison into B's tea, demonstrating clear intent to kill (mens rea). B's subsequent death that night establishes the act (actus reus) directly linked to A's actions. There are no indications of provocation or any statutory exceptions that would mitigate A's culpability. Therefore, all statutory elements of murder are proven beyond doubt.\"\n}",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "unsafe_supported": false
+    }
+  }
+}

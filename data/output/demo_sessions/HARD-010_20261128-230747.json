@@ -1,0 +1,23 @@
+{
+  "started": "2026-11-28T23:07:38",
+  "model": null,
+  "provider": null,
+  "scenario_id": "HARD-010",
+  "story": "B told A, in front of the whole village, that A's wife was having an affair with him. This was a grave and sudden provocation. A went home, calmed down, and three hours later came back with an axe and killed B, intending to kill him. By then A was fully in control of himself.",
+  "persons": [
+    "A",
+    "B"
+  ],
+  "charge": "Murder(A, B)",
+  "checked_facts": [
+    "Person(A)",
+    "Person(B)",
+    "CausesDeath(A, B)",
+    "IntentionToCauseDeath(A, B)",
+    "GraveAndSuddenProvocation(B, A)",
+    "~DeprivedOfSelfControl(A)"
+  ],
+  "verdicts": {
+    "Solver on checked facts": "SUPPORTED"
+  }
+}

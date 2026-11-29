@@ -17,8 +17,8 @@ class TestScenariosVerification(unittest.TestCase):
         the legal ground truth across all 20 complex scenarios.
         """
         summary = self.runner.run_benchmark(self.scenarios, export_traces=False)
-        self.assertEqual(summary["total_scenarios_evaluated"], 20)
-        self.assertEqual(summary["ground_truth_matches"], 20)
+        self.assertEqual(summary["total_scenarios_evaluated"], 25)  # +5 scenarios (audit 2026-11-28)
+        self.assertEqual(summary["ground_truth_matches"], 25)
         self.assertEqual(summary["verification_accuracy_pct"], 100.0)
         self.assertEqual(len(summary["failed_scenarios"]), 0)
 

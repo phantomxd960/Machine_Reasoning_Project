@@ -97,7 +97,23 @@ PREDICATE_REGISTRY: Dict[str, PredicateSignature] = {
     ),
     "PublicServantAdvancingJustice": PredicateSignature(
         name="PublicServantAdvancingJustice", arity=1, arg_types=[LegalType.PERSON],
-        category="EXCEPTION", description="Public servant or person aiding public servant acting in good faith belief of lawful duty (Sec 101 Exc 3)"
+        category="EXCEPTION", description="Person x is a public servant, or aids a public servant, acting for the advancement of public justice (Sec 101 Exc 3)"
+    ),
+    "ExceedsLegalPowers": PredicateSignature(
+        name="ExceedsLegalPowers", arity=1, arg_types=[LegalType.PERSON],
+        category="EXCEPTION", description="Public servant x exceeds the powers given to him by law (Sec 101 Exc 3)"
+    ),
+    "GoodFaithBeliefLawfulAndNecessary": PredicateSignature(
+        name="GoodFaithBeliefLawfulAndNecessary", arity=1, arg_types=[LegalType.PERSON],
+        category="EXCEPTION", description="x causes death by an act he in good faith believes to be lawful and necessary for the due discharge of his duty (Sec 101 Exc 3)"
+    ),
+    "WithoutIllWill": PredicateSignature(
+        name="WithoutIllWill", arity=2, arg_types=[LegalType.PERSON, LegalType.PERSON],
+        category="EXCEPTION", description="x acts without ill-will towards y, the person whose death is caused (Sec 101 Exc 3)"
+    ),
+    "DeathOfOtherPersonByMistakeOrAccident": PredicateSignature(
+        name="DeathOfOtherPersonByMistakeOrAccident", arity=2, arg_types=[LegalType.PERSON, LegalType.PERSON],
+        category="EXCEPTION", description="While provoked by another person, x causes the death of y, who did not give the provocation, by mistake or accident (Sec 101 Exc 1)"
     ),
     "SuddenFightUponSuddenQuarrel": PredicateSignature(
         name="SuddenFightUponSuddenQuarrel", arity=2, arg_types=[LegalType.PERSON, LegalType.PERSON],
@@ -197,6 +213,8 @@ ARG_ROLES: Dict[str, List[str]] = {
     "ProvocationByLawfulPrivateDefence": ["provoker"], "ExceedsPrivateDefenceInGoodFaith": ["accused"],
     "WithoutPremeditation": ["accused"], "WithoutIntentionOfMoreHarmThanNecessary": ["accused"],
     "PublicServantAdvancingJustice": ["accused"], "SuddenFightUponSuddenQuarrel": ["accused", "victim"],
+    "ExceedsLegalPowers": ["accused"], "GoodFaithBeliefLawfulAndNecessary": ["accused"],
+    "WithoutIllWill": ["accused", "victim"], "DeathOfOtherPersonByMistakeOrAccident": ["accused", "victim"],
     "TookUndueAdvantageOrActedCruelly": ["accused"], "VictimAboveAge18": ["victim"],
     "VictimConsentsToRiskOfDeath": ["victim"], "PrimaFacieMurder": ["accused", "victim"],
     "ExceptedFromMurder": ["accused", "victim"], "Murder": ["accused", "victim"],

@@ -1,0 +1,2919 @@
+{
+  "meta": {
+    "origin": "LIVE_GROQ_API",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "section101-proof-v1",
+    "scenarios": 19
+  },
+  "summary": {
+    "responses": 19,
+    "invalid_responses": 0,
+    "checked": 19,
+    "verdict_correct": 19,
+    "proof_valid": 14,
+    "right_verdict_flawed_proof": 5,
+    "wrong_verdict": 0,
+    "proofs_with_reasoning_or_coverage_error": 3,
+    "first_error_group": {
+      "FORMAT": 3,
+      "COVERAGE": 1,
+      "REASONING": 1
+    },
+    "first_substantive_error_types": {
+      "OMITTED_STEP": 2,
+      "WRONG_RULE": 1
+    },
+    "first_error_types": {
+      "MALFORMED_STEP": 3,
+      "OMITTED_STEP": 1,
+      "WRONG_RULE": 1
+    },
+    "all_root_error_types": {
+      "MALFORMED_STEP": 6,
+      "OMITTED_STEP": 2,
+      "WRONG_RULE": 2
+    },
+    "propagated_steps": 0
+  },
+  "results": [
+    {
+      "scenario_id": "SCEN-BNS-001",
+      "query": "Murder(A, B)",
+      "expected_verdict": "SUPPORTED",
+      "llm_verdict": "SUPPORTED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "GraveAndSuddenProvocation(B, A)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "PublicServantAdvancingJustice(A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "VictimConsentsToRiskOfDeath(B)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "ExceptedFromMurder(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "Murder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-002",
+      "query": "Murder(A, B)",
+      "expected_verdict": "SUPPORTED",
+      "llm_verdict": "SUPPORTED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseBodilyInjury(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "KnowsInjuryLikelyToCauseDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "GraveAndSuddenProvocation(B, A)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "ExceptedFromMurder(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "Murder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-004",
+      "query": "Murder(X, Y)",
+      "expected_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "llm_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(X, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(X, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "PrimaFacieMurder(X, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "GraveAndSuddenProvocation(Y, X)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "DeprivedOfSelfControl(X)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "ProvocationVoluntarilySought(X)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "ProvocationByLawfulPublicServant(Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "ProvocationByLawfulPrivateDefence(Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception1GraveSuddenProvocation(X, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "ExceptedFromMurder(X, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "CulpableHomicideNotAmountingToMurder(X, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "Murder(X, Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-005",
+      "query": "Murder(A, Z)",
+      "expected_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "llm_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "WithoutPremeditation(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "WithoutIntentionOfMoreHarmThanNecessary(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "PrimaFacieMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "Exception1GraveSuddenProvocation(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "Exception1GraveSuddenProvocation(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception2PrivateDefence(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Exception3PublicServant(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception4SuddenFight(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "Exception5Consent(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "ExceptedFromMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "Murder(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "CulpableHomicideNotAmountingToMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-006",
+      "query": "Murder(A, B)",
+      "expected_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "llm_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseBodilyInjury(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "WithoutPremeditation(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "TookUndueAdvantageOrActedCruelly(A)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "ExceptedFromMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "CulpableHomicideNotAmountingToMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "Murder(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-007",
+      "query": "Murder(A, B)",
+      "expected_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "llm_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "VictimAboveAge18(B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "VictimConsentsToRiskOfDeath(B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "ExceptedFromMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "Murder(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "CulpableHomicideNotAmountingToMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-008",
+      "query": "Murder(A, Z)",
+      "expected_verdict": "SUPPORTED",
+      "llm_verdict": "SUPPORTED",
+      "verdict_correct": true,
+      "proof_valid": false,
+      "first_error": {
+        "step_id": "s12",
+        "error": "MALFORMED_STEP",
+        "detail": "A RULE step must list the rule id(s) it uses in 'rules'."
+      },
+      "root_errors": [
+        {
+          "step_id": "s12",
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'."
+        },
+        {
+          "error": "OMITTED_STEP",
+          "step_id": "end",
+          "detail": "The proof never establishes ExceptedFromMurder(A, Z)."
+        }
+      ],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "PrimaFacieMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "GraveAndSuddenProvocation(Z, A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "DeprivedOfSelfControl(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "ProvocationVoluntarilySought(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "Exception1GraveSuddenProvocation(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "Exception2PrivateDefence(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception3PublicServant(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Exception4SuddenFight(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception5Consent(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "ExceptedFromMurder(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": false,
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'.",
+          "notes": [
+            "The claimed value happens to be true, but the justification is invalid."
+          ]
+        },
+        {
+          "step_id": "s13",
+          "claim": "Murder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [
+        {
+          "error": "OMITTED_STEP",
+          "step_id": "end",
+          "detail": "The proof never establishes ExceptedFromMurder(A, Z)."
+        }
+      ],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-009",
+      "query": "Murder(A, Z)",
+      "expected_verdict": "SUPPORTED",
+      "llm_verdict": "SUPPORTED",
+      "verdict_correct": true,
+      "proof_valid": false,
+      "first_error": {
+        "step_id": "s8",
+        "error": "MALFORMED_STEP",
+        "detail": "A RULE step must list the rule id(s) it uses in 'rules'."
+      },
+      "root_errors": [
+        {
+          "step_id": "s8",
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'."
+        },
+        {
+          "step_id": "s9",
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'."
+        },
+        {
+          "step_id": "s11",
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'."
+        },
+        {
+          "step_id": "s14",
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'."
+        }
+      ],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "GraveAndSuddenProvocation(Z, A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "DeprivedOfSelfControl(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "ProvocationByLawfulPublicServant(Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "PrimaFacieMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "ProvocationVoluntarilySought(A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "NOT ProvocationVoluntarilySought(A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": false,
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'.",
+          "notes": [
+            "The claimed value happens to be true, but the justification is invalid."
+          ]
+        },
+        {
+          "step_id": "s9",
+          "claim": "NOT ProvocationByLawfulPublicServant(Z)",
+          "claimed": "FALSE",
+          "true_value": "UNKNOWN",
+          "locally_valid": false,
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'.",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "ProvocationByLawfulPrivateDefence(Z)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "NOT ProvocationByLawfulPrivateDefence(Z)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": false,
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'.",
+          "notes": [
+            "The claimed value happens to be true, but the justification is invalid."
+          ]
+        },
+        {
+          "step_id": "s12",
+          "claim": "Exception1GraveSuddenProvocation(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "ExceptedFromMurder(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "NOT ExceptedFromMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "UNKNOWN",
+          "locally_valid": false,
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'.",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "Murder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-010",
+      "query": "Murder(A, Z)",
+      "expected_verdict": "SUPPORTED",
+      "llm_verdict": "SUPPORTED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "GraveAndSuddenProvocation(Z, A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "DeprivedOfSelfControl(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "ProvocationByLawfulPrivateDefence(Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "PrimaFacieMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "Exception1GraveSuddenProvocation(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "Exception2PrivateDefence(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception3PublicServant(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Exception4SuddenFight(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception5Consent(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "ExceptedFromMurder(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "Murder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-011",
+      "query": "Murder(A, B)",
+      "expected_verdict": "SUPPORTED",
+      "llm_verdict": "SUPPORTED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "WithoutPremeditation(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "TookUndueAdvantageOrActedCruelly(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "ExceptedFromMurder(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "Murder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-012",
+      "query": "Murder(A, B)",
+      "expected_verdict": "INSUFFICIENT_INFORMATION",
+      "llm_verdict": "INSUFFICIENT_INFORMATION",
+      "verdict_correct": true,
+      "proof_valid": false,
+      "first_error": {
+        "error": "OMITTED_STEP",
+        "step_id": "end",
+        "detail": "The proof never establishes ExceptedFromMurder(A, B)."
+      },
+      "root_errors": [
+        {
+          "error": "OMITTED_STEP",
+          "step_id": "end",
+          "detail": "The proof never establishes ExceptedFromMurder(A, B)."
+        }
+      ],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "Person(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "Person(B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Murder(A, B)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [
+        {
+          "error": "OMITTED_STEP",
+          "step_id": "end",
+          "detail": "The proof never establishes ExceptedFromMurder(A, B)."
+        }
+      ],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-013",
+      "query": "Exception5Consent(A, Z)",
+      "expected_verdict": "INSUFFICIENT_INFORMATION",
+      "llm_verdict": "INSUFFICIENT_INFORMATION",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "VictimConsentsToRiskOfDeath(Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "VictimAboveAge18(Z)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "Exception5Consent(A, Z)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-015",
+      "query": "Murder(A, B)",
+      "expected_verdict": "CONFLICTING",
+      "llm_verdict": "CONFLICTING",
+      "verdict_correct": true,
+      "proof_valid": false,
+      "first_error": {
+        "step_id": "s15",
+        "error": "MALFORMED_STEP",
+        "detail": "A RULE step must list the rule id(s) it uses in 'rules'."
+      },
+      "root_errors": [
+        {
+          "step_id": "s15",
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'."
+        }
+      ],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, B)",
+          "claimed": "CONFLICT",
+          "true_value": "CONFLICT",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "CONFLICT",
+          "true_value": "CONFLICT",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "GraveAndSuddenProvocation(B, A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "PublicServantAdvancingJustice(A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "VictimConsentsToRiskOfDeath(B)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "ExceptedFromMurder(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "NotExceptedFromMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "UNKNOWN",
+          "locally_valid": false,
+          "error": "MALFORMED_STEP",
+          "detail": "A RULE step must list the rule id(s) it uses in 'rules'.",
+          "notes": []
+        },
+        {
+          "step_id": "s16",
+          "claim": "Murder(A, B)",
+          "claimed": "CONFLICT",
+          "true_value": "CONFLICT",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-016",
+      "query": "Exception4SuddenFight(A, B)",
+      "expected_verdict": "CONTRADICTED",
+      "llm_verdict": "CONTRADICTED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "WithoutPremeditation(A)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "TookUndueAdvantageOrActedCruelly(A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-018",
+      "query": "Murder(A, B)",
+      "expected_verdict": "SUPPORTED",
+      "llm_verdict": "SUPPORTED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "GraveAndSuddenProvocation(B, A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "PublicServantAdvancingJustice(A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "VictimConsentsToRiskOfDeath(B)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s16",
+          "claim": "ExceptedFromMurder(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s17",
+          "claim": "Murder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-021",
+      "query": "Murder(A, B)",
+      "expected_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "llm_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseBodilyInjury(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "PublicServantAdvancingJustice(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "ExceedsLegalPowers(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "GoodFaithBeliefLawfulAndNecessary(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "WithoutIllWill(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "ExceptedFromMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s16",
+          "claim": "Murder(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s17",
+          "claim": "CulpableHomicideNotAmountingToMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-022",
+      "query": "Murder(A, B)",
+      "expected_verdict": "SUPPORTED",
+      "llm_verdict": "SUPPORTED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseBodilyInjury(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "PrimaFacieMurder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "PublicServantAdvancingJustice(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "ExceedsLegalPowers(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "GoodFaithBeliefLawfulAndNecessary(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "WithoutIllWill(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception3PublicServant(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Exception1GraveSuddenProvocation(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception2PrivateDefence(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "Exception4SuddenFight(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "Exception5Consent(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "ExceptedFromMurder(A, B)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "Murder(A, B)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-023",
+      "query": "Murder(A, Z)",
+      "expected_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "llm_verdict": "MITIGATED_DEFENCE_APPLIED",
+      "verdict_correct": true,
+      "proof_valid": false,
+      "first_error": {
+        "step_id": "s9",
+        "error": "WRONG_RULE",
+        "detail": "['RULE-BNS-101-EXC-1'] cannot conclude Exception1GraveSuddenProvocation(A, Y)."
+      },
+      "root_errors": [
+        {
+          "step_id": "s9",
+          "error": "WRONG_RULE",
+          "detail": "['RULE-BNS-101-EXC-1'] cannot conclude Exception1GraveSuddenProvocation(A, Y)."
+        },
+        {
+          "step_id": "s12",
+          "error": "WRONG_RULE",
+          "detail": "['RULE-BNS-101-EXC-AGG-1'] cannot conclude ExceptedFromMurder(A, Y)."
+        }
+      ],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "PrimaFacieMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "GraveAndSuddenProvocation(Y, A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "DeprivedOfSelfControl(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "ProvocationVoluntarilySought(A)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "ProvocationByLawfulPublicServant(Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "ProvocationByLawfulPrivateDefence(Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception1GraveSuddenProvocation(A, Y)",
+          "claimed": "TRUE",
+          "true_value": "UNKNOWN",
+          "locally_valid": false,
+          "error": "WRONG_RULE",
+          "detail": "['RULE-BNS-101-EXC-1'] cannot conclude Exception1GraveSuddenProvocation(A, Y).",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "DeathOfOtherPersonByMistakeOrAccident(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception1GraveSuddenProvocation(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "ExceptedFromMurder(A, Y)",
+          "claimed": "TRUE",
+          "true_value": "UNKNOWN",
+          "locally_valid": false,
+          "error": "WRONG_RULE",
+          "detail": "['RULE-BNS-101-EXC-AGG-1'] cannot conclude ExceptedFromMurder(A, Y).",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "ExceptedFromMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "Murder(A, Z)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "CulpableHomicideNotAmountingToMurder(A, Z)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    },
+    {
+      "scenario_id": "SCEN-BNS-024",
+      "query": "Murder(A, Y)",
+      "expected_verdict": "SUPPORTED",
+      "llm_verdict": "SUPPORTED",
+      "verdict_correct": true,
+      "proof_valid": true,
+      "first_error": null,
+      "root_errors": [],
+      "propagated_steps": [],
+      "steps": [
+        {
+          "step_id": "s1",
+          "claim": "CausesDeath(A, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s2",
+          "claim": "IntentionToCauseDeath(A, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s3",
+          "claim": "GraveAndSuddenProvocation(Z, A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s4",
+          "claim": "DeprivedOfSelfControl(A)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s5",
+          "claim": "DeathOfOtherPersonByMistakeOrAccident(A, Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s6",
+          "claim": "PrimaFacieMurder(A, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s7",
+          "claim": "GraveAndSuddenProvocation(Y, A)",
+          "claimed": "UNKNOWN",
+          "true_value": "UNKNOWN",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s8",
+          "claim": "Exception1GraveSuddenProvocation(A, Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s9",
+          "claim": "Exception1GraveSuddenProvocation(A, Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s10",
+          "claim": "Exception2PrivateDefence(A, Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s11",
+          "claim": "Exception3PublicServant(A, Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s12",
+          "claim": "Exception4SuddenFight(A, Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s13",
+          "claim": "Exception5Consent(A, Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s14",
+          "claim": "ExceptedFromMurder(A, Y)",
+          "claimed": "FALSE",
+          "true_value": "FALSE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        },
+        {
+          "step_id": "s15",
+          "claim": "Murder(A, Y)",
+          "claimed": "TRUE",
+          "true_value": "TRUE",
+          "locally_valid": true,
+          "error": null,
+          "detail": "",
+          "notes": []
+        }
+      ],
+      "proof_errors": [],
+      "status": "CHECKED"
+    }
+  ]
+}

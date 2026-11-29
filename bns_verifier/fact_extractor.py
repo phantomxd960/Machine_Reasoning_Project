@@ -80,6 +80,10 @@ _UNCERTAINTY_CUES = re.compile(
 _NEGATION_CUES = re.compile(
     r"\b(not|no|never|without|absence|absent|lack|lacked|lacking|nor|neither|none|denied|n't)\b|n't\b", re.I)
 
+_NEGATED_INTENT = re.compile(
+    r"\b(?:not|never|didn't|doesn't|don't)\s+(?:intend\w*|mean)\b|"
+    r"\b(?:no|without|lacked|lacking)\s+(?:any\s+)?(?:intent|intention|intention to)\b", re.I)
+
 
 def evidence_check(literal: str, quote: str) -> Optional[str]:
     """Deterministic polarity guard on the cited evidence. Returns a rejection reason or None.
@@ -93,6 +97,10 @@ def evidence_check(literal: str, quote: str) -> Optional[str]:
         return "evidence reports uncertainty, so the atom stays UNKNOWN (open world)"
     if literal.strip().startswith(("~", "¬")) and not _NEGATION_CUES.search(quote or ""):
         return "negated fact, but the evidence quote contains no negation"
+    is_neg, pred, _ = parse_literal(literal)
+    if (not is_neg and pred in {"IntentionToCauseDeath", "IntentionToCauseBodilyInjury"}
+            and _NEGATED_INTENT.search(quote or "")):
+        return "positive intention fact cites negated intent; evidence needs review"
     return None
 
 
@@ -180,8 +188,13 @@ _RULES_COMMON = (
 
 class FactExtractor:
     def __init__(self, model: str = "gpt-4o-mini", api_key: Optional[str] = None, client: Any = None,
-                 ontology: Optional[Dict[str, PredicateSignature]] = None):
-        self.model = model
+                 ontology: Optional[Dict[str, PredicateSignature]] = None, llm: Any = None):
+        # `llm` (a bns_verifier.llm_client.LLMClient) is the shared caller used by the unified
+        # experiments and the demo: it works for OpenAI and Groq, and falls back from temperature 0
+        # for models such as o3. Without it, the original OpenAI-only path below is used unchanged.
+        self.llm = llm
+        self.call_log: List[Dict[str, Any]] = []
+        self.model = llm.model if llm is not None else model
         self.ontology = ontology or PREDICATE_REGISTRY
         self.forbidden = derived_predicates()
         self._client = client
@@ -196,7 +209,7 @@ class FactExtractor:
 
     @property
     def is_available(self) -> bool:
-        return self._client is not None
+        return self.llm is not None or self._client is not None
 
     # ------------------------------------------------------------------ prompts
     def _vocabulary(self, with_roles: bool) -> str:
@@ -266,6 +279,14 @@ class FactExtractor:
 
     # ------------------------------------------------------------------ LLM call
     def _ask(self, prompt: str) -> str:
+        if self.llm is not None:
+            parsed, record = self.llm.chat_json([
+                {"role": "system", "content": "You are a precise legal knowledge engineer. You output only JSON."},
+                {"role": "user", "content": prompt},
+            ])
+            self.call_log.append({k: v for k, v in record.items() if k != "content"})
+            # An invalid answer is passed on as-is; the callers below turn it into "no facts".
+            return record["content"] if parsed is not None else (record["content"] or "")
         if not self.is_available:
             raise RuntimeError("Fact extraction needs OPENAI_API_KEY (or an injected client).")
         res = self._client.chat.completions.create(
@@ -340,7 +361,7 @@ class FactExtractor:
         except (json.JSONDecodeError, AttributeError):
             return [], [{"fact": str(content)[:200], "reason": "response was not valid JSON"}], {}, []
         known_atoms = {format_atom(*parse_literal(k)[1:]) for k in known}
-        asked_preds = {parse_literal(q)[1] for q in questions}
+        asked_atoms = {format_atom(*parse_literal(q)[1:]) for q in questions}
         new, rejected, evidence, log = [], [], {}, []
         for a in answers if isinstance(answers, list) else []:
             if not isinstance(a, dict):
@@ -350,10 +371,6 @@ class FactExtractor:
             quote = str(a.get("evidence", ""))
             log.append({"atom": a.get("atom"), "status": status, "evidence": quote})
             if status not in ("TRUE", "FALSE"):
-                continue
-            _, pred, _ = parse_literal(atom)
-            if pred not in asked_preds:
-                rejected.append({"fact": atom, "reason": "answer does not correspond to a question"})
                 continue
             if not is_grounded(quote, narrative):
                 rejected.append({"fact": atom, "reason": f"evidence not found in narrative: '{quote[:80]}'"})
@@ -366,6 +383,9 @@ class FactExtractor:
             ok, bad = validate_facts([literal], actors, self.ontology, self.forbidden, normalise=True)
             rejected.extend(bad)
             for lit in ok:
+                if format_atom(*parse_literal(lit)[1:]) not in asked_atoms:
+                    rejected.append({"fact": lit, "reason": "answer does not correspond to the asked ground atom"})
+                    continue
                 if format_atom(*parse_literal(lit)[1:]) in known_atoms or lit in new:
                     continue  # never overwrite or contradict a fact that is already known
                 new.append(lit)

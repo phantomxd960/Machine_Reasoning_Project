@@ -1,0 +1,487 @@
+{
+  "prompt_version": "section101-proof-v1",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "origin": "LIVE_GROQ_API",
+  "records": {
+    "SCEN-BNS-001": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are checking a criminal-law question using ONLY the rules and facts given.\nWrite a step-by-step proof. Do not use outside legal knowledge and do not invent facts.\n\nTRUTH VALUES: TRUE, FALSE, UNKNOWN, CONFLICT.\n- A fact listed below is TRUE. A fact listed with ~ is FALSE. A fact listed both ways is CONFLICT.\n- Any other fact is UNKNOWN (never assume it is FALSE).\n- AND: FALSE if any part is FALSE; else CONFLICT if any is CONFLICT; else UNKNOWN if any is UNKNOWN; else TRUE.\n- OR: TRUE if any part is TRUE; else CONFLICT if any is CONFLICT; else UNKNOWN if any is UNKNOWN; else FALSE.\n- NOT: swaps TRUE and FALSE; UNKNOWN and CONFLICT stay the same.\n- A conclusion is FALSE only when EVERY rule that could conclude it fails (cite all of them).\n- Raised defences (only when the question is Murder): an exception is examined only if the\n  trigger fact of one of its rules is TRUE (an exception can have more than one rule). If the trigger is not TRUE, the exception is not raised and counts as\n  FALSE: write it with basis NOT_RAISED. If the question is an exception itself, evaluate its\n  rule directly.\n\nRULES (x = accused, y = victim, z = any other person named in the facts; substitute the actual names):\nRULE-BNS-101-CL-A: IF CausesDeath(x, y) AND IntentionToCauseDeath(x, y) THEN PrimaFacieMurder(x, y)\nRULE-BNS-101-CL-B: IF CausesDeath(x, y) AND IntentionToCauseBodilyInjury(x, y) AND KnowsInjuryLikelyToCauseDeath(x, y) THEN PrimaFacieMurder(x, y)\nRULE-BNS-101-CL-C: IF CausesDeath(x, y) AND IntentionToCauseBodilyInjury(x, y) AND BodilyInjurySufficientInOrdinaryCourse(x, y) THEN PrimaFacieMurder(x, y)\nRULE-BNS-101-CL-D: IF CausesDeath(x, y) AND ImminentlyDangerousAct(x) AND KnowledgeOfProbabilityOfDeath(x) AND WithoutLawfulExcuse(x) THEN PrimaFacieMurder(x, y)\nRULE-BNS-101-EXC-1: IF GraveAndSuddenProvocation(y, x) AND DeprivedOfSelfControl(x) AND NOT ProvocationVoluntarilySought(x) AND NOT ProvocationByLawfulPublicServant(y) AND NOT ProvocationByLawfulPrivateDefence(y) THEN Exception1GraveSuddenProvocation(x, y)   [trigger: GraveAndSuddenProvocation(y, x)]\nRULE-BNS-101-EXC-1-B: IF DeathOfOtherPersonByMistakeOrAccident(x, y) AND GraveAndSuddenProvocation(z, x) AND DeprivedOfSelfControl(x) AND NOT ProvocationVoluntarilySought(x) AND NOT ProvocationByLawfulPublicServant(z) AND NOT ProvocationByLawfulPrivateDefence(z) THEN Exception1GraveSuddenProvocation(x, y)   [trigger: DeathOfOtherPersonByMistakeOrAccident(x, y)]\nRULE-BNS-101-EXC-2: IF ExceedsPrivateDefenceInGoodFaith(x) AND WithoutPremeditation(x) AND WithoutIntentionOfMoreHarmThanNecessary(x) THEN Exception2PrivateDefence(x, y)   [trigger: ExceedsPrivateDefenceInGoodFaith(x)]\nRULE-BNS-101-EXC-3: IF PublicServantAdvancingJustice(x) AND ExceedsLegalPowers(x) AND GoodFaithBeliefLawfulAndNecessary(x) AND WithoutIllWill(x, y) THEN Exception3PublicServant(x, y)   [trigger: PublicServantAdvancingJustice(x)]\nRULE-BNS-101-EXC-4: IF SuddenFightUponSuddenQuarrel(x, y) AND WithoutPremeditation(x) AND NOT TookUndueAdvantageOrActedCruelly(x) THEN Exception4SuddenFight(x, y)   [trigger: SuddenFightUponSuddenQuarrel(x, y)]\nRULE-BNS-101-EXC-5: IF VictimAboveAge18(y) AND VictimConsentsToRiskOfDeath(y) THEN Exception5Consent(x, y)   [trigger: VictimConsentsToRiskOfDeath(y)]\nRULE-BNS-101-EXC-AGG-1: IF Exception1GraveSuddenProvocation(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-EXC-AGG-2: IF Exception2PrivateDefence(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-EXC-AGG-3: IF Exception3PublicServant(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-EXC-AGG-4: IF Exception4SuddenFight(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-EXC-AGG-5: IF Exception5Consent(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-FINAL: IF PrimaFacieMurder(x, y) AND NOT ExceptedFromMurder(x, y) THEN Murder(x, y)\nRULE-BNS-101-MITIGATED: IF PrimaFacieMurder(x, y) AND ExceptedFromMurder(x, y) THEN CulpableHomicideNotAmountingToMurder(x, y)\n\nVERDICT for a Murder question: CONFLICTING if any fact is CONFLICT; else SUPPORTED if\nMurder is TRUE; MITIGATED_DEFENCE_APPLIED if CulpableHomicideNotAmountingToMurder is TRUE;\nCONTRADICTED if PrimaFacieMurder is FALSE; otherwise INSUFFICIENT_INFORMATION.\nFor any other question: TRUE -> SUPPORTED, FALSE -> CONTRADICTED, UNKNOWN ->\nINSUFFICIENT_INFORMATION, CONFLICT -> CONFLICTING.\n\nOUTPUT: one JSON object:\n{\"steps\": [ {\"id\": \"s1\", \"claim\": \"<ground atom, no ~>\", \"value\": \"TRUE|FALSE|UNKNOWN|CONFLICT\",\n              \"basis\": \"FACT|RULE|NOT_RAISED\", \"rules\": [\"<rule ids used, for RULE steps>\"],\n              \"uses\": [\"<ids of earlier steps this step relies on>\"]} , ... ],\n \"verdict\": \"SUPPORTED|MITIGATED_DEFENCE_APPLIED|INSUFFICIENT_INFORMATION|CONTRADICTED|CONFLICTING\",\n \"explanation\": \"<one or two sentences>\"}\nWrite facts as FACT steps before the steps that use them. To say something is false, use\nvalue FALSE (never put ~ in a claim). For a Murder question, establish PrimaFacieMurder, every\nexception (RULE or NOT_RAISED), ExceptedFromMurder, Murder, and, if it holds,\nCulpableHomicideNotAmountingToMurder.\n\nFORMAT EXAMPLE (different people, P and Q; not a complete proof):\n{\"steps\": [\n  {\"id\": \"s1\", \"claim\": \"CausesDeath(P, Q)\", \"value\": \"TRUE\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n  {\"id\": \"s2\", \"claim\": \"IntentionToCauseDeath(P, Q)\", \"value\": \"TRUE\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n  {\"id\": \"s3\", \"claim\": \"PrimaFacieMurder(P, Q)\", \"value\": \"TRUE\", \"basis\": \"RULE\",\n    \"rules\": [\"RULE-BNS-101-CL-A\"], \"uses\": [\"s1\", \"s2\"]},\n  {\"id\": \"s4\", \"claim\": \"GraveAndSuddenProvocation(Q, P)\", \"value\": \"UNKNOWN\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n  {\"id\": \"s5\", \"claim\": \"Exception1GraveSuddenProvocation(P, Q)\", \"value\": \"FALSE\", \"basis\": \"NOT_RAISED\",\n    \"rules\": [], \"uses\": [\"s4\"]}\n ], \"verdict\": \"...\", \"explanation\": \"...\"}\n"
+        },
+        {
+          "role": "user",
+          "content": "FACTS:\n- Person(A)\n- Person(B)\n- CausesDeath(A, B)\n- IntentionToCauseDeath(A, B)\n- ~GraveAndSuddenProvocation(B, A)\n- ~ExceedsPrivateDefenceInGoodFaith(A)\n\nQUESTION: Does Murder(A, B) hold?\nWrite the proof as JSON."
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 16384,
+      "temperature": 0,
+      "captured_at": "2026-11-28T14:29:40.419816+00:00",
+      "raw_response": {
+        "id": "chatcmpl-713417b9-34da-4b39-968d-89e0f393d5a6",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": [\n    {\n      \"id\": \"s1\",\n      \"claim\": \"CausesDeath(A, B)\",\n      \"value\": \"TRUE\",\n      \"basis\": \"FACT\",\n      \"rules\": [],\n      \"uses\": []\n    },\n    {\n      \"id\": \"s2\",\n      \"claim\": \"IntentionToCauseDeath(A, B)\",\n      \"value\": \"TRUE\",\n      \"basis\": \"FACT\",\n      \"rules\": [],\n      \"uses\": []\n    },\n    {\n      \"id\": \"s3\",\n      \"claim\": \"PrimaFacieMurder(A, B)\",\n      \"value\": \"TRUE\",\n      \"basis\": \"RULE\",\n      \"rules\": [\n        \"RULE-BNS-101-CL-A\"\n      ],\n      \"uses\": [\n        \"s1\",\n        \"s2\"\n      ]\n    },\n    {\n      \"id\": \"s4\",\n      \"claim\": \"GraveAndSuddenProvocation(B, A)\",\n      \"value\": \"FALSE\",\n      \"basis\": \"FACT\",\n      \"rules\": [],\n      \"uses\": []\n    },\n    {\n      \"id\": \"s5\",\n      \"claim\": \"Exception1GraveSuddenProvocation(A, B)\",\n      \"value\": \"FALSE\",\n      \"basis\": \"NOT_RAISED\",\n      \"rules\": [],\n      \"uses\": [\n        \"s4\"\n      ]\n    },\n    {\n      \"id\": \"s6\",\n      \"claim\": \"DeathOfOtherPersonByMistakeOrAccident(A, B)\",\n      \"value\": \"UNKNOWN\",\n      \"basis\": \"FACT\",\n      \"rules\": [],\n      \"uses\": []\n    },\n    {\n      \"id\": \"s7\",\n      \"claim\": \"Exception1GraveSuddenProvocation(A, B)\",\n      \"value\": \"FALSE\",\n      \"basis\": \"NOT_RAISED\",\n      \"rules\": [],\n      \"uses\": [\n        \"s6\"\n      ]\n    },\n    {\n      \"id\": \"s8\",\n      \"claim\": \"ExceedsPrivateDefenceInGoodFaith(A)\",\n      \"value\": \"FALSE\",\n      \"basis\": \"FACT\",\n      \"rules\": [],\n      \"uses\": []\n    },\n    {\n      \"id\": \"s9\",\n      \"claim\": \"Exception2PrivateDefence(A, B)\",\n      \"value\": \"FALSE\",\n      \"basis\": \"NOT_RAISED\",\n      \"rules\": [],\n      \"uses\": [\n        \"s8\"\n      ]\n    },\n    {\n      \"id\": \"s10\",\n      \"claim\": \"PublicServantAdvancingJustice(A)\",\n      \"value\": \"UNKNOWN\",\n      \"basis\": \"FACT\",\n      \"rules\": [],\n      \"uses\": []\n    },\n    {\n      \"id\": \"s11\",\n      \"claim\": \"Exception3PublicServant(A, B)\",\n      \"value\": \"FALSE\",\n      \"basis\": \"NOT_RAISED\",\n      \"rules\": [],\n      \"uses\": [\n        \"s10\"\n      ]\n    },\n    {\n      \"id\": \"s12\",\n      \"claim\": \"SuddenFightUponSuddenQuarrel(A, B)\",\n      \"value\": \"UNKNOWN\",\n      \"basis\": \"FACT\",\n      \"rules\": [],\n      \"uses\": []\n    },\n    {\n      \"id\": \"s13\",\n      \"claim\": \"Exception4SuddenFight(A, B)\",\n      \"value\": \"FALSE\",\n      \"basis\": \"NOT_RAISED\",\n      \"rules\": [],\n      \"uses\": [\n        \"s12\"\n      ]\n    },\n    {\n      \"id\": \"s14\",\n      \"claim\": \"VictimConsentsToRiskOfDeath(B)\",\n      \"value\": \"UNKNOWN\",\n      \"basis\": \"FACT\",\n      \"rules\": [],\n      \"uses\": []\n    },\n    {\n      \"id\": \"s15\",\n      \"claim\": \"Exception5Consent(A, B)\",\n      \"value\": \"FALSE\",\n      \"basis\": \"NOT_RAISED\",\n      \"rules\": [],\n      \"uses\": [\n        \"s14\"\n      ]\n    },\n    {\n      \"id\": \"s16\",\n      \"claim\": \"ExceptedFromMurder(A, B)\",\n      \"value\": \"FALSE\",\n      \"basis\": \"RULE\",\n      \"rules\": [\n        \"RULE-BNS-101-EXC-AGG-1\",\n        \"RULE-BNS-101-EXC-AGG-2\",\n        \"RULE-BNS-101-EXC-AGG-3\",\n        \"RULE-BNS-101-EXC-AGG-4\",\n        \"RULE-BNS-101-EXC-AGG-5\"\n      ],\n      \"uses\": [\n        \"s5\",\n        \"s7\",\n        \"s9\",\n        \"s11\",\n        \"s13\",\n        \"s15\"\n      ]\n    },\n    {\n      \"id\": \"s17\",\n      \"claim\": \"Murder(A, B)\",\n      \"value\": \"TRUE\",\n      \"basis\": \"RULE\",\n      \"rules\": [\n        \"RULE-BNS-101-FINAL\"\n      ],\n      \"uses\": [\n        \"s3\",\n        \"s16\"\n      ]\n    }\n  ],\n  \"verdict\": \"SUPPORTED\",\n  \"explanation\": \"PrimaFacieMurder is established via Rule A, and no exceptions are raised or proven, leading to a verdict of Murder.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795876180,
+        "model": "qwen/qwen3.8-27b",
+        "object": "chat.completion",
+        "service_tier": "on_demand",
+        "system_fingerprint": "fp_21e59ac2de",
+        "usage": {
+          "completion_tokens": 1345,
+          "prompt_tokens": 1970,
+          "total_tokens": 3315,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null,
+          "queue_time": 0.05233964,
+          "prompt_time": 0.139866528,
+          "completion_time": 2.7267063,
+          "total_time": 2.866572828
+        },
+        "usage_breakdown": null,
+        "x_groq": {
+          "id": "req_01m8h8zhh4ergttv1wz9xfxvxb",
+          "seed": 336740323
+        }
+      },
+      "answer": {
+        "steps": [
+          {
+            "id": "s1",
+            "claim": "CausesDeath(A, B)",
+            "value": "TRUE",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s2",
+            "claim": "IntentionToCauseDeath(A, B)",
+            "value": "TRUE",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s3",
+            "claim": "PrimaFacieMurder(A, B)",
+            "value": "TRUE",
+            "basis": "RULE",
+            "rules": [
+              "RULE-BNS-101-CL-A"
+            ],
+            "uses": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "id": "s4",
+            "claim": "GraveAndSuddenProvocation(B, A)",
+            "value": "FALSE",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s5",
+            "claim": "Exception1GraveSuddenProvocation(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s4"
+            ]
+          },
+          {
+            "id": "s6",
+            "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+            "value": "UNKNOWN",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s7",
+            "claim": "Exception1GraveSuddenProvocation(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s6"
+            ]
+          },
+          {
+            "id": "s8",
+            "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+            "value": "FALSE",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s9",
+            "claim": "Exception2PrivateDefence(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s8"
+            ]
+          },
+          {
+            "id": "s10",
+            "claim": "PublicServantAdvancingJustice(A)",
+            "value": "UNKNOWN",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s11",
+            "claim": "Exception3PublicServant(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s10"
+            ]
+          },
+          {
+            "id": "s12",
+            "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+            "value": "UNKNOWN",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s13",
+            "claim": "Exception4SuddenFight(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s12"
+            ]
+          },
+          {
+            "id": "s14",
+            "claim": "VictimConsentsToRiskOfDeath(B)",
+            "value": "UNKNOWN",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s15",
+            "claim": "Exception5Consent(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s14"
+            ]
+          },
+          {
+            "id": "s16",
+            "claim": "ExceptedFromMurder(A, B)",
+            "value": "FALSE",
+            "basis": "RULE",
+            "rules": [
+              "RULE-BNS-101-EXC-AGG-1",
+              "RULE-BNS-101-EXC-AGG-2",
+              "RULE-BNS-101-EXC-AGG-3",
+              "RULE-BNS-101-EXC-AGG-4",
+              "RULE-BNS-101-EXC-AGG-5"
+            ],
+            "uses": [
+              "s5",
+              "s7",
+              "s9",
+              "s11",
+              "s13",
+              "s15"
+            ]
+          },
+          {
+            "id": "s17",
+            "claim": "Murder(A, B)",
+            "value": "TRUE",
+            "basis": "RULE",
+            "rules": [
+              "RULE-BNS-101-FINAL"
+            ],
+            "uses": [
+              "s3",
+              "s16"
+            ]
+          }
+        ],
+        "verdict": "SUPPORTED",
+        "explanation": "PrimaFacieMurder is established via Rule A, and no exceptions are raised or proven, leading to a verdict of Murder."
+      }
+    },
+    "SCEN-BNS-002": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are checking a criminal-law question using ONLY the rules and facts given.\nWrite a step-by-step proof. Do not use outside legal knowledge and do not invent facts.\n\nTRUTH VALUES: TRUE, FALSE, UNKNOWN, CONFLICT.\n- A fact listed below is TRUE. A fact listed with ~ is FALSE. A fact listed both ways is CONFLICT.\n- Any other fact is UNKNOWN (never assume it is FALSE).\n- AND: FALSE if any part is FALSE; else CONFLICT if any is CONFLICT; else UNKNOWN if any is UNKNOWN; else TRUE.\n- OR: TRUE if any part is TRUE; else CONFLICT if any is CONFLICT; else UNKNOWN if any is UNKNOWN; else FALSE.\n- NOT: swaps TRUE and FALSE; UNKNOWN and CONFLICT stay the same.\n- A conclusion is FALSE only when EVERY rule that could conclude it fails (cite all of them).\n- Raised defences (only when the question is Murder): an exception is examined only if the\n  trigger fact of one of its rules is TRUE (an exception can have more than one rule). If the trigger is not TRUE, the exception is not raised and counts as\n  FALSE: write it with basis NOT_RAISED. If the question is an exception itself, evaluate its\n  rule directly.\n\nRULES (x = accused, y = victim, z = any other person named in the facts; substitute the actual names):\nRULE-BNS-101-CL-A: IF CausesDeath(x, y) AND IntentionToCauseDeath(x, y) THEN PrimaFacieMurder(x, y)\nRULE-BNS-101-CL-B: IF CausesDeath(x, y) AND IntentionToCauseBodilyInjury(x, y) AND KnowsInjuryLikelyToCauseDeath(x, y) THEN PrimaFacieMurder(x, y)\nRULE-BNS-101-CL-C: IF CausesDeath(x, y) AND IntentionToCauseBodilyInjury(x, y) AND BodilyInjurySufficientInOrdinaryCourse(x, y) THEN PrimaFacieMurder(x, y)\nRULE-BNS-101-CL-D: IF CausesDeath(x, y) AND ImminentlyDangerousAct(x) AND KnowledgeOfProbabilityOfDeath(x) AND WithoutLawfulExcuse(x) THEN PrimaFacieMurder(x, y)\nRULE-BNS-101-EXC-1: IF GraveAndSuddenProvocation(y, x) AND DeprivedOfSelfControl(x) AND NOT ProvocationVoluntarilySought(x) AND NOT ProvocationByLawfulPublicServant(y) AND NOT ProvocationByLawfulPrivateDefence(y) THEN Exception1GraveSuddenProvocation(x, y)   [trigger: GraveAndSuddenProvocation(y, x)]\nRULE-BNS-101-EXC-1-B: IF DeathOfOtherPersonByMistakeOrAccident(x, y) AND GraveAndSuddenProvocation(z, x) AND DeprivedOfSelfControl(x) AND NOT ProvocationVoluntarilySought(x) AND NOT ProvocationByLawfulPublicServant(z) AND NOT ProvocationByLawfulPrivateDefence(z) THEN Exception1GraveSuddenProvocation(x, y)   [trigger: DeathOfOtherPersonByMistakeOrAccident(x, y)]\nRULE-BNS-101-EXC-2: IF ExceedsPrivateDefenceInGoodFaith(x) AND WithoutPremeditation(x) AND WithoutIntentionOfMoreHarmThanNecessary(x) THEN Exception2PrivateDefence(x, y)   [trigger: ExceedsPrivateDefenceInGoodFaith(x)]\nRULE-BNS-101-EXC-3: IF PublicServantAdvancingJustice(x) AND ExceedsLegalPowers(x) AND GoodFaithBeliefLawfulAndNecessary(x) AND WithoutIllWill(x, y) THEN Exception3PublicServant(x, y)   [trigger: PublicServantAdvancingJustice(x)]\nRULE-BNS-101-EXC-4: IF SuddenFightUponSuddenQuarrel(x, y) AND WithoutPremeditation(x) AND NOT TookUndueAdvantageOrActedCruelly(x) THEN Exception4SuddenFight(x, y)   [trigger: SuddenFightUponSuddenQuarrel(x, y)]\nRULE-BNS-101-EXC-5: IF VictimAboveAge18(y) AND VictimConsentsToRiskOfDeath(y) THEN Exception5Consent(x, y)   [trigger: VictimConsentsToRiskOfDeath(y)]\nRULE-BNS-101-EXC-AGG-1: IF Exception1GraveSuddenProvocation(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-EXC-AGG-2: IF Exception2PrivateDefence(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-EXC-AGG-3: IF Exception3PublicServant(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-EXC-AGG-4: IF Exception4SuddenFight(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-EXC-AGG-5: IF Exception5Consent(x, y) THEN ExceptedFromMurder(x, y)\nRULE-BNS-101-FINAL: IF PrimaFacieMurder(x, y) AND NOT ExceptedFromMurder(x, y) THEN Murder(x, y)\nRULE-BNS-101-MITIGATED: IF PrimaFacieMurder(x, y) AND ExceptedFromMurder(x, y) THEN CulpableHomicideNotAmountingToMurder(x, y)\n\nVERDICT for a Murder question: CONFLICTING if any fact is CONFLICT; else SUPPORTED if\nMurder is TRUE; MITIGATED_DEFENCE_APPLIED if CulpableHomicideNotAmountingToMurder is TRUE;\nCONTRADICTED if PrimaFacieMurder is FALSE; otherwise INSUFFICIENT_INFORMATION.\nFor any other question: TRUE -> SUPPORTED, FALSE -> CONTRADICTED, UNKNOWN ->\nINSUFFICIENT_INFORMATION, CONFLICT -> CONFLICTING.\n\nOUTPUT: one JSON object:\n{\"steps\": [ {\"id\": \"s1\", \"claim\": \"<ground atom, no ~>\", \"value\": \"TRUE|FALSE|UNKNOWN|CONFLICT\",\n              \"basis\": \"FACT|RULE|NOT_RAISED\", \"rules\": [\"<rule ids used, for RULE steps>\"],\n              \"uses\": [\"<ids of earlier steps this step relies on>\"]} , ... ],\n \"verdict\": \"SUPPORTED|MITIGATED_DEFENCE_APPLIED|INSUFFICIENT_INFORMATION|CONTRADICTED|CONFLICTING\",\n \"explanation\": \"<one or two sentences>\"}\nWrite facts as FACT steps before the steps that use them. To say something is false, use\nvalue FALSE (never put ~ in a claim). For a Murder question, establish PrimaFacieMurder, every\nexception (RULE or NOT_RAISED), ExceptedFromMurder, Murder, and, if it holds,\nCulpableHomicideNotAmountingToMurder.\n\nFORMAT EXAMPLE (different people, P and Q; not a complete proof):\n{\"steps\": [\n  {\"id\": \"s1\", \"claim\": \"CausesDeath(P, Q)\", \"value\": \"TRUE\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n  {\"id\": \"s2\", \"claim\": \"IntentionToCauseDeath(P, Q)\", \"value\": \"TRUE\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n  {\"id\": \"s3\", \"claim\": \"PrimaFacieMurder(P, Q)\", \"value\": \"TRUE\", \"basis\": \"RULE\",\n    \"rules\": [\"RULE-BNS-101-CL-A\"], \"uses\": [\"s1\", \"s2\"]},\n  {\"id\": \"s4\", \"claim\": \"GraveAndSuddenProvocation(Q, P)\", \"value\": \"UNKNOWN\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n  {\"id\": \"s5\", \"claim\": \"Exception1GraveSuddenProvocation(P, Q)\", \"value\": \"FALSE\", \"basis\": \"NOT_RAISED\",\n    \"rules\": [], \"uses\": [\"s4\"]}\n ], \"verdict\": \"...\", \"explanation\": \"...\"}\n"
+        },
+        {
+          "role": "user",
+          "content": "FACTS:\n- Person(A)\n- Person(B)\n- CausesDeath(A, B)\n- IntentionToCauseBodilyInjury(A, B)\n- KnowsInjuryLikelyToCauseDeath(A, B)\n- ~GraveAndSuddenProvocation(B, A)\n- ~ExceedsPrivateDefenceInGoodFaith(A)\n\nQUESTION: Does Murder(A, B) hold?\nWrite the proof as JSON."
+        }
+      ],
+      "response_format": {
+        "type": "json_object"
+      },
+      "max_completion_tokens": 16384,
+      "temperature": 0,
+      "captured_at": "2026-11-28T14:29:51.728667+00:00",
+      "raw_response": {
+        "id": "chatcmpl-fee2642e-72e9-43d0-92b6-a0aef947079b",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "{\n  \"steps\": [\n    {\"id\": \"s1\", \"claim\": \"CausesDeath(A, B)\", \"value\": \"TRUE\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n    {\"id\": \"s2\", \"claim\": \"IntentionToCauseBodilyInjury(A, B)\", \"value\": \"TRUE\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n    {\"id\": \"s3\", \"claim\": \"KnowsInjuryLikelyToCauseDeath(A, B)\", \"value\": \"TRUE\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n    {\"id\": \"s4\", \"claim\": \"PrimaFacieMurder(A, B)\", \"value\": \"TRUE\", \"basis\": \"RULE\", \"rules\": [\"RULE-BNS-101-CL-B\"], \"uses\": [\"s1\", \"s2\", \"s3\"]},\n    {\"id\": \"s5\", \"claim\": \"GraveAndSuddenProvocation(B, A)\", \"value\": \"FALSE\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n    {\"id\": \"s6\", \"claim\": \"Exception1GraveSuddenProvocation(A, B)\", \"value\": \"FALSE\", \"basis\": \"NOT_RAISED\", \"rules\": [], \"uses\": [\"s5\"]},\n    {\"id\": \"s7\", \"claim\": \"DeathOfOtherPersonByMistakeOrAccident(A, B)\", \"value\": \"UNKNOWN\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n    {\"id\": \"s8\", \"claim\": \"Exception1GraveSuddenProvocation(A, B)\", \"value\": \"FALSE\", \"basis\": \"NOT_RAISED\", \"rules\": [], \"uses\": [\"s7\"]},\n    {\"id\": \"s9\", \"claim\": \"ExceedsPrivateDefenceInGoodFaith(A)\", \"value\": \"FALSE\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n    {\"id\": \"s10\", \"claim\": \"Exception2PrivateDefence(A, B)\", \"value\": \"FALSE\", \"basis\": \"NOT_RAISED\", \"rules\": [], \"uses\": [\"s9\"]},\n    {\"id\": \"s11\", \"claim\": \"PublicServantAdvancingJustice(A)\", \"value\": \"UNKNOWN\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n    {\"id\": \"s12\", \"claim\": \"Exception3PublicServant(A, B)\", \"value\": \"FALSE\", \"basis\": \"NOT_RAISED\", \"rules\": [], \"uses\": [\"s11\"]},\n    {\"id\": \"s13\", \"claim\": \"SuddenFightUponSuddenQuarrel(A, B)\", \"value\": \"UNKNOWN\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n    {\"id\": \"s14\", \"claim\": \"Exception4SuddenFight(A, B)\", \"value\": \"FALSE\", \"basis\": \"NOT_RAISED\", \"rules\": [], \"uses\": [\"s13\"]},\n    {\"id\": \"s15\", \"claim\": \"VictimConsentsToRiskOfDeath(B)\", \"value\": \"UNKNOWN\", \"basis\": \"FACT\", \"rules\": [], \"uses\": []},\n    {\"id\": \"s16\", \"claim\": \"Exception5Consent(A, B)\", \"value\": \"FALSE\", \"basis\": \"NOT_RAISED\", \"rules\": [], \"uses\": [\"s15\"]},\n    {\"id\": \"s17\", \"claim\": \"ExceptedFromMurder(A, B)\", \"value\": \"FALSE\", \"basis\": \"RULE\", \"rules\": [\"RULE-BNS-101-EXC-AGG-1\", \"RULE-BNS-101-EXC-AGG-2\", \"RULE-BNS-101-EXC-AGG-3\", \"RULE-BNS-101-EXC-AGG-4\", \"RULE-BNS-101-EXC-AGG-5\"], \"uses\": [\"s6\", \"s8\", \"s10\", \"s12\", \"s14\", \"s16\"]},\n    {\"id\": \"s18\", \"claim\": \"Murder(A, B)\", \"value\": \"TRUE\", \"basis\": \"RULE\", \"rules\": [\"RULE-BNS-101-FINAL\"], \"uses\": [\"s4\", \"s17\"]}\n  ],\n  \"verdict\": \"SUPPORTED\",\n  \"explanation\": \"PrimaFacieMurder is established via Rule B (intent to cause bodily injury + knowledge of likelihood of death). No exceptions are raised as their trigger facts are either explicitly false or unknown, leading to a final verdict of Murder.\"\n}",
+              "refusal": null,
+              "role": "assistant",
+              "annotations": null,
+              "audio": null,
+              "function_call": null,
+              "tool_calls": null
+            }
+          }
+        ],
+        "created": 1795876191,
+        "model": "qwen/qwen3.8-27b",
+        "object": "chat.completion",
+        "service_tier": "on_demand",
+        "system_fingerprint": "fp_424cb89518",
+        "usage": {
+          "completion_tokens": 1072,
+          "prompt_tokens": 1989,
+          "total_tokens": 3061,
+          "completion_tokens_details": null,
+          "prompt_tokens_details": null,
+          "queue_time": 0.051521278,
+          "prompt_time": 0.145092116,
+          "completion_time": 2.180174744,
+          "total_time": 2.32526686
+        },
+        "usage_breakdown": null,
+        "x_groq": {
+          "id": "req_01m8h8zx3he59tjets509tztzh",
+          "seed": 921766867
+        }
+      },
+      "answer": {
+        "steps": [
+          {
+            "id": "s1",
+            "claim": "CausesDeath(A, B)",
+            "value": "TRUE",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s2",
+            "claim": "IntentionToCauseBodilyInjury(A, B)",
+            "value": "TRUE",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s3",
+            "claim": "KnowsInjuryLikelyToCauseDeath(A, B)",
+            "value": "TRUE",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s4",
+            "claim": "PrimaFacieMurder(A, B)",
+            "value": "TRUE",
+            "basis": "RULE",
+            "rules": [
+              "RULE-BNS-101-CL-B"
+            ],
+            "uses": [
+              "s1",
+              "s2",
+              "s3"
+            ]
+          },
+          {
+            "id": "s5",
+            "claim": "GraveAndSuddenProvocation(B, A)",
+            "value": "FALSE",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s6",
+            "claim": "Exception1GraveSuddenProvocation(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s5"
+            ]
+          },
+          {
+            "id": "s7",
+            "claim": "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+            "value": "UNKNOWN",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s8",
+            "claim": "Exception1GraveSuddenProvocation(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s7"
+            ]
+          },
+          {
+            "id": "s9",
+            "claim": "ExceedsPrivateDefenceInGoodFaith(A)",
+            "value": "FALSE",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s10",
+            "claim": "Exception2PrivateDefence(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s9"
+            ]
+          },
+          {
+            "id": "s11",
+            "claim": "PublicServantAdvancingJustice(A)",
+            "value": "UNKNOWN",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s12",
+            "claim": "Exception3PublicServant(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s11"
+            ]
+          },
+          {
+            "id": "s13",
+            "claim": "SuddenFightUponSuddenQuarrel(A, B)",
+            "value": "UNKNOWN",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s14",
+            "claim": "Exception4SuddenFight(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s13"
+            ]
+          },
+          {
+            "id": "s15",
+            "claim": "VictimConsentsToRiskOfDeath(B)",
+            "value": "UNKNOWN",
+            "basis": "FACT",
+            "rules": [],
+            "uses": []
+          },
+          {
+            "id": "s16",
+            "claim": "Exception5Consent(A, B)",
+            "value": "FALSE",
+            "basis": "NOT_RAISED",
+            "rules": [],
+            "uses": [
+              "s15"
+            ]
+          },
+          {
+            "id": "s17",
+            "claim": "ExceptedFromMurder(A, B)",
+            "value": "FALSE",
+            "basis": "RULE",
+            "rules": [
+              "RULE-BNS-101-EXC-AGG-1",
+              "RULE-BNS-101-EXC-AGG-2",
+              "RULE-BNS-101-EXC-AGG-3",
+              "RULE-BNS-101-EXC-AGG-4",
+              "RULE-BNS-101-EXC-AGG-5"
+            ],
+            "uses": [
+              "s6",
+              "s8",
+              "s10",
+              "s12",
+              "s14",
+              "s16"
+            ]
+          },
+          {
+            "id": "s18",
+            "claim": "Murder(A, B)",
+            "value": "TRUE",
+            "basis": "RULE",
+            "rules": [
+              "RULE-BNS-101-FINAL"
+            ],
+            "uses": [
+              "s4",
+              "s17"
+            ]
+          }
+        ],
+        "verdict": "SUPPORTED",
+        "explanation": "PrimaFacieMurder is established via Rule B (intent to cause bodily injury + knowledge of likelihood of death). No exceptions are raised as their trigger facts are either explicitly false or unknown, leading to a final verdict of Murder."
+      }
+    }
+  }
+}

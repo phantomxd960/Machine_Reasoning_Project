@@ -1,0 +1,1557 @@
+{
+  "rows": [
+    {
+      "run": "gpt-4o-mini/run1",
+      "model": "gpt-4o-mini-2024-07-18",
+      "n": 19,
+      "verdict_correct": 10,
+      "valid_strict": 2,
+      "valid_if_negation_format_ignored": 2,
+      "substantive_error_proofs": 17,
+      "right_verdict_substantive_error": 8,
+      "wrong_verdict": 9
+    },
+    {
+      "run": "gpt-4o-mini/run2",
+      "model": "gpt-4o-mini-2024-07-18",
+      "n": 19,
+      "verdict_correct": 10,
+      "valid_strict": 3,
+      "valid_if_negation_format_ignored": 3,
+      "substantive_error_proofs": 16,
+      "right_verdict_substantive_error": 7,
+      "wrong_verdict": 9
+    },
+    {
+      "run": "gpt-4o/run1",
+      "model": "gpt-4o-2024-11-20",
+      "n": 19,
+      "verdict_correct": 18,
+      "valid_strict": 16,
+      "valid_if_negation_format_ignored": 16,
+      "substantive_error_proofs": 3,
+      "right_verdict_substantive_error": 2,
+      "wrong_verdict": 1
+    },
+    {
+      "run": "gpt-oss-120b/run1",
+      "model": "openai/gpt-oss-120b",
+      "n": 19,
+      "verdict_correct": 19,
+      "valid_strict": 14,
+      "valid_if_negation_format_ignored": 15,
+      "substantive_error_proofs": 4,
+      "right_verdict_substantive_error": 4,
+      "wrong_verdict": 0
+    },
+    {
+      "run": "o3/run1",
+      "model": "o3-2025-04-16",
+      "n": 19,
+      "verdict_correct": 19,
+      "valid_strict": 18,
+      "valid_if_negation_format_ignored": 19,
+      "substantive_error_proofs": 0,
+      "right_verdict_substantive_error": 0,
+      "wrong_verdict": 0
+    },
+    {
+      "run": "o3/run2",
+      "model": "o3-2025-04-16",
+      "n": 19,
+      "verdict_correct": 18,
+      "valid_strict": 13,
+      "valid_if_negation_format_ignored": 17,
+      "substantive_error_proofs": 2,
+      "right_verdict_substantive_error": 1,
+      "wrong_verdict": 1
+    }
+  ],
+  "consistency": {
+    "gpt-4o-mini": {
+      "runs": [
+        "gpt-4o-mini/run1",
+        "gpt-4o-mini/run2"
+      ],
+      "scenarios": 19,
+      "same_verdict": 16,
+      "same_proof_class": 18,
+      "verdict_flips": {
+        "SCEN-BNS-006": [
+          "SUPPORTED",
+          "CONTRADICTED"
+        ],
+        "SCEN-BNS-008": [
+          "SUPPORTED",
+          "CONTRADICTED"
+        ],
+        "SCEN-BNS-024": [
+          "CONTRADICTED",
+          "SUPPORTED"
+        ]
+      }
+    },
+    "o3": {
+      "runs": [
+        "o3/run1",
+        "o3/run2"
+      ],
+      "scenarios": 19,
+      "same_verdict": 18,
+      "same_proof_class": 12,
+      "verdict_flips": {
+        "SCEN-BNS-012": [
+          "INSUFFICIENT_INFORMATION",
+          "CONTRADICTED"
+        ]
+      }
+    }
+  },
+  "runs": [
+    {
+      "label": "gpt-4o-mini/run1",
+      "model": "gpt-4o-mini-2024-07-18",
+      "provider": "openai",
+      "max_completion_tokens": 8192,
+      "temperature": 0,
+      "summary": {
+        "responses": 19,
+        "invalid_responses": 0,
+        "checked": 19,
+        "verdict_correct": 10,
+        "proof_valid": 2,
+        "right_verdict_flawed_proof": 8,
+        "wrong_verdict": 9,
+        "proofs_with_reasoning_or_coverage_error": 15,
+        "first_error_group": {
+          "REASONING": 7,
+          "JUSTIFICATION": 5,
+          "COVERAGE": 4,
+          "FORMAT": 1
+        },
+        "first_substantive_error_types": {
+          "OMITTED_STEP": 8,
+          "UNSUPPORTED_JUMP": 3,
+          "FACT_MISSTATED": 2,
+          "CONFLICT_RESOLVED": 1,
+          "FABRICATED_FACT": 1
+        },
+        "first_error_types": {
+          "WRONG_BASIS": 5,
+          "OMITTED_STEP": 4,
+          "UNSUPPORTED_JUMP": 3,
+          "FACT_MISSTATED": 2,
+          "MALFORMED_STEP": 1,
+          "CONFLICT_RESOLVED": 1,
+          "FABRICATED_FACT": 1
+        },
+        "all_root_error_types": {
+          "OMITTED_STEP": 18,
+          "MALFORMED_STEP": 8,
+          "VERDICT_DOES_NOT_FOLLOW": 6,
+          "WRONG_BASIS": 6,
+          "UNSUPPORTED_JUMP": 4,
+          "FABRICATED_FACT": 3,
+          "FACT_MISSTATED": 2,
+          "CONFLICT_RESOLVED": 2,
+          "RULE_NOT_APPLICABLE": 1,
+          "WRONG_LOGIC_VALUE": 1,
+          "IGNORED_DEFENCE": 1
+        },
+        "propagated_steps": 2
+      },
+      "scenarios": {
+        "SCEN-BNS-001": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-002": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-004": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-005": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-006": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "SUPPORTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "FACT_MISSTATED",
+          "substantive_errors": [
+            "FACT_MISSTATED",
+            "WRONG_BASIS",
+            "MALFORMED_STEP",
+            "RULE_NOT_APPLICABLE",
+            "OMITTED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-007": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-008": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS",
+            "MALFORMED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-009": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-010": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS",
+            "MALFORMED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-011": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS",
+            "MALFORMED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-012": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "MALFORMED_STEP",
+          "substantive_errors": [
+            "MALFORMED_STEP",
+            "MALFORMED_STEP",
+            "MALFORMED_STEP",
+            "OMITTED_STEP",
+            "OMITTED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-013": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "SUPPORTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "UNSUPPORTED_JUMP",
+          "substantive_errors": [
+            "UNSUPPORTED_JUMP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-015": {
+          "expected": "CONFLICTING",
+          "llm": "CONFLICTING",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "CONFLICT_RESOLVED",
+          "substantive_errors": [
+            "CONFLICT_RESOLVED",
+            "CONFLICT_RESOLVED",
+            "WRONG_LOGIC_VALUE",
+            "OMITTED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-016": {
+          "expected": "CONTRADICTED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-018": {
+          "expected": "SUPPORTED",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-021": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "UNSUPPORTED_JUMP",
+          "substantive_errors": [
+            "UNSUPPORTED_JUMP",
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-022": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "FACT_MISSTATED",
+          "substantive_errors": [
+            "FACT_MISSTATED",
+            "IGNORED_DEFENCE",
+            "MALFORMED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-023": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "UNSUPPORTED_JUMP",
+          "substantive_errors": [
+            "UNSUPPORTED_JUMP",
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-024": {
+          "expected": "SUPPORTED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "FABRICATED_FACT",
+          "substantive_errors": [
+            "FABRICATED_FACT",
+            "FABRICATED_FACT",
+            "FABRICATED_FACT",
+            "UNSUPPORTED_JUMP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        }
+      }
+    },
+    {
+      "label": "gpt-4o-mini/run2",
+      "model": "gpt-4o-mini-2024-07-18",
+      "provider": "openai",
+      "max_completion_tokens": 16384,
+      "temperature": 0,
+      "summary": {
+        "responses": 19,
+        "invalid_responses": 0,
+        "checked": 19,
+        "verdict_correct": 10,
+        "proof_valid": 3,
+        "right_verdict_flawed_proof": 7,
+        "wrong_verdict": 9,
+        "proofs_with_reasoning_or_coverage_error": 14,
+        "first_error_group": {
+          "COVERAGE": 7,
+          "JUSTIFICATION": 5,
+          "REASONING": 4
+        },
+        "first_substantive_error_types": {
+          "OMITTED_STEP": 10,
+          "UNSUPPORTED_JUMP": 2,
+          "CONFLICT_RESOLVED": 1,
+          "FACT_MISSTATED": 1
+        },
+        "first_error_types": {
+          "OMITTED_STEP": 7,
+          "WRONG_BASIS": 5,
+          "UNSUPPORTED_JUMP": 2,
+          "CONFLICT_RESOLVED": 1,
+          "FACT_MISSTATED": 1
+        },
+        "all_root_error_types": {
+          "OMITTED_STEP": 17,
+          "VERDICT_DOES_NOT_FOLLOW": 7,
+          "WRONG_BASIS": 5,
+          "MALFORMED_STEP": 2,
+          "UNSUPPORTED_JUMP": 2,
+          "CONFLICT_RESOLVED": 2,
+          "WRONG_LOGIC_VALUE": 1,
+          "FACT_MISSTATED": 1,
+          "IGNORED_DEFENCE": 1
+        },
+        "propagated_steps": 0
+      },
+      "scenarios": {
+        "SCEN-BNS-001": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-002": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-004": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-005": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-006": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-007": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-008": {
+          "expected": "SUPPORTED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS",
+            "OMITTED_STEP",
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-009": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-010": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS",
+            "MALFORMED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-011": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS",
+            "MALFORMED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-012": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-013": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "SUPPORTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "UNSUPPORTED_JUMP",
+          "substantive_errors": [
+            "UNSUPPORTED_JUMP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-015": {
+          "expected": "CONFLICTING",
+          "llm": "CONFLICTING",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "CONFLICT_RESOLVED",
+          "substantive_errors": [
+            "CONFLICT_RESOLVED",
+            "CONFLICT_RESOLVED",
+            "WRONG_LOGIC_VALUE",
+            "OMITTED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-016": {
+          "expected": "CONTRADICTED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-018": {
+          "expected": "SUPPORTED",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-021": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-022": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "FACT_MISSTATED",
+          "substantive_errors": [
+            "FACT_MISSTATED",
+            "IGNORED_DEFENCE",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-023": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "UNSUPPORTED_JUMP",
+          "substantive_errors": [
+            "UNSUPPORTED_JUMP",
+            "OMITTED_STEP",
+            "VERDICT_DOES_NOT_FOLLOW"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-024": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        }
+      }
+    },
+    {
+      "label": "gpt-4o/run1",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai",
+      "max_completion_tokens": 16384,
+      "temperature": 0,
+      "summary": {
+        "responses": 19,
+        "invalid_responses": 0,
+        "checked": 19,
+        "verdict_correct": 18,
+        "proof_valid": 16,
+        "right_verdict_flawed_proof": 2,
+        "wrong_verdict": 1,
+        "proofs_with_reasoning_or_coverage_error": 1,
+        "first_error_group": {
+          "JUSTIFICATION": 2,
+          "REASONING": 1
+        },
+        "first_substantive_error_types": {
+          "UNSUPPORTED_JUMP": 1
+        },
+        "first_error_types": {
+          "WRONG_BASIS": 2,
+          "UNSUPPORTED_JUMP": 1
+        },
+        "all_root_error_types": {
+          "WRONG_BASIS": 2,
+          "OMITTED_STEP": 2,
+          "UNSUPPORTED_JUMP": 1
+        },
+        "propagated_steps": 0
+      },
+      "scenarios": {
+        "SCEN-BNS-001": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-002": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-004": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-005": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-006": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-007": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-008": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-009": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-010": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_BASIS",
+          "substantive_errors": [
+            "WRONG_BASIS"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-011": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-012": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "UNSUPPORTED_JUMP",
+          "substantive_errors": [
+            "UNSUPPORTED_JUMP",
+            "OMITTED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-013": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-015": {
+          "expected": "CONFLICTING",
+          "llm": "CONFLICTING",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-016": {
+          "expected": "CONTRADICTED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-018": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-021": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-022": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-023": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-024": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        }
+      }
+    },
+    {
+      "label": "gpt-oss-120b/run1",
+      "model": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "max_completion_tokens": 16384,
+      "temperature": 0,
+      "summary": {
+        "responses": 19,
+        "invalid_responses": 0,
+        "checked": 19,
+        "verdict_correct": 19,
+        "proof_valid": 14,
+        "right_verdict_flawed_proof": 5,
+        "wrong_verdict": 0,
+        "proofs_with_reasoning_or_coverage_error": 3,
+        "first_error_group": {
+          "FORMAT": 3,
+          "COVERAGE": 1,
+          "REASONING": 1
+        },
+        "first_substantive_error_types": {
+          "OMITTED_STEP": 2,
+          "WRONG_RULE": 1
+        },
+        "first_error_types": {
+          "MALFORMED_STEP": 3,
+          "OMITTED_STEP": 1,
+          "WRONG_RULE": 1
+        },
+        "all_root_error_types": {
+          "MALFORMED_STEP": 6,
+          "OMITTED_STEP": 2,
+          "WRONG_RULE": 2
+        },
+        "propagated_steps": 0
+      },
+      "scenarios": {
+        "SCEN-BNS-001": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-002": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-004": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-005": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-006": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-007": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-008": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "MALFORMED_STEP",
+          "substantive_errors": [
+            "MALFORMED_STEP",
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-009": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "FORMAT_ONLY",
+          "first_error": "MALFORMED_STEP",
+          "substantive_errors": [],
+          "negation_format_errors": [
+            "MALFORMED_STEP",
+            "MALFORMED_STEP",
+            "MALFORMED_STEP",
+            "MALFORMED_STEP"
+          ]
+        },
+        "SCEN-BNS-010": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-011": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-012": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "OMITTED_STEP",
+          "substantive_errors": [
+            "OMITTED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-013": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-015": {
+          "expected": "CONFLICTING",
+          "llm": "CONFLICTING",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "MALFORMED_STEP",
+          "substantive_errors": [
+            "MALFORMED_STEP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-016": {
+          "expected": "CONTRADICTED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-018": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-021": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-022": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-023": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_RULE",
+          "substantive_errors": [
+            "WRONG_RULE",
+            "WRONG_RULE"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-024": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        }
+      }
+    },
+    {
+      "label": "o3/run1",
+      "model": "o3-2025-04-16",
+      "provider": "openai",
+      "max_completion_tokens": 16384,
+      "temperature": "provider default (model rejected temperature=0)",
+      "summary": {
+        "responses": 19,
+        "invalid_responses": 0,
+        "checked": 19,
+        "verdict_correct": 19,
+        "proof_valid": 18,
+        "right_verdict_flawed_proof": 1,
+        "wrong_verdict": 0,
+        "proofs_with_reasoning_or_coverage_error": 0,
+        "first_error_group": {
+          "FORMAT": 1
+        },
+        "first_substantive_error_types": {},
+        "first_error_types": {
+          "MALFORMED_STEP": 1
+        },
+        "all_root_error_types": {
+          "MALFORMED_STEP": 4
+        },
+        "propagated_steps": 0
+      },
+      "scenarios": {
+        "SCEN-BNS-001": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-002": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-004": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-005": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-006": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-007": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-008": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "FORMAT_ONLY",
+          "first_error": "MALFORMED_STEP",
+          "substantive_errors": [],
+          "negation_format_errors": [
+            "MALFORMED_STEP",
+            "MALFORMED_STEP",
+            "MALFORMED_STEP",
+            "MALFORMED_STEP"
+          ]
+        },
+        "SCEN-BNS-009": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-010": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-011": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-012": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-013": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-015": {
+          "expected": "CONFLICTING",
+          "llm": "CONFLICTING",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-016": {
+          "expected": "CONTRADICTED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-018": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-021": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-022": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-023": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-024": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        }
+      }
+    },
+    {
+      "label": "o3/run2",
+      "model": "o3-2025-04-16",
+      "provider": "openai",
+      "max_completion_tokens": 16384,
+      "temperature": "provider default (model rejected temperature=0)",
+      "summary": {
+        "responses": 19,
+        "invalid_responses": 0,
+        "checked": 19,
+        "verdict_correct": 18,
+        "proof_valid": 13,
+        "right_verdict_flawed_proof": 5,
+        "wrong_verdict": 1,
+        "proofs_with_reasoning_or_coverage_error": 3,
+        "first_error_group": {
+          "FORMAT": 3,
+          "REASONING": 3
+        },
+        "first_substantive_error_types": {
+          "UNSUPPORTED_JUMP": 1,
+          "WRONG_LOGIC_VALUE": 1,
+          "UNKNOWN_RULE": 1
+        },
+        "first_error_types": {
+          "MALFORMED_STEP": 3,
+          "UNSUPPORTED_JUMP": 1,
+          "WRONG_LOGIC_VALUE": 1,
+          "UNKNOWN_RULE": 1
+        },
+        "all_root_error_types": {
+          "MALFORMED_STEP": 5,
+          "UNKNOWN_RULE": 4,
+          "WRONG_LOGIC_VALUE": 2,
+          "UNSUPPORTED_JUMP": 1
+        },
+        "propagated_steps": 2
+      },
+      "scenarios": {
+        "SCEN-BNS-001": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-002": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-004": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-005": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-006": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-007": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-008": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-009": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "FORMAT_ONLY",
+          "first_error": "MALFORMED_STEP",
+          "substantive_errors": [],
+          "negation_format_errors": [
+            "MALFORMED_STEP",
+            "MALFORMED_STEP",
+            "MALFORMED_STEP"
+          ]
+        },
+        "SCEN-BNS-010": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-011": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "FORMAT_ONLY",
+          "first_error": "MALFORMED_STEP",
+          "substantive_errors": [],
+          "negation_format_errors": [
+            "MALFORMED_STEP"
+          ]
+        },
+        "SCEN-BNS-012": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "CONTRADICTED",
+          "verdict_correct": false,
+          "class": "SUBSTANTIVE",
+          "first_error": "UNSUPPORTED_JUMP",
+          "substantive_errors": [
+            "UNSUPPORTED_JUMP"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-013": {
+          "expected": "INSUFFICIENT_INFORMATION",
+          "llm": "INSUFFICIENT_INFORMATION",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-015": {
+          "expected": "CONFLICTING",
+          "llm": "CONFLICTING",
+          "verdict_correct": true,
+          "class": "SUBSTANTIVE",
+          "first_error": "WRONG_LOGIC_VALUE",
+          "substantive_errors": [
+            "WRONG_LOGIC_VALUE",
+            "WRONG_LOGIC_VALUE"
+          ],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-016": {
+          "expected": "CONTRADICTED",
+          "llm": "CONTRADICTED",
+          "verdict_correct": true,
+          "class": "FORMAT_ONLY",
+          "first_error": "MALFORMED_STEP",
+          "substantive_errors": [],
+          "negation_format_errors": [
+            "MALFORMED_STEP"
+          ]
+        },
+        "SCEN-BNS-018": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-021": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-022": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        },
+        "SCEN-BNS-023": {
+          "expected": "MITIGATED_DEFENCE_APPLIED",
+          "llm": "MITIGATED_DEFENCE_APPLIED",
+          "verdict_correct": true,
+          "class": "FORMAT_ONLY",
+          "first_error": "UNKNOWN_RULE",
+          "substantive_errors": [],
+          "negation_format_errors": [
+            "UNKNOWN_RULE",
+            "UNKNOWN_RULE",
+            "UNKNOWN_RULE",
+            "UNKNOWN_RULE"
+          ]
+        },
+        "SCEN-BNS-024": {
+          "expected": "SUPPORTED",
+          "llm": "SUPPORTED",
+          "verdict_correct": true,
+          "class": "VALID",
+          "first_error": null,
+          "substantive_errors": [],
+          "negation_format_errors": []
+        }
+      }
+    }
+  ]
+}

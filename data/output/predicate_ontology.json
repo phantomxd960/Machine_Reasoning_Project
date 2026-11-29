@@ -6,7 +6,10 @@
       "Person"
     ],
     "category": "STATUS",
-    "description": "Entity x is a legal person under BNS Sec 2(26)"
+    "description": "Entity x is a legal person under BNS Sec 2(26)",
+    "arg_names": [
+      "person"
+    ]
   },
   "GroupOfPersons": {
     "name": "GroupOfPersons",
@@ -15,7 +18,10 @@
       "Any"
     ],
     "category": "STATUS",
-    "description": "Entity g is a group of persons"
+    "description": "Entity g is a group of persons",
+    "arg_names": [
+      "group"
+    ]
   },
   "MemberOfGroup": {
     "name": "MemberOfGroup",
@@ -25,7 +31,11 @@
       "Any"
     ],
     "category": "STATUS",
-    "description": "Person x is a member of group g"
+    "description": "Person x is a member of group g",
+    "arg_names": [
+      "member",
+      "group"
+    ]
   },
   "CausesDeath": {
     "name": "CausesDeath",
@@ -35,7 +45,11 @@
       "Person"
     ],
     "category": "ACTUS_REUS",
-    "description": "Person x causes the death of person y"
+    "description": "Person x causes the death of person y",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "IntentionToCauseDeath": {
     "name": "IntentionToCauseDeath",
@@ -45,7 +59,11 @@
       "Person"
     ],
     "category": "MENS_REA",
-    "description": "Person x acts with intention of causing death of y (Sec 101 cl a)"
+    "description": "Person x acts with intention of causing death of y (Sec 101 cl a)",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "IntentionToCauseBodilyInjury": {
     "name": "IntentionToCauseBodilyInjury",
@@ -55,7 +73,11 @@
       "Person"
     ],
     "category": "MENS_REA",
-    "description": "Person x acts with intention of causing bodily injury to y"
+    "description": "Person x acts with intention of causing bodily injury to y",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "KnowsInjuryLikelyToCauseDeath": {
     "name": "KnowsInjuryLikelyToCauseDeath",
@@ -65,7 +87,11 @@
       "Person"
     ],
     "category": "MENS_REA",
-    "description": "Offender knows injury is likely to cause death of person harmed (Sec 101 cl b)"
+    "description": "Offender knows injury is likely to cause death of person harmed (Sec 101 cl b)",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "BodilyInjurySufficientInOrdinaryCourse": {
     "name": "BodilyInjurySufficientInOrdinaryCourse",
@@ -75,7 +101,11 @@
       "Person"
     ],
     "category": "ACTUS_REUS",
-    "description": "Injury intended to be inflicted is sufficient in ordinary course of nature to cause death (Sec 101 cl c)"
+    "description": "Injury intended to be inflicted is sufficient in ordinary course of nature to cause death (Sec 101 cl c)",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "ImminentlyDangerousAct": {
     "name": "ImminentlyDangerousAct",
@@ -84,7 +114,10 @@
       "Person"
     ],
     "category": "ACTUS_REUS",
-    "description": "Person x commits an act that is so imminently dangerous that it must in all probability cause death (Sec 101 cl d)"
+    "description": "Person x commits an act that is so imminently dangerous that it must in all probability cause death (Sec 101 cl d)",
+    "arg_names": [
+      "accused"
+    ]
   },
   "KnowledgeOfProbabilityOfDeath": {
     "name": "KnowledgeOfProbabilityOfDeath",
@@ -93,7 +126,10 @@
       "Person"
     ],
     "category": "MENS_REA",
-    "description": "Person x knows act must in all probability cause death (Sec 101 cl d)"
+    "description": "Person x knows act must in all probability cause death (Sec 101 cl d)",
+    "arg_names": [
+      "accused"
+    ]
   },
   "WithoutLawfulExcuse": {
     "name": "WithoutLawfulExcuse",
@@ -102,7 +138,10 @@
       "Person"
     ],
     "category": "ACTUS_REUS",
-    "description": "Person x acts without any lawful excuse for incurring the risk of death (Sec 101 cl d)"
+    "description": "Person x acts without any lawful excuse for incurring the risk of death (Sec 101 cl d)",
+    "arg_names": [
+      "accused"
+    ]
   },
   "GraveAndSuddenProvocation": {
     "name": "GraveAndSuddenProvocation",
@@ -112,7 +151,11 @@
       "Person"
     ],
     "category": "EXCEPTION",
-    "description": "Person y gives grave and sudden provocation to person x (Sec 101 Exc 1)"
+    "description": "Person y gives grave and sudden provocation to person x (Sec 101 Exc 1)",
+    "arg_names": [
+      "provoker",
+      "accused"
+    ]
   },
   "DeprivedOfSelfControl": {
     "name": "DeprivedOfSelfControl",
@@ -121,7 +164,10 @@
       "Person"
     ],
     "category": "EXCEPTION",
-    "description": "Offender x is deprived of the power of self-control by provocation (Sec 101 Exc 1)"
+    "description": "Offender x is deprived of the power of self-control by provocation (Sec 101 Exc 1)",
+    "arg_names": [
+      "accused"
+    ]
   },
   "ProvocationVoluntarilySought": {
     "name": "ProvocationVoluntarilySought",
@@ -130,7 +176,10 @@
       "Person"
     ],
     "category": "PROVISO",
-    "description": "Provocation was sought or voluntarily provoked by offender as an excuse (Sec 101 Exc 1 Prov a)"
+    "description": "Provocation was sought or voluntarily provoked by offender as an excuse (Sec 101 Exc 1 Prov a)",
+    "arg_names": [
+      "accused"
+    ]
   },
   "ProvocationByLawfulPublicServant": {
     "name": "ProvocationByLawfulPublicServant",
@@ -139,7 +188,10 @@
       "Person"
     ],
     "category": "PROVISO",
-    "description": "Provocation was given in obedience to law or by a public servant in lawful exercise of power (Sec 101 Exc 1 Prov b)"
+    "description": "Provocation was given in obedience to law or by a public servant in lawful exercise of power (Sec 101 Exc 1 Prov b)",
+    "arg_names": [
+      "provoker"
+    ]
   },
   "ProvocationByLawfulPrivateDefence": {
     "name": "ProvocationByLawfulPrivateDefence",
@@ -148,7 +200,10 @@
       "Person"
     ],
     "category": "PROVISO",
-    "description": "Provocation was given by anything done in lawful exercise of right of private defence (Sec 101 Exc 1 Prov c)"
+    "description": "Provocation was given by anything done in lawful exercise of right of private defence (Sec 101 Exc 1 Prov c)",
+    "arg_names": [
+      "provoker"
+    ]
   },
   "ExceedsPrivateDefenceInGoodFaith": {
     "name": "ExceedsPrivateDefenceInGoodFaith",
@@ -157,7 +212,10 @@
       "Person"
     ],
     "category": "EXCEPTION",
-    "description": "Offender x in good faith exercise of private defence exceeds lawful power (Sec 101 Exc 2)"
+    "description": "Offender x in good faith exercise of private defence exceeds lawful power (Sec 101 Exc 2)",
+    "arg_names": [
+      "accused"
+    ]
   },
   "WithoutPremeditation": {
     "name": "WithoutPremeditation",
@@ -166,7 +224,10 @@
       "Person"
     ],
     "category": "EXCEPTION",
-    "description": "Offender x acts without premeditation (Sec 101 Exc 2, 4)"
+    "description": "Offender x acts without premeditation (Sec 101 Exc 2, 4)",
+    "arg_names": [
+      "accused"
+    ]
   },
   "WithoutIntentionOfMoreHarmThanNecessary": {
     "name": "WithoutIntentionOfMoreHarmThanNecessary",
@@ -175,7 +236,10 @@
       "Person"
     ],
     "category": "EXCEPTION",
-    "description": "Offender x has no intention of doing more harm than is necessary for defence (Sec 101 Exc 2)"
+    "description": "Offender x has no intention of doing more harm than is necessary for defence (Sec 101 Exc 2)",
+    "arg_names": [
+      "accused"
+    ]
   },
   "PublicServantAdvancingJustice": {
     "name": "PublicServantAdvancingJustice",
@@ -184,7 +248,62 @@
       "Person"
     ],
     "category": "EXCEPTION",
-    "description": "Public servant or person aiding public servant acting in good faith belief of lawful duty (Sec 101 Exc 3)"
+    "description": "Person x is a public servant, or aids a public servant, acting for the advancement of public justice (Sec 101 Exc 3)",
+    "arg_names": [
+      "accused"
+    ]
+  },
+  "ExceedsLegalPowers": {
+    "name": "ExceedsLegalPowers",
+    "arity": 1,
+    "arg_types": [
+      "Person"
+    ],
+    "category": "EXCEPTION",
+    "description": "Public servant x exceeds the powers given to him by law (Sec 101 Exc 3)",
+    "arg_names": [
+      "accused"
+    ]
+  },
+  "GoodFaithBeliefLawfulAndNecessary": {
+    "name": "GoodFaithBeliefLawfulAndNecessary",
+    "arity": 1,
+    "arg_types": [
+      "Person"
+    ],
+    "category": "EXCEPTION",
+    "description": "x causes death by an act he in good faith believes to be lawful and necessary for the due discharge of his duty (Sec 101 Exc 3)",
+    "arg_names": [
+      "accused"
+    ]
+  },
+  "WithoutIllWill": {
+    "name": "WithoutIllWill",
+    "arity": 2,
+    "arg_types": [
+      "Person",
+      "Person"
+    ],
+    "category": "EXCEPTION",
+    "description": "x acts without ill-will towards y, the person whose death is caused (Sec 101 Exc 3)",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
+  },
+  "DeathOfOtherPersonByMistakeOrAccident": {
+    "name": "DeathOfOtherPersonByMistakeOrAccident",
+    "arity": 2,
+    "arg_types": [
+      "Person",
+      "Person"
+    ],
+    "category": "EXCEPTION",
+    "description": "While provoked by another person, x causes the death of y, who did not give the provocation, by mistake or accident (Sec 101 Exc 1)",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "SuddenFightUponSuddenQuarrel": {
     "name": "SuddenFightUponSuddenQuarrel",
@@ -194,7 +313,11 @@
       "Person"
     ],
     "category": "EXCEPTION",
-    "description": "Offence committed in sudden fight in heat of passion upon sudden quarrel (Sec 101 Exc 4)"
+    "description": "Offence committed in sudden fight in heat of passion upon sudden quarrel (Sec 101 Exc 4)",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "TookUndueAdvantageOrActedCruelly": {
     "name": "TookUndueAdvantageOrActedCruelly",
@@ -203,7 +326,10 @@
       "Person"
     ],
     "category": "PROVISO",
-    "description": "Offender x took undue advantage or acted in a cruel or unusual manner (Sec 101 Exc 4)"
+    "description": "Offender x took undue advantage or acted in a cruel or unusual manner (Sec 101 Exc 4)",
+    "arg_names": [
+      "accused"
+    ]
   },
   "VictimAboveAge18": {
     "name": "VictimAboveAge18",
@@ -212,7 +338,10 @@
       "Person"
     ],
     "category": "EXCEPTION",
-    "description": "Victim y is above eighteen years of age (Sec 101 Exc 5)"
+    "description": "Victim y is above eighteen years of age (Sec 101 Exc 5)",
+    "arg_names": [
+      "victim"
+    ]
   },
   "VictimConsentsToRiskOfDeath": {
     "name": "VictimConsentsToRiskOfDeath",
@@ -221,7 +350,10 @@
       "Person"
     ],
     "category": "EXCEPTION",
-    "description": "Victim y suffers death or takes the risk of death with own consent (Sec 101 Exc 5)"
+    "description": "Victim y suffers death or takes the risk of death with own consent (Sec 101 Exc 5)",
+    "arg_names": [
+      "victim"
+    ]
   },
   "PrimaFacieMurder": {
     "name": "PrimaFacieMurder",
@@ -231,7 +363,11 @@
       "Person"
     ],
     "category": "STATUS",
-    "description": "Actus reus and mens rea of murder are prima facie satisfied"
+    "description": "Actus reus and mens rea of murder are prima facie satisfied",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "ExceptedFromMurder": {
     "name": "ExceptedFromMurder",
@@ -241,7 +377,11 @@
       "Person"
     ],
     "category": "STATUS",
-    "description": "A statutory exception to murder applies under Section 101"
+    "description": "A statutory exception to murder applies under Section 101",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "Murder": {
     "name": "Murder",
@@ -251,7 +391,11 @@
       "Person"
     ],
     "category": "STATUS",
-    "description": "Person x is legally liable for the offence of murder of y under Section 101"
+    "description": "Person x is legally liable for the offence of murder of y under Section 101",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "CulpableHomicideNotAmountingToMurder": {
     "name": "CulpableHomicideNotAmountingToMurder",
@@ -261,7 +405,11 @@
       "Person"
     ],
     "category": "STATUS",
-    "description": "Act constitutes culpable homicide not amounting to murder"
+    "description": "Act constitutes culpable homicide not amounting to murder",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "ActingInConcertOnDiscriminatoryGround": {
     "name": "ActingInConcertOnDiscriminatoryGround",
@@ -272,7 +420,12 @@
       "DiscriminatoryGround"
     ],
     "category": "ACTUS_REUS",
-    "description": "Group g of 5 or more commits murder of y on discriminatory ground (Sec 103 ss 2)"
+    "description": "Group g of 5 or more commits murder of y on discriminatory ground (Sec 103 ss 2)",
+    "arg_names": [
+      "group",
+      "victim",
+      "ground"
+    ]
   },
   "LiableToPunishment": {
     "name": "LiableToPunishment",
@@ -282,7 +435,11 @@
       "Penalty"
     ],
     "category": "PUNISHMENT",
-    "description": "Person x is liable to statutory penal sanction"
+    "description": "Person x is liable to statutory penal sanction",
+    "arg_names": [
+      "accused",
+      "penalty"
+    ]
   },
   "Deceives": {
     "name": "Deceives",
@@ -292,7 +449,11 @@
       "Person"
     ],
     "category": "ACTUS_REUS",
-    "description": "Person x deceives person y (Sec 318 ss 1)"
+    "description": "Person x deceives person y (Sec 318 ss 1)",
+    "arg_names": [
+      "deceiver",
+      "deceived"
+    ]
   },
   "DishonestlyConcealsFact": {
     "name": "DishonestlyConcealsFact",
@@ -303,7 +464,12 @@
       "Any"
     ],
     "category": "ACTUS_REUS",
-    "description": "Person x dishonestly conceals fact f from person y (Sec 318 Expl)"
+    "description": "Person x dishonestly conceals fact f from person y (Sec 318 Expl)",
+    "arg_names": [
+      "accused",
+      "deceived",
+      "concealed_fact"
+    ]
   },
   "FraudulentlyOrDishonestlyInducesDelivery": {
     "name": "FraudulentlyOrDishonestlyInducesDelivery",
@@ -314,7 +480,12 @@
       "Property"
     ],
     "category": "ACTUS_REUS",
-    "description": "Person x fraudulently or dishonestly induces y to deliver property p (Sec 318 ss 1)"
+    "description": "Person x fraudulently or dishonestly induces y to deliver property p (Sec 318 ss 1)",
+    "arg_names": [
+      "accused",
+      "deceived",
+      "property"
+    ]
   },
   "IntentionallyInducesHarmfulActOrOmission": {
     "name": "IntentionallyInducesHarmfulActOrOmission",
@@ -324,7 +495,11 @@
       "Person"
     ],
     "category": "ACTUS_REUS",
-    "description": "Person x intentionally induces y to do/omit act causing harm in body, mind, reputation or property (Sec 318 ss 1)"
+    "description": "Person x intentionally induces y to do/omit act causing harm in body, mind, reputation or property (Sec 318 ss 1)",
+    "arg_names": [
+      "accused",
+      "deceived"
+    ]
   },
   "Cheats": {
     "name": "Cheats",
@@ -334,7 +509,11 @@
       "Person"
     ],
     "category": "STATUS",
-    "description": "Person x commits the offence of cheating against person y under Section 318"
+    "description": "Person x commits the offence of cheating against person y under Section 318",
+    "arg_names": [
+      "accused",
+      "victim"
+    ]
   },
   "BoundByLawOrContractToProtectInterest": {
     "name": "BoundByLawOrContractToProtectInterest",
@@ -344,7 +523,11 @@
       "Person"
     ],
     "category": "STATUS",
-    "description": "Offender x was bound by law or contract to protect interest of person y (Sec 318 ss 3)"
+    "description": "Offender x was bound by law or contract to protect interest of person y (Sec 318 ss 3)",
+    "arg_names": [
+      "accused",
+      "protected_person"
+    ]
   },
   "KnowsLikelyToCauseWrongfulLossToProtectedPerson": {
     "name": "KnowsLikelyToCauseWrongfulLossToProtectedPerson",
@@ -354,7 +537,11 @@
       "Person"
     ],
     "category": "MENS_REA",
-    "description": "Offender knows act is likely to cause wrongful loss to protected person (Sec 318 ss 3)"
+    "description": "Offender knows act is likely to cause wrongful loss to protected person (Sec 318 ss 3)",
+    "arg_names": [
+      "accused",
+      "protected_person"
+    ]
   },
   "BreachOfContract": {
     "name": "BreachOfContract",
@@ -364,7 +551,11 @@
       "Person"
     ],
     "category": "STATUS",
-    "description": "Person x failed to perform a contractual promise owed to y (a civil wrong; relevant to Sec 318 Illus. g)"
+    "description": "Person x failed to perform a contractual promise owed to y (a civil wrong; relevant to Sec 318 Illus. g)",
+    "arg_names": [
+      "promisor",
+      "promisee"
+    ]
   },
   "InducesDeliveryOfPropertyOrValuableSecurity": {
     "name": "InducesDeliveryOfPropertyOrValuableSecurity",
@@ -375,6 +566,11 @@
       "Property"
     ],
     "category": "ACTUS_REUS",
-    "description": "Offender dishonestly induces delivery of property or valuable security (Sec 318 ss 4)"
+    "description": "Offender dishonestly induces delivery of property or valuable security (Sec 318 ss 4)",
+    "arg_names": [
+      "accused",
+      "deceived",
+      "property"
+    ]
   }
 }

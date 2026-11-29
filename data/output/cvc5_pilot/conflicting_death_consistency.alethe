@@ -1,0 +1,6 @@
+(
+(assume a0 (=> (and D I) Q))
+(assume a1 D)
+(assume a2 (! (not D) :named @p_1))
+(step t0 (cl) :rule resolution :premises (a1 a2))
+)

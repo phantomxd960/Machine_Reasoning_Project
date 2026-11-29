@@ -21,6 +21,7 @@ class LegalVerdict(str, Enum):
     MITIGATED_DEFENCE_APPLIED = "MITIGATED_DEFENCE_APPLIED"
     CONFLICTING = "CONFLICTING"
     OUT_OF_SCOPE = "OUT_OF_SCOPE"          # No executable (GOLD) rule concludes the proposed predicate
+    RESOURCE_LIMIT = "RESOURCE_LIMIT"      # Search was incomplete; no substantive verdict is issued
 
 class LegalScenario(BaseModel):
     scenario_id: str = Field(description="Unique identifier, e.g. SCEN-BNS-001")

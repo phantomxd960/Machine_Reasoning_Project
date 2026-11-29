@@ -1,0 +1,509 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Identical-facts reasoning experiment</title>
+<style>body{font:16px system-ui;max-width:1100px;margin:40px auto;padding:20px}td,th{border:1px solid #ccc;padding:9px;text-align:left}table{border-collapse:collapse;width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5f9;padding:15px}details{margin:20px 0}</style>
+<h1>Same facts. Same rules. Independent answers.</h1><p>PREVIEW — LLM NOT RUN</p>
+<p>No narrative extraction or evidence correction. The model receives no solver answer. These are draft-policy arithmetic tests, not legal validation.</p>
+<pre>{
+  &quot;AGREE&quot;: 0,
+  &quot;DISAGREE&quot;: 0,
+  &quot;INVALID_RESPONSE&quot;: 0,
+  &quot;NOT_RUN&quot;: 16,
+  &quot;cases_with_intermediate_step_differences&quot;: 0
+}</pre>
+<table><tr><th>Case</th><th>LLM</th><th>cvc5</th><th>Comparison</th></tr>
+<tr><td>case_01</td><td>NOT RUN</td><td>ESTABLISHED_UNDER_DRAFT</td><td>NOT_RUN</td></tr>
+<tr><td>case_02</td><td>NOT RUN</td><td>BLOCKED</td><td>NOT_RUN</td></tr>
+<tr><td>case_03</td><td>NOT RUN</td><td>UNRESOLVED</td><td>NOT_RUN</td></tr>
+<tr><td>case_04</td><td>NOT RUN</td><td>REVIEW_CONFLICT</td><td>NOT_RUN</td></tr>
+<tr><td>case_05</td><td>NOT RUN</td><td>BLOCKED</td><td>NOT_RUN</td></tr>
+<tr><td>case_06</td><td>NOT RUN</td><td>BLOCKED</td><td>NOT_RUN</td></tr>
+<tr><td>case_07</td><td>NOT RUN</td><td>BLOCKED</td><td>NOT_RUN</td></tr>
+<tr><td>case_08</td><td>NOT RUN</td><td>UNRESOLVED</td><td>NOT_RUN</td></tr>
+<tr><td>case_09</td><td>NOT RUN</td><td>ESTABLISHED_UNDER_DRAFT</td><td>NOT_RUN</td></tr>
+<tr><td>case_10</td><td>NOT RUN</td><td>BLOCKED</td><td>NOT_RUN</td></tr>
+<tr><td>case_11</td><td>NOT RUN</td><td>ESTABLISHED_UNDER_DRAFT</td><td>NOT_RUN</td></tr>
+<tr><td>case_12</td><td>NOT RUN</td><td>UNRESOLVED</td><td>NOT_RUN</td></tr>
+<tr><td>case_13</td><td>NOT RUN</td><td>ESTABLISHED_UNDER_DRAFT</td><td>NOT_RUN</td></tr>
+<tr><td>case_14</td><td>NOT RUN</td><td>ESTABLISHED_UNDER_DRAFT</td><td>NOT_RUN</td></tr>
+<tr><td>case_15</td><td>NOT RUN</td><td>BLOCKED</td><td>NOT_RUN</td></tr>
+<tr><td>case_16</td><td>NOT RUN</td><td>REVIEW_CONFLICT</td><td>NOT_RUN</td></tr>
+</table>
+<details><summary>case_01 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_01.alethe">Solver proof</a></details>
+<details><summary>case_02 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;NO&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;NO&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_02.alethe">Solver proof</a></details>
+<details><summary>case_03 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;UNKNOWN&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;UNKNOWN&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>UNKNOWN</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_03.alethe">Solver proof</a></details>
+<details><summary>case_04 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;CONFLICT&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;CONFLICT&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>CONFLICT</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_04.alethe">Solver proof</a></details>
+<details><summary>case_05 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;NO&quot;,
+  &quot;victims_own_consent&quot;: &quot;CONFLICT&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;NO&quot;, &quot;victims_own_consent&quot;: &quot;CONFLICT&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_05.alethe">Solver proof</a></details>
+<details><summary>case_06 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;NO&quot;,
+  &quot;victims_own_consent&quot;: &quot;UNKNOWN&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;NO&quot;, &quot;victims_own_consent&quot;: &quot;UNKNOWN&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_06.alethe">Solver proof</a></details>
+<details><summary>case_07 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;YES&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;YES&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;YES&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;YES&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;YES&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;YES&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;NO&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_07.alethe">Solver proof</a></details>
+<details><summary>case_08 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;YES&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;YES&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;YES&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>UNKNOWN</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;UNKNOWN&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>UNKNOWN</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;UNKNOWN&quot;}</td><td>UNKNOWN</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;UNKNOWN&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>UNKNOWN</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_08.alethe">Solver proof</a></details>
+<details><summary>case_09 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;YES&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;NO&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;YES&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;YES&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_09.alethe">Solver proof</a></details>
+<details><summary>case_10 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;YES&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;YES&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;NO&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_10.alethe">Solver proof</a></details>
+<details><summary>case_11 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;NO&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;YES&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;NO&quot;, &quot;consent_to_risk_of_death&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_11.alethe">Solver proof</a></details>
+<details><summary>case_12 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;NO&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;NO&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>UNKNOWN</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;UNKNOWN&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>UNKNOWN</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_12.alethe">Solver proof</a></details>
+<details><summary>case_13 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;CONFLICT&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;YES&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;CONFLICT&quot;, &quot;consent_to_risk_of_death&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_13.alethe">Solver proof</a></details>
+<details><summary>case_14 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;CONFLICT&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;NO&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;CONFLICT&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>CONFLICT</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;CONFLICT&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_14.alethe">Solver proof</a></details>
+<details><summary>case_15 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;YES&quot;,
+  &quot;victims_own_consent&quot;: &quot;YES&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;UNKNOWN&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;YES&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;UNKNOWN&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>UNKNOWN</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;UNKNOWN&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>UNKNOWN</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;UNKNOWN&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;YES&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;YES&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;YES&quot;, &quot;victims_own_consent&quot;: &quot;YES&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;NO&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_15.alethe">Solver proof</a></details>
+<details><summary>case_16 — inspect reasoning</summary>
+<h2>Identical inputs</h2>
+<pre>{
+  &quot;age_above_18&quot;: &quot;UNKNOWN&quot;,
+  &quot;victims_own_consent&quot;: &quot;CONFLICT&quot;,
+  &quot;consent_to_death&quot;: &quot;YES&quot;,
+  &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;,
+  &quot;fear_caused_consent&quot;: &quot;NO&quot;,
+  &quot;misconception_caused_consent&quot;: &quot;NO&quot;,
+  &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;,
+  &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;,
+  &quot;act_matches_agreement&quot;: &quot;YES&quot;
+}</pre>
+<h2>Model-provided justification and steps</h2>
+<pre>null</pre>
+<h2>Calculated rule trace</h2><p>This is an evaluation of the encoded policy, cross-checked against cvc5’s final state; it is not a trace of cvc5’s internal search.</p>
+<table><tr><th>Step</th><th>Operation and inputs</th><th>Result</th><th>LLM step</th></tr>
+<tr><td>scope</td><td>OR {&quot;consent_to_death&quot;: &quot;YES&quot;, &quot;consent_to_risk_of_death&quot;: &quot;UNKNOWN&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>causal_defect</td><td>OR {&quot;fear_caused_consent&quot;: &quot;NO&quot;, &quot;misconception_caused_consent&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>known_defect</td><td>AND {&quot;causal_defect&quot;: &quot;NO&quot;, &quot;accused_knew_or_had_reason_to_believe_causal_defect&quot;: &quot;UNKNOWN&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>invalidity</td><td>OR {&quot;known_defect&quot;: &quot;NO&quot;, &quot;unable_to_understand_due_to_unsoundness_of_mind_or_intoxication&quot;: &quot;NO&quot;}</td><td>NO</td><td>NOT AVAILABLE</td></tr>
+<tr><td>clear</td><td>NOT {&quot;invalidity&quot;: &quot;NO&quot;}</td><td>YES</td><td>NOT AVAILABLE</td></tr>
+<tr><td>checklist</td><td>AND {&quot;age_above_18&quot;: &quot;UNKNOWN&quot;, &quot;victims_own_consent&quot;: &quot;CONFLICT&quot;, &quot;scope&quot;: &quot;YES&quot;, &quot;clear&quot;: &quot;YES&quot;, &quot;act_matches_agreement&quot;: &quot;YES&quot;}</td><td>CONFLICT</td><td>NOT AVAILABLE</td></tr>
+</table><h2>Comparison</h2>
+<pre>{
+  &quot;status&quot;: &quot;NOT_RUN&quot;,
+  &quot;step_differences&quot;: []
+}</pre>
+<p>Independent proof accepted: True</p>
+<a href="case_16.alethe">Solver proof</a></details></html>

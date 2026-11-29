@@ -1,0 +1,18 @@
+Apply ONLY this finite draft policy, not additional legal knowledge.
+Input states are YES, NO, UNKNOWN, CONFLICT. Do not change them or infer new facts.
+AND: if any input is NO return NO; else if any is CONFLICT return CONFLICT;
+else if any is UNKNOWN return UNKNOWN; otherwise YES.
+OR: if any input is YES return YES; else if any is CONFLICT return CONFLICT;
+else if any is UNKNOWN return UNKNOWN; otherwise NO.
+NOT: YES becomes NO; NO becomes YES; UNKNOWN and CONFLICT stay unchanged.
+scope = OR(consent_to_death, consent_to_risk_of_death)
+causal_defect = OR(fear_caused_consent, misconception_caused_consent)
+known_defect = AND(causal_defect, accused_knew_or_had_reason_to_believe_causal_defect)
+invalidity = OR(known_defect, unable_to_understand_due_to_unsoundness_of_mind_or_intoxication)
+clear = NOT(invalidity)
+checklist = AND(age_above_18, victims_own_consent, scope, clear, act_matches_agreement)
+Map checklist to assessment: YES -> ESTABLISHED_UNDER_DRAFT; NO -> BLOCKED;
+UNKNOWN -> UNRESOLVED; CONFLICT -> REVIEW_CONFLICT.
+Return JSON with steps (each of scope, causal_defect, known_defect, invalidity,
+clear, checklist mapped to its state), assessment, and explanation (a short
+justification). Do not return altered input facts. This is not a guilt decision.

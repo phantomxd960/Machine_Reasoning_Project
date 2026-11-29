@@ -1,0 +1,4797 @@
+{
+  "modes": {
+    "baseline": {
+      "records": {
+        "SCEN-BNS-001": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "WithoutLawfulExcuse(A)",
+            "~GraveAndSuddenProvocation(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.667,
+          "recall": 0.667,
+          "f1": 0.667,
+          "missed": [
+            "~ExceedsPrivateDefenceInGoodFaith(A)",
+            "~GraveAndSuddenProvocation(B, A)"
+          ],
+          "extra": [
+            "WithoutLawfulExcuse(A)",
+            "~GraveAndSuddenProvocation(A, B)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:18:04.224228+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 15.5,
+              "usage": {
+                "completion_tokens": 939,
+                "prompt_tokens": 1503,
+                "total_tokens": 2442,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 882,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.161161359,
+                "prompt_time": 0.223898049,
+                "completion_time": 1.951190701,
+                "total_time": 2.17508875
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-002": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "KnowsInjuryLikelyToCauseDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.833,
+          "recall": 0.714,
+          "f1": 0.769,
+          "missed": [
+            "~ExceedsPrivateDefenceInGoodFaith(A)",
+            "~GraveAndSuddenProvocation(B, A)"
+          ],
+          "extra": [
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:18:20.890520+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 16.7,
+              "usage": {
+                "completion_tokens": 481,
+                "prompt_tokens": 1507,
+                "total_tokens": 1988,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 412,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.371029862,
+                "prompt_time": 0.076970844,
+                "completion_time": 1.011087657,
+                "total_time": 1.088058501
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-003": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Deceives(A, B)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50000)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "missed": [
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000)"
+          ],
+          "extra": [
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50000)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:18:36.724411+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 15.8,
+              "usage": {
+                "completion_tokens": 483,
+                "prompt_tokens": 1501,
+                "total_tokens": 1984,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 436,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.370366635,
+                "prompt_time": 0.069573284,
+                "completion_time": 1.010693172,
+                "total_time": 1.080266456
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-004": {
+          "extracted": [
+            "Person(X)",
+            "Person(Y)",
+            "GraveAndSuddenProvocation(Y, X)",
+            "DeprivedOfSelfControl(X)",
+            "CausesDeath(X, Y)",
+            "~ProvocationVoluntarilySought(X)",
+            "~ProvocationByLawfulPublicServant(Y)",
+            "~ProvocationByLawfulPrivateDefence(Y)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.889,
+          "f1": 0.941,
+          "missed": [
+            "IntentionToCauseDeath(X, Y)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:18:47.767100+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 11.0,
+              "usage": {
+                "completion_tokens": 700,
+                "prompt_tokens": 1520,
+                "total_tokens": 2220,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 617,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.31947012,
+                "prompt_time": 0.070823919,
+                "completion_time": 1.43840721,
+                "total_time": 1.509231129
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-005": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "ImminentlyDangerousAct(Z)",
+            "CausesDeath(A, Z)",
+            "ExceedsPrivateDefenceInGoodFaith(A)",
+            "WithoutIntentionOfMoreHarmThanNecessary(A)",
+            "WithoutPremeditation(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.857,
+          "recall": 0.857,
+          "f1": 0.857,
+          "missed": [
+            "IntentionToCauseDeath(A, Z)"
+          ],
+          "extra": [
+            "ImminentlyDangerousAct(Z)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:19:08.757605+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 21.0,
+              "usage": {
+                "completion_tokens": 715,
+                "prompt_tokens": 1524,
+                "total_tokens": 2239,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 648,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.164881949,
+                "prompt_time": 0.18876279,
+                "completion_time": 1.480728655,
+                "total_time": 1.669491445
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-006": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "SuddenFightUponSuddenQuarrel(A, B)",
+            "SuddenFightUponSuddenQuarrel(B, A)",
+            "WithoutPremeditation(A)",
+            "WithoutPremeditation(B)",
+            "CausesDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "~TookUndueAdvantageOrActedCruelly(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.778,
+          "recall": 0.875,
+          "f1": 0.824,
+          "missed": [
+            "IntentionToCauseBodilyInjury(A, B)"
+          ],
+          "extra": [
+            "SuddenFightUponSuddenQuarrel(B, A)",
+            "WithoutPremeditation(B)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:19:26.143506+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 17.4,
+              "usage": {
+                "completion_tokens": 993,
+                "prompt_tokens": 1518,
+                "total_tokens": 2511,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 895,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369696112,
+                "prompt_time": 0.072235054,
+                "completion_time": 2.064269714,
+                "total_time": 2.136504768
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-007": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "VictimAboveAge18(B)",
+            "VictimConsentsToRiskOfDeath(B)",
+            "CausesDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.833,
+          "f1": 0.909,
+          "missed": [
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:19:38.774547+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 12.6,
+              "usage": {
+                "completion_tokens": 1012,
+                "prompt_tokens": 1497,
+                "total_tokens": 2509,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 965,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158072074,
+                "prompt_time": 0.076579543,
+                "completion_time": 2.095179518,
+                "total_time": 2.171759061
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-008": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "IntentionToCauseDeath(A, Z)",
+            "GraveAndSuddenProvocation(A, Z)",
+            "ProvocationVoluntarilySought(A)",
+            "CausesDeath(A, Z)",
+            "ImminentlyDangerousAct(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.714,
+          "recall": 0.714,
+          "f1": 0.714,
+          "missed": [
+            "DeprivedOfSelfControl(A)",
+            "GraveAndSuddenProvocation(Z, A)"
+          ],
+          "extra": [
+            "GraveAndSuddenProvocation(A, Z)",
+            "ImminentlyDangerousAct(A)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:20:01.356244+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 22.6,
+              "usage": {
+                "completion_tokens": 1155,
+                "prompt_tokens": 1508,
+                "total_tokens": 2663,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1088,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158538765,
+                "prompt_time": 0.071709335,
+                "completion_time": 2.401783714,
+                "total_time": 2.473493049
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-009": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "PublicServantAdvancingJustice(Z)",
+            "GoodFaithBeliefLawfulAndNecessary(Z)",
+            "CausesDeath(A, Z)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.6,
+          "recall": 0.429,
+          "f1": 0.5,
+          "missed": [
+            "DeprivedOfSelfControl(A)",
+            "GraveAndSuddenProvocation(Z, A)",
+            "IntentionToCauseDeath(A, Z)",
+            "ProvocationByLawfulPublicServant(Z)"
+          ],
+          "extra": [
+            "GoodFaithBeliefLawfulAndNecessary(Z)",
+            "PublicServantAdvancingJustice(Z)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:20:29.576637+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 28.2,
+              "usage": {
+                "completion_tokens": 707,
+                "prompt_tokens": 1498,
+                "total_tokens": 2205,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 659,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.370124382,
+                "prompt_time": 0.072249974,
+                "completion_time": 1.47762586,
+                "total_time": 1.5498758339999998
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-010": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "IntentionToCauseBodilyInjury(A, Z)",
+            "IntentionToCauseDeath(A, Z)",
+            "CausesDeath(A, Z)",
+            "ProvocationByLawfulPrivateDefence(Z)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.833,
+          "recall": 0.714,
+          "f1": 0.769,
+          "missed": [
+            "DeprivedOfSelfControl(A)",
+            "GraveAndSuddenProvocation(Z, A)"
+          ],
+          "extra": [
+            "IntentionToCauseBodilyInjury(A, Z)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:20:40.015492+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 10.4,
+              "usage": {
+                "completion_tokens": 914,
+                "prompt_tokens": 1500,
+                "total_tokens": 2414,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 853,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369548445,
+                "prompt_time": 0.071617091,
+                "completion_time": 1.919056205,
+                "total_time": 1.990673296
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-011": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "SuddenFightUponSuddenQuarrel(A, B)",
+            "CausesDeath(A, B)",
+            "TookUndueAdvantageOrActedCruelly(A)",
+            "ImminentlyDangerousAct(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.833,
+          "recall": 0.714,
+          "f1": 0.769,
+          "missed": [
+            "IntentionToCauseDeath(A, B)",
+            "WithoutPremeditation(A)"
+          ],
+          "extra": [
+            "ImminentlyDangerousAct(A)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:20:58.097832+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 18.1,
+              "usage": {
+                "completion_tokens": 967,
+                "prompt_tokens": 1509,
+                "total_tokens": 2476,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 903,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.159568665,
+                "prompt_time": 0.058569518,
+                "completion_time": 2.005563955,
+                "total_time": 2.064133473
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-012": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:21:13.023500+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 14.9,
+              "usage": {
+                "completion_tokens": 309,
+                "prompt_tokens": 1505,
+                "total_tokens": 1814,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 281,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.048747178,
+                "prompt_time": 0.05941313,
+                "completion_time": 0.654501173,
+                "total_time": 0.713914303
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-013": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "CausesDeath(A, Z)",
+            "VictimConsentsToRiskOfDeath(Z)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.889,
+          "missed": [
+            "IntentionToCauseDeath(A, Z)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:21:26.950667+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 13.9,
+              "usage": {
+                "completion_tokens": 626,
+                "prompt_tokens": 1508,
+                "total_tokens": 2134,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 587,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369910036,
+                "prompt_time": 0.069263813,
+                "completion_time": 1.2972528589999999,
+                "total_time": 1.366516672
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-014": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Deceives(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:21:42.117457+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 15.2,
+              "usage": {
+                "completion_tokens": 309,
+                "prompt_tokens": 1486,
+                "total_tokens": 1795,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 281,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.319281898,
+                "prompt_time": 0.075213091,
+                "completion_time": 0.636904345,
+                "total_time": 0.712117436
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-015": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "~IntentionToCauseDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "missed": [
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "CONFLICTING",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:21:56.813298+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 14.7,
+              "usage": {
+                "completion_tokens": 999,
+                "prompt_tokens": 1504,
+                "total_tokens": 2503,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 968,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.379483823,
+                "prompt_time": 0.085463722,
+                "completion_time": 2.075365932,
+                "total_time": 2.160829654
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-016": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "~WithoutPremeditation(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.833,
+          "f1": 0.909,
+          "missed": [
+            "SuddenFightUponSuddenQuarrel(A, B)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "CONTRADICTED",
+          "gold": "CONTRADICTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:22:15.693071+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 18.9,
+              "usage": {
+                "completion_tokens": 657,
+                "prompt_tokens": 1491,
+                "total_tokens": 2148,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 612,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.319861702,
+                "prompt_time": 0.071416727,
+                "completion_time": 1.350954655,
+                "total_time": 1.4223713820000001
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-017": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Deceives(A, B)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, TitleDeedsAndShareCertificates)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.667,
+          "missed": [
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates)",
+            "InducesDeliveryOfPropertyOrValuableSecurity(A, B, ShareCertificates)"
+          ],
+          "extra": [
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, TitleDeedsAndShareCertificates)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:22:33.124728+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 17.4,
+              "usage": {
+                "completion_tokens": 352,
+                "prompt_tokens": 1482,
+                "total_tokens": 1834,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 302,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1280
+                },
+                "queue_time": 0.319043577,
+                "prompt_time": 0.009915463,
+                "completion_time": 0.944617045,
+                "total_time": 0.954532508
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-018": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "GroupOfPersons(G)",
+            "MemberOfGroup(A, G)",
+            "CausesDeath(A, B)",
+            "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.5,
+          "recall": 0.6,
+          "f1": 0.545,
+          "missed": [
+            "ActingInConcertOnDiscriminatoryGround(G, B, Religion)",
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "extra": [
+            "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)",
+            "Person(A)",
+            "Person(B)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:22:35.111770+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 2.0,
+              "usage": {
+                "completion_tokens": 726,
+                "prompt_tokens": 1484,
+                "total_tokens": 2210,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 668,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.36954181,
+                "prompt_time": 0.071478969,
+                "completion_time": 1.507757569,
+                "total_time": 1.579236538
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-019": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "Deceives(A, Z)",
+            "DishonestlyConcealsFact(A, Z, PriorSaleToB)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "missed": [
+            "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)"
+          ],
+          "extra": [
+            "Deceives(A, Z)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:22:54.881281+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 19.8,
+              "usage": {
+                "completion_tokens": 658,
+                "prompt_tokens": 1498,
+                "total_tokens": 2156,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 614,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.373631025,
+                "prompt_time": 0.08392075,
+                "completion_time": 1.365495594,
+                "total_time": 1.449416344
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-020": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "BreachOfContract(A, Z)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.857,
+          "missed": [
+            "~Deceives(A, Z)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "CONTRADICTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:23:08.529659+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 13.6,
+              "usage": {
+                "completion_tokens": 511,
+                "prompt_tokens": 1508,
+                "total_tokens": 2019,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 482,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.319962616,
+                "prompt_time": 0.064218073,
+                "completion_time": 1.062747559,
+                "total_time": 1.126965632
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-021": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "PublicServantAdvancingJustice(A)",
+            "ExceedsLegalPowers(A)",
+            "GoodFaithBeliefLawfulAndNecessary(A)",
+            "WithoutIllWill(A, B)",
+            "CausesDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "MITIGATED_DEFENCE_APPLIED",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:23:24.311714+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 15.8,
+              "usage": {
+                "completion_tokens": 1189,
+                "prompt_tokens": 1527,
+                "total_tokens": 2716,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1098,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1280
+                },
+                "queue_time": 0.049224551,
+                "prompt_time": 0.012660809,
+                "completion_time": 2.563591899,
+                "total_time": 2.576252708
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-022": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "PublicServantAdvancingJustice(A)",
+            "CausesDeath(A, B)",
+            "GoodFaithBeliefLawfulAndNecessary(A)",
+            "ExceedsLegalPowers(A)",
+            "WithoutLawfulExcuse(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.857,
+          "recall": 0.667,
+          "f1": 0.75,
+          "missed": [
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "~WithoutIllWill(A, B)"
+          ],
+          "extra": [
+            "WithoutLawfulExcuse(A)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:23:44.315728+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 20.0,
+              "usage": {
+                "completion_tokens": 731,
+                "prompt_tokens": 1516,
+                "total_tokens": 2247,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 667,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.159069165,
+                "prompt_time": 0.062844738,
+                "completion_time": 1.51676151,
+                "total_time": 1.5796062480000002
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-023": {
+          "extracted": [
+            "Person(A)",
+            "Person(Y)",
+            "Person(Z)",
+            "GraveAndSuddenProvocation(Y, A)",
+            "DeprivedOfSelfControl(A)",
+            "CausesDeath(A, Z)",
+            "~ProvocationVoluntarilySought(A)",
+            "~ProvocationByLawfulPublicServant(Y)",
+            "~ProvocationByLawfulPrivateDefence(Y)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.818,
+          "f1": 0.9,
+          "missed": [
+            "DeathOfOtherPersonByMistakeOrAccident(A, Z)",
+            "IntentionToCauseDeath(A, Z)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:23:51.782745+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 7.5,
+              "usage": {
+                "completion_tokens": 893,
+                "prompt_tokens": 1514,
+                "total_tokens": 2407,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 806,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.37000701,
+                "prompt_time": 0.076273245,
+                "completion_time": 1.847792597,
+                "total_time": 1.924065842
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-024": {
+          "extracted": [
+            "Person(A)",
+            "Person(Y)",
+            "Person(Z)",
+            "GraveAndSuddenProvocation(Z, A)",
+            "CausesDeath(A, Y)",
+            "IntentionToCauseDeath(A, Y)",
+            "~DeathOfOtherPersonByMistakeOrAccident(A, Y)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.933,
+          "missed": [
+            "DeprivedOfSelfControl(A)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:24:11.990432+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 20.2,
+              "usage": {
+                "completion_tokens": 731,
+                "prompt_tokens": 1488,
+                "total_tokens": 2219,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 664,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369905946,
+                "prompt_time": 0.064712952,
+                "completion_time": 1.511807468,
+                "total_time": 1.57652042
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-025": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Person(C)",
+            "GroupOfPersons(G)",
+            "MemberOfGroup(A, G)",
+            "MemberOfGroup(C, G)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "ActingInConcertOnDiscriminatoryGround(G, B, Caste)",
+            "~CausesDeath(C, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.818,
+          "recall": 1.0,
+          "f1": 0.9,
+          "missed": [],
+          "extra": [
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "~CausesDeath(C, B)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:24:37.977794+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 26.0,
+              "usage": {
+                "completion_tokens": 842,
+                "prompt_tokens": 1498,
+                "total_tokens": 2340,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 743,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.159364757,
+                "prompt_time": 0.12432579,
+                "completion_time": 1.752814632,
+                "total_time": 1.877140422
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-001": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "missed": [
+            "~GraveAndSuddenProvocation(B, A)",
+            "~SuddenFightUponSuddenQuarrel(A, B)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:24:46.423876+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 8.4,
+              "usage": {
+                "completion_tokens": 853,
+                "prompt_tokens": 1526,
+                "total_tokens": 2379,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 816,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1280
+                },
+                "queue_time": 0.369879367,
+                "prompt_time": 0.016812581,
+                "completion_time": 1.8548721769999998,
+                "total_time": 1.871684758
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-002": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "CausesDeath(A, Z)",
+            "IntentionToCauseDeath(A, Z)",
+            "VictimConsentsToRiskOfDeath(Z)",
+            "~VictimAboveAge18(Z)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:24:54.219236+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 7.8,
+              "usage": {
+                "completion_tokens": 620,
+                "prompt_tokens": 1515,
+                "total_tokens": 2135,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 563,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.319466745,
+                "prompt_time": 0.070817253,
+                "completion_time": 1.281826504,
+                "total_time": 1.352643757
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-003": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:25:10.079286+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 15.9,
+              "usage": {
+                "completion_tokens": 657,
+                "prompt_tokens": 1525,
+                "total_tokens": 2182,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 616,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1280
+                },
+                "queue_time": 0.158590487,
+                "prompt_time": 0.018855363,
+                "completion_time": 1.506773548,
+                "total_time": 1.525628911
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-004": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "~GraveAndSuddenProvocation(B, A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.833,
+          "f1": 0.909,
+          "missed": [
+            "~ExceedsPrivateDefenceInGoodFaith(A)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:25:15.111017+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 5.0,
+              "usage": {
+                "completion_tokens": 738,
+                "prompt_tokens": 1499,
+                "total_tokens": 2237,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 689,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.263540823,
+                "prompt_time": 0.084987803,
+                "completion_time": 1.58135014,
+                "total_time": 1.666337943
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-005": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Person(C)",
+            "IntentionToCauseDeath(A, C)",
+            "CausesDeath(A, B)",
+            "~GraveAndSuddenProvocation(A, B)",
+            "~GraveAndSuddenProvocation(A, C)",
+            "~ProvocationVoluntarilySought(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.5,
+          "recall": 0.444,
+          "f1": 0.471,
+          "missed": [
+            "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "~GraveAndSuddenProvocation(A, A)",
+            "~GraveAndSuddenProvocation(B, A)",
+            "~GraveAndSuddenProvocation(C, A)"
+          ],
+          "extra": [
+            "IntentionToCauseDeath(A, C)",
+            "~GraveAndSuddenProvocation(A, B)",
+            "~GraveAndSuddenProvocation(A, C)",
+            "~ProvocationVoluntarilySought(A)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:25:31.860653+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 16.7,
+              "usage": {
+                "completion_tokens": 1050,
+                "prompt_tokens": 1502,
+                "total_tokens": 2552,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 974,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369749538,
+                "prompt_time": 0.081577487,
+                "completion_time": 2.180672788,
+                "total_time": 2.262250275
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-006": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "IntentionToCauseBodilyInjury(B, A)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "CausesDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "KnowsInjuryLikelyToCauseDeath(A, B)",
+            "WithoutLawfulExcuse(A)",
+            "ExceedsPrivateDefenceInGoodFaith(A)",
+            "~WithoutIntentionOfMoreHarmThanNecessary(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.455,
+          "recall": 1.0,
+          "f1": 0.625,
+          "missed": [],
+          "extra": [
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "ExceedsPrivateDefenceInGoodFaith(A)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "IntentionToCauseBodilyInjury(B, A)",
+            "KnowsInjuryLikelyToCauseDeath(A, B)",
+            "WithoutLawfulExcuse(A)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:25:52.212151+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 20.3,
+              "usage": {
+                "completion_tokens": 853,
+                "prompt_tokens": 1511,
+                "total_tokens": 2364,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 730,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1280
+                },
+                "queue_time": 0.368614595,
+                "prompt_time": 0.014079264,
+                "completion_time": 1.7658999180000001,
+                "total_time": 1.779979182
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-007": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "CausesDeath(A, Z)",
+            "IntentionToCauseDeath(A, Z)",
+            "VictimConsentsToRiskOfDeath(Z)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:26:00.778519+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 8.6,
+              "usage": {
+                "completion_tokens": 434,
+                "prompt_tokens": 1508,
+                "total_tokens": 1942,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 386,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.322610947,
+                "prompt_time": 0.066682262,
+                "completion_time": 0.901917995,
+                "total_time": 0.968600257
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-008": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "WithoutPremeditation(A)",
+            "WithoutIntentionOfMoreHarmThanNecessary(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.857,
+          "missed": [
+            "ExceedsPrivateDefenceInGoodFaith(A)",
+            "~ExceedsPrivateDefenceInGoodFaith(A)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "CONFLICTING",
+          "correct": false,
+          "unsafe_supported": true,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:26:15.823356+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 15.0,
+              "usage": {
+                "completion_tokens": 625,
+                "prompt_tokens": 1529,
+                "total_tokens": 2154,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 569,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158586462,
+                "prompt_time": 0.075707045,
+                "completion_time": 1.299190855,
+                "total_time": 1.3748979000000001
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-009": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "~PublicServantAdvancingJustice(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 0.857,
+          "f1": 0.923,
+          "missed": [
+            "GoodFaithBeliefLawfulAndNecessary(A)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:26:30.631363+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 14.8,
+              "usage": {
+                "completion_tokens": 1042,
+                "prompt_tokens": 1532,
+                "total_tokens": 2574,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 976,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369791419,
+                "prompt_time": 0.081563026,
+                "completion_time": 2.170617407,
+                "total_time": 2.252180433
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-010": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "GraveAndSuddenProvocation(B, A)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "~DeprivedOfSelfControl(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:26:59.356626+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 28.7,
+              "usage": {
+                "completion_tokens": 933,
+                "prompt_tokens": 1515,
+                "total_tokens": 2448,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 872,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1280
+                },
+                "queue_time": 0.370147526,
+                "prompt_time": 0.01245794,
+                "completion_time": 2.047253647,
+                "total_time": 2.059711587
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-011": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "OUT_OF_SCOPE",
+          "gold": "OUT_OF_SCOPE",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:27:00.715855+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 1.4,
+              "usage": {
+                "completion_tokens": 372,
+                "prompt_tokens": 1482,
+                "total_tokens": 1854,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 351,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.373299302,
+                "prompt_time": 0.082836433,
+                "completion_time": 0.768304846,
+                "total_time": 0.851141279
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-012": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "~IntentionToCauseDeath(A, B)",
+            "~IntentionToCauseBodilyInjury(A, B)",
+            "~KnowledgeOfProbabilityOfDeath(A)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "CONTRADICTED",
+          "gold": "CONTRADICTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:27:11.796147+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 11.1,
+              "usage": {
+                "completion_tokens": 724,
+                "prompt_tokens": 1514,
+                "total_tokens": 2238,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 663,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.370040761,
+                "prompt_time": 0.063186704,
+                "completion_time": 1.491894541,
+                "total_time": 1.555081245
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-013": {
+          "extracted": [
+            "DishonestlyConcealsFact(A, B, Mortgage)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money20Lakh)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "missed": [
+            "DishonestlyConcealsFact(A, B, PriorMortgage)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money)",
+            "Person(A)",
+            "Person(B)"
+          ],
+          "extra": [
+            "DishonestlyConcealsFact(A, B, Mortgage)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money20Lakh)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:27:30.905759+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 19.1,
+              "usage": {
+                "completion_tokens": 725,
+                "prompt_tokens": 1513,
+                "total_tokens": 2238,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 678,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1280
+                },
+                "queue_time": 0.15899026,
+                "prompt_time": 0.010842529,
+                "completion_time": 1.748568683,
+                "total_time": 1.7594112119999998
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-014": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Person(C)",
+            "CausesDeath(C, B)",
+            "IntentionToCauseDeath(C, B)",
+            "~IntentionToCauseDeath(A, B)",
+            "~IntentionToCauseBodilyInjury(A, B)",
+            "~CausesDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857,
+          "missed": [],
+          "extra": [
+            "~IntentionToCauseBodilyInjury(A, B)",
+            "~IntentionToCauseDeath(A, B)"
+          ],
+          "verdict_from_extracted_facts": "CONTRADICTED",
+          "gold": "CONTRADICTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:27:36.332913+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 5.4,
+              "usage": {
+                "completion_tokens": 863,
+                "prompt_tokens": 1515,
+                "total_tokens": 2378,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 790,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.371134532,
+                "prompt_time": 0.151623846,
+                "completion_time": 1.807246959,
+                "total_time": 1.958870805
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-015": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "~GraveAndSuddenProvocation(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {},
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "missed": [
+            "~GraveAndSuddenProvocation(B, A)"
+          ],
+          "extra": [
+            "~GraveAndSuddenProvocation(A, B)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:27:55.503195+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 19.2,
+              "usage": {
+                "completion_tokens": 800,
+                "prompt_tokens": 1494,
+                "total_tokens": 2294,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 751,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.282511966,
+                "prompt_time": 0.063948253,
+                "completion_time": 1.672770466,
+                "total_time": 1.736718719
+              },
+              "valid_json": true
+            }
+          ]
+        }
+      }
+    },
+    "grounded": {
+      "records": {
+        "SCEN-BNS-001": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "WithoutLawfulExcuse(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A purchased potassium cyanide",
+            "Person(B)": "B drank the mixture",
+            "CausesDeath(A, B)": "B drank the mixture and died within minutes as a direct consequence of the poison",
+            "IntentionToCauseDeath(A, B)": "with the direct intention of causing B's death",
+            "WithoutLawfulExcuse(A)": "No defensive violence, provocation, or excuse existed"
+          },
+          "precision": 0.8,
+          "recall": 0.667,
+          "f1": 0.727,
+          "missed": [
+            "~ExceedsPrivateDefenceInGoodFaith(A)",
+            "~GraveAndSuddenProvocation(B, A)"
+          ],
+          "extra": [
+            "WithoutLawfulExcuse(A)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:28:14.362552+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 18.9,
+              "usage": {
+                "completion_tokens": 1080,
+                "prompt_tokens": 1781,
+                "total_tokens": 2861,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 961,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.373445994,
+                "prompt_time": 0.074751645,
+                "completion_time": 2.231590747,
+                "total_time": 2.306342392
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-002": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "KnowsInjuryLikelyToCauseDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "ImminentlyDangerousAct(A)",
+            "KnowledgeOfProbabilityOfDeath(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A knew that B suffered",
+            "Person(B)": "A knew that B suffered",
+            "CausesDeath(A, B)": "B died of splenic rupture.",
+            "IntentionToCauseBodilyInjury(A, B)": "A intentionally struck B in the abdomen with a wooden staff intending to inflict bodily harm.",
+            "KnowsInjuryLikelyToCauseDeath(A, B)": "A knew that B suffered from a severely diseased and enlarged spleen such that any blunt trauma to B's abdomen was likely to rupture the spleen and cause death.",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)": "any blunt trauma to B's abdomen was likely to rupture the spleen and cause death",
+            "ImminentlyDangerousAct(A)": "any blunt trauma to B's abdomen was likely to rupture the spleen and cause death",
+            "KnowledgeOfProbabilityOfDeath(A)": "any blunt trauma to B's abdomen was likely to rupture the spleen and cause death"
+          },
+          "precision": 0.625,
+          "recall": 0.714,
+          "f1": 0.667,
+          "missed": [
+            "~ExceedsPrivateDefenceInGoodFaith(A)",
+            "~GraveAndSuddenProvocation(B, A)"
+          ],
+          "extra": [
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "ImminentlyDangerousAct(A)",
+            "KnowledgeOfProbabilityOfDeath(A)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:28:35.871566+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 21.5,
+              "usage": {
+                "completion_tokens": 1361,
+                "prompt_tokens": 1785,
+                "total_tokens": 3146,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1106,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.370657498,
+                "prompt_time": 0.076118081,
+                "completion_time": 2.85549065,
+                "total_time": 2.931608731
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-003": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Deceives(A, B)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50000)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A falsely represented himself",
+            "Person(B)": "B handed over",
+            "Deceives(A, B)": "intentionally deceived B",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50000)": "handed over ₹50,000 in cash to A"
+          },
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "missed": [
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000)"
+          ],
+          "extra": [
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Cash50000)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:29:00.591986+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 24.7,
+              "usage": {
+                "completion_tokens": 964,
+                "prompt_tokens": 1779,
+                "total_tokens": 2743,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 869,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.321152546,
+                "prompt_time": 0.090061502,
+                "completion_time": 2.012329684,
+                "total_time": 2.102391186
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-004": {
+          "extracted": [
+            "Person(X)",
+            "Person(Y)",
+            "GraveAndSuddenProvocation(Y, X)",
+            "DeprivedOfSelfControl(X)",
+            "CausesDeath(X, Y)",
+            "IntentionToCauseBodilyInjury(X, Y)",
+            "WithoutLawfulExcuse(X)",
+            "~ProvocationVoluntarilySought(X)",
+            "~ProvocationByLawfulPublicServant(Y)",
+            "~ProvocationByLawfulPrivateDefence(Y)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(X)": "X picked up a heavy tool and struck Y, causing fatal injuries.",
+            "Person(Y)": "Y unexpectedly hurled grave insults, spat in X's face, and violently assaulted X's young child without prior warning.",
+            "GraveAndSuddenProvocation(Y, X)": "Y unexpectedly hurled grave insults, spat in X's face, and violently assaulted X's young child without prior warning.",
+            "DeprivedOfSelfControl(X)": "Deprived of self-control by this sudden passion, X picked up a heavy tool and struck Y, causing fatal injuries.",
+            "CausesDeath(X, Y)": "X picked up a heavy tool and struck Y, causing fatal injuries.",
+            "IntentionToCauseBodilyInjury(X, Y)": "X picked up a heavy tool and struck Y, causing fatal injuries.",
+            "WithoutLawfulExcuse(X)": "The provocation was not sought by X, not done by a public servant, and not done in private defence.",
+            "~ProvocationVoluntarilySought(X)": "The provocation was not sought by X, not done by a public servant, and not done in private defence.",
+            "~ProvocationByLawfulPublicServant(Y)": "The provocation was not sought by X, not done by a public servant, and not done in private defence.",
+            "~ProvocationByLawfulPrivateDefence(Y)": "The provocation was not sought by X, not done by a public servant, and not done in private defence."
+          },
+          "precision": 0.8,
+          "recall": 0.889,
+          "f1": 0.842,
+          "missed": [
+            "IntentionToCauseDeath(X, Y)"
+          ],
+          "extra": [
+            "IntentionToCauseBodilyInjury(X, Y)",
+            "WithoutLawfulExcuse(X)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:29:21.523731+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 20.9,
+              "usage": {
+                "completion_tokens": 2101,
+                "prompt_tokens": 1798,
+                "total_tokens": 3899,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1726,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158859556,
+                "prompt_time": 0.084745222,
+                "completion_time": 4.334600621,
+                "total_time": 4.419345843
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-005": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "ImminentlyDangerousAct(Z)",
+            "CausesDeath(A, Z)",
+            "WithoutPremeditation(A)",
+            "ExceedsPrivateDefenceInGoodFaith(A)",
+            "WithoutIntentionOfMoreHarmThanNecessary(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "Z ambushed A",
+            "Person(Z)": "Z ambushed A",
+            "ImminentlyDangerousAct(Z)": "Z ambushed A with an iron club",
+            "CausesDeath(A, Z)": "A struck Z fatally",
+            "WithoutPremeditation(A)": "acting without premeditation",
+            "ExceedsPrivateDefenceInGoodFaith(A)": "exceeding the strict proportion of harm authorized by law, but without intention of doing more harm than he believed necessary for his defense",
+            "WithoutIntentionOfMoreHarmThanNecessary(A)": "exceeding the strict proportion of harm authorized by law, but without intention of doing more harm than he believed necessary for his defense"
+          },
+          "precision": 0.857,
+          "recall": 0.857,
+          "f1": 0.857,
+          "missed": [
+            "IntentionToCauseDeath(A, Z)"
+          ],
+          "extra": [
+            "ImminentlyDangerousAct(Z)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:29:51.371082+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 29.8,
+              "usage": {
+                "completion_tokens": 1835,
+                "prompt_tokens": 1802,
+                "total_tokens": 3637,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1647,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.322447442,
+                "prompt_time": 0.090105946,
+                "completion_time": 3.801110364,
+                "total_time": 3.89121631
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-006": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "SuddenFightUponSuddenQuarrel(A, B)",
+            "WithoutPremeditation(A)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "~TookUndueAdvantageOrActedCruelly(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A struck B",
+            "Person(B)": "A struck B",
+            "SuddenFightUponSuddenQuarrel(A, B)": "Both men began fighting in the heat of passion upon a sudden quarrel",
+            "WithoutPremeditation(A)": "without prior premeditation",
+            "CausesDeath(A, B)": "A struck B with a stone, causing fatal head injury",
+            "IntentionToCauseBodilyInjury(A, B)": "A struck B with a stone, causing fatal head injury",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)": "causing fatal head injury",
+            "~TookUndueAdvantageOrActedCruelly(A)": "A did not take undue advantage or act in a cruel or unusual manner"
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "MITIGATED_DEFENCE_APPLIED",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:30:18.230915+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 26.9,
+              "usage": {
+                "completion_tokens": 1470,
+                "prompt_tokens": 1796,
+                "total_tokens": 3266,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1264,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369226456,
+                "prompt_time": 0.118591888,
+                "completion_time": 3.074748081,
+                "total_time": 3.193339969
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-007": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "VictimConsentsToRiskOfDeath(B)",
+            "VictimAboveAge18(B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A administered the fatal dose",
+            "Person(B)": "B, a competent adult aged 28",
+            "CausesDeath(A, B)": "A administered the fatal dose requested by B",
+            "IntentionToCauseDeath(A, B)": "A administered the fatal dose requested by B",
+            "VictimConsentsToRiskOfDeath(B)": "B took the risk of death with his own informed consent",
+            "VictimAboveAge18(B)": "B, a competent adult aged 28"
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "MITIGATED_DEFENCE_APPLIED",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:30:43.810962+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 25.6,
+              "usage": {
+                "completion_tokens": 862,
+                "prompt_tokens": 1775,
+                "total_tokens": 2637,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 721,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.29149991,
+                "prompt_time": 0.417723228,
+                "completion_time": 1.785776293,
+                "total_time": 2.203499521
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-008": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "CausesDeath(A, Z)",
+            "IntentionToCauseDeath(A, Z)",
+            "ImminentlyDangerousAct(A)",
+            "GraveAndSuddenProvocation(Z, A)",
+            "ProvocationVoluntarilySought(A)",
+            "SuddenFightUponSuddenQuarrel(A, Z)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A nurtured a long-standing desire to kill Z.",
+            "Person(Z)": "A nurtured a long-standing desire to kill Z.",
+            "CausesDeath(A, Z)": "A immediately drew a concealed pistol and shot Z dead",
+            "IntentionToCauseDeath(A, Z)": "A nurtured a long-standing desire to kill Z.",
+            "ImminentlyDangerousAct(A)": "A immediately drew a concealed pistol and shot Z dead",
+            "GraveAndSuddenProvocation(Z, A)": "When Z angrily slapped A",
+            "ProvocationVoluntarilySought(A)": "deliberately hurled vulgar insults to provoke Z",
+            "SuddenFightUponSuddenQuarrel(A, Z)": "When Z angrily slapped A, A immediately drew a concealed pistol and shot Z dead"
+          },
+          "precision": 0.75,
+          "recall": 0.857,
+          "f1": 0.8,
+          "missed": [
+            "DeprivedOfSelfControl(A)"
+          ],
+          "extra": [
+            "ImminentlyDangerousAct(A)",
+            "SuddenFightUponSuddenQuarrel(A, Z)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:31:04.452338+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 20.6,
+              "usage": {
+                "completion_tokens": 1405,
+                "prompt_tokens": 1786,
+                "total_tokens": 3191,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1188,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.376008641,
+                "prompt_time": 0.109479175,
+                "completion_time": 2.931640835,
+                "total_time": 3.04112001
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-009": {
+          "extracted": [
+            "Person(Z)",
+            "Person(A)",
+            "PublicServantAdvancingJustice(Z)",
+            "CausesDeath(A, Z)",
+            "IntentionToCauseDeath(A, Z)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, Z)",
+            "ImminentlyDangerousAct(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(Z)": "Z, a police officer executing a valid arrest warrant issued by a judicial magistrate",
+            "Person(A)": "A became enraged by the arrest",
+            "PublicServantAdvancingJustice(Z)": "Z, a police officer executing a valid arrest warrant issued by a judicial magistrate",
+            "CausesDeath(A, Z)": "struck Officer Z with a lethal weapon, killing him.",
+            "IntentionToCauseDeath(A, Z)": "struck Officer Z with a lethal weapon, killing him.",
+            "BodilyInjurySufficientInOrdinaryCourse(A, Z)": "lethal weapon",
+            "ImminentlyDangerousAct(A)": "lethal weapon"
+          },
+          "precision": 0.571,
+          "recall": 0.571,
+          "f1": 0.571,
+          "missed": [
+            "DeprivedOfSelfControl(A)",
+            "GraveAndSuddenProvocation(Z, A)",
+            "ProvocationByLawfulPublicServant(Z)"
+          ],
+          "extra": [
+            "BodilyInjurySufficientInOrdinaryCourse(A, Z)",
+            "ImminentlyDangerousAct(A)",
+            "PublicServantAdvancingJustice(Z)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:31:27.637802+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 23.2,
+              "usage": {
+                "completion_tokens": 1176,
+                "prompt_tokens": 1776,
+                "total_tokens": 2952,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 929,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.292676742,
+                "prompt_time": 0.085312694,
+                "completion_time": 2.486399317,
+                "total_time": 2.571712011
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-010": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "CausesDeath(A, Z)",
+            "IntentionToCauseDeath(A, Z)",
+            "IntentionToCauseBodilyInjury(A, Z)",
+            "GraveAndSuddenProvocation(Z, A)",
+            "ProvocationByLawfulPrivateDefence(Z)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A attempted to pull Z's nose",
+            "Person(Z)": "Z, exercising her lawful statutory right of private defence",
+            "CausesDeath(A, Z)": "stabbed Z to death",
+            "IntentionToCauseDeath(A, Z)": "drew a knife, and stabbed Z to death",
+            "IntentionToCauseBodilyInjury(A, Z)": "drew a knife, and stabbed Z to death",
+            "GraveAndSuddenProvocation(Z, A)": "seized A's wrist to prevent the theft",
+            "ProvocationByLawfulPrivateDefence(Z)": "exercising her lawful statutory right of private defence"
+          },
+          "precision": 0.857,
+          "recall": 0.857,
+          "f1": 0.857,
+          "missed": [
+            "DeprivedOfSelfControl(A)"
+          ],
+          "extra": [
+            "IntentionToCauseBodilyInjury(A, Z)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:31:50.665223+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 23.0,
+              "usage": {
+                "completion_tokens": 1733,
+                "prompt_tokens": 1778,
+                "total_tokens": 3511,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1557,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158522358,
+                "prompt_time": 0.07940087,
+                "completion_time": 3.604238788,
+                "total_time": 3.683639658
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-011": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "TookUndueAdvantageOrActedCruelly(A)",
+            "SuddenFightUponSuddenQuarrel(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "unarmed patrons A and B",
+            "Person(B)": "unarmed patrons A and B",
+            "CausesDeath(A, B)": "killing B",
+            "IntentionToCauseDeath(A, B)": "repeatedly struck B on the skull in a cruel and unusual manner, killing B",
+            "IntentionToCauseBodilyInjury(A, B)": "repeatedly struck B on the skull",
+            "TookUndueAdvantageOrActedCruelly(A)": "cruel and unusual manner",
+            "SuddenFightUponSuddenQuarrel(A, B)": "sudden fistfight"
+          },
+          "precision": 0.857,
+          "recall": 0.857,
+          "f1": 0.857,
+          "missed": [
+            "WithoutPremeditation(A)"
+          ],
+          "extra": [
+            "IntentionToCauseBodilyInjury(A, B)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:32:25.567317+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 34.9,
+              "usage": {
+                "completion_tokens": 1053,
+                "prompt_tokens": 1787,
+                "total_tokens": 2840,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 883,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.287844845,
+                "prompt_time": 0.076253694,
+                "completion_time": 2.201605274,
+                "total_time": 2.277858968
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-012": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A vehicle operated by A",
+            "Person(B)": "pedestrian B",
+            "CausesDeath(A, B)": "The initial FIR documents that A caused B's death"
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:32:36.150833+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 10.6,
+              "usage": {
+                "completion_tokens": 556,
+                "prompt_tokens": 1783,
+                "total_tokens": 2339,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 491,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158941295,
+                "prompt_time": 0.092138772,
+                "completion_time": 1.154441976,
+                "total_time": 1.246580748
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-013": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "CausesDeath(A, Z)",
+            "VictimConsentsToRiskOfDeath(Z)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A aided Z",
+            "Person(Z)": "A aided Z",
+            "CausesDeath(A, Z)": "A aided Z in jumping into a turbulent canal",
+            "VictimConsentsToRiskOfDeath(Z)": "Z willingly consented to suffer death"
+          },
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.889,
+          "missed": [
+            "IntentionToCauseDeath(A, Z)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:32:55.399651+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 19.2,
+              "usage": {
+                "completion_tokens": 1127,
+                "prompt_tokens": 1786,
+                "total_tokens": 2913,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1041,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1536
+                },
+                "queue_time": 0.32286645,
+                "prompt_time": 0.017814009,
+                "completion_time": 2.778376953,
+                "total_time": 2.796190962
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-014": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Deceives(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A exhibited a counterfeit sample of merchandise to prospective buyer B and made false statements.",
+            "Person(B)": "A exhibited a counterfeit sample of merchandise to prospective buyer B and made false statements.",
+            "Deceives(A, B)": "A exhibited a counterfeit sample of merchandise to prospective buyer B and made false statements."
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:33:03.943097+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 8.5,
+              "usage": {
+                "completion_tokens": 553,
+                "prompt_tokens": 1764,
+                "total_tokens": 2317,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 458,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.159339046,
+                "prompt_time": 0.078155767,
+                "completion_time": 1.151767437,
+                "total_time": 1.2299232039999999
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-015": {
+          "extracted": [
+            "Person(B)",
+            "Person(A)",
+            "IntentionToCauseDeath(A, B)",
+            "~IntentionToCauseDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "IntentionToCauseDeath(A, B)": "A aimed and deliberately fired at B with intent to kill",
+            "~IntentionToCauseDeath(A, B)": "weapon suffered an accidental misfire while A was clearing a jam, establishing absence of intention to cause death",
+            "Person(A)": "(declared actor)",
+            "Person(B)": "(declared actor)"
+          },
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.889,
+          "missed": [
+            "CausesDeath(A, B)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "CONFLICTING",
+          "gold": "CONFLICTING",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:33:22.289991+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 18.3,
+              "usage": {
+                "completion_tokens": 854,
+                "prompt_tokens": 1782,
+                "total_tokens": 2636,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 778,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158239834,
+                "prompt_time": 0.089492736,
+                "completion_time": 1.763752132,
+                "total_time": 1.853244868
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-016": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A claimed he killed B",
+            "Person(B)": "A claimed he killed B",
+            "CausesDeath(A, B)": "A claimed he killed B",
+            "IntentionToCauseDeath(A, B)": "pre-planned the murder"
+          },
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "missed": [
+            "SuddenFightUponSuddenQuarrel(A, B)",
+            "~WithoutPremeditation(A)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "CONTRADICTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:37:42.389912+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 260.1,
+              "usage": {
+                "completion_tokens": 838,
+                "prompt_tokens": 1769,
+                "total_tokens": 2607,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 756,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.370299281,
+                "prompt_time": 0.083534344,
+                "completion_time": 1.774301801,
+                "total_time": 1.857836145
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-017": {
+          "extracted": [
+            "Person(B)",
+            "Person(A)",
+            "Deceives(A, B)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Deceives(A, B)": "A deceived B regarding a corporate merger",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates)": "fraudulently induced B to sign and deliver the registered title deeds and share certificates of an estate valued at ₹5 crore",
+            "Person(A)": "(declared actor)",
+            "Person(B)": "(declared actor)"
+          },
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.667,
+          "missed": [
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates)",
+            "InducesDeliveryOfPropertyOrValuableSecurity(A, B, ShareCertificates)"
+          ],
+          "extra": [
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, RegisteredTitleDeedsAndShareCertificates)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T18:51:52.792366+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 850.4,
+              "usage": {
+                "completion_tokens": 590,
+                "prompt_tokens": 1760,
+                "total_tokens": 2350,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 501,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.319129309,
+                "prompt_time": 0.0811915,
+                "completion_time": 1.22113108,
+                "total_time": 1.30232258
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-018": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "GroupOfPersons(G)",
+            "MemberOfGroup(A, G)",
+            "CausesDeath(A, B)",
+            "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "including active participant A",
+            "Person(B)": "beat B to death",
+            "GroupOfPersons(G)": "A mob of six persons (G)",
+            "MemberOfGroup(A, G)": "including active participant A",
+            "CausesDeath(A, B)": "beat B to death",
+            "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)": "solely on the ground of B's religious community"
+          },
+          "precision": 0.5,
+          "recall": 0.6,
+          "f1": 0.545,
+          "missed": [
+            "ActingInConcertOnDiscriminatoryGround(G, B, Religion)",
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "extra": [
+            "ActingInConcertOnDiscriminatoryGround(G, B, ReligiousCommunity)",
+            "Person(A)",
+            "Person(B)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T19:03:17.721544+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 684.9,
+              "usage": {
+                "completion_tokens": 1077,
+                "prompt_tokens": 1762,
+                "total_tokens": 2839,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 948,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158762081,
+                "prompt_time": 0.10401422,
+                "completion_time": 2.256471116,
+                "total_time": 2.360485336
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-019": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "Deceives(A, Z)",
+            "DishonestlyConcealsFact(A, Z, PriorSale)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A sold an estate to B",
+            "Person(Z)": "A mortgaged the same property to Z",
+            "Deceives(A, Z)": "without disclosing the prior sale to B, dishonestly concealing the encumbrance",
+            "DishonestlyConcealsFact(A, Z, PriorSale)": "without disclosing the prior sale to B, dishonestly concealing the encumbrance",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)": "receiving ₹50 lakh"
+          },
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.667,
+          "missed": [
+            "DishonestlyConcealsFact(A, Z, PriorSaleToB)"
+          ],
+          "extra": [
+            "Deceives(A, Z)",
+            "DishonestlyConcealsFact(A, Z, PriorSale)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T19:23:54.150264+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 1236.4,
+              "usage": {
+                "completion_tokens": 1192,
+                "prompt_tokens": 1776,
+                "total_tokens": 2968,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1045,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.320303975,
+                "prompt_time": 0.073703384,
+                "completion_time": 2.488021105,
+                "total_time": 2.561724489
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-020": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A contracted with Z to deliver 100 quintals of cotton and took an advance.",
+            "Person(Z)": "A contracted with Z to deliver 100 quintals of cotton and took an advance."
+          },
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667,
+          "missed": [
+            "BreachOfContract(A, Z)",
+            "~Deceives(A, Z)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "CONTRADICTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-28T19:40:50.555198+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "seconds": 1016.4,
+              "usage": {
+                "completion_tokens": 595,
+                "prompt_tokens": 1786,
+                "total_tokens": 2381,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 527,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.289123531,
+                "prompt_time": 0.074867308,
+                "completion_time": 1.23806533,
+                "total_time": 1.312932638
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-021": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "WithoutLawfulExcuse(A)",
+            "PublicServantAdvancingJustice(A)",
+            "ExceedsLegalPowers(A)",
+            "GoodFaithBeliefLawfulAndNecessary(A)",
+            "WithoutIllWill(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "Constable A",
+            "Person(B)": "arrest B",
+            "CausesDeath(A, B)": "one bullet hit B's thigh artery and B died",
+            "IntentionToCauseBodilyInjury(A, B)": "fired at B's legs",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)": "one bullet hit B's thigh artery and B died",
+            "WithoutLawfulExcuse(A)": "Firing was beyond the force the law allowed in the situation",
+            "PublicServantAdvancingJustice(A)": "Constable A",
+            "ExceedsLegalPowers(A)": "Firing was beyond the force the law allowed in the situation",
+            "GoodFaithBeliefLawfulAndNecessary(A)": "honestly believing that firing was lawful and the only way to stop B",
+            "WithoutIllWill(A, B)": "A had never met B before and bore him no personal hostility"
+          },
+          "precision": 0.9,
+          "recall": 1.0,
+          "f1": 0.947,
+          "missed": [],
+          "extra": [
+            "WithoutLawfulExcuse(A)"
+          ],
+          "verdict_from_extracted_facts": "MITIGATED_DEFENCE_APPLIED",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:21:37.652403+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 7.2,
+              "usage": {
+                "completion_tokens": 1696,
+                "prompt_tokens": 1805,
+                "total_tokens": 3501,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1451,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369610846,
+                "prompt_time": 0.07898818,
+                "completion_time": 3.53840334,
+                "total_time": 3.61739152
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-022": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "PublicServantAdvancingJustice(A)",
+            "GoodFaithBeliefLawfulAndNecessary(A)",
+            "ExceedsLegalPowers(A)",
+            "WithoutLawfulExcuse(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "Constable A",
+            "Person(B)": "sent to arrest B under a court warrant",
+            "CausesDeath(A, B)": "fired and killed B",
+            "IntentionToCauseDeath(A, B)": "told a friend he would 'settle it' with B",
+            "PublicServantAdvancingJustice(A)": "sent to arrest B under a court warrant",
+            "GoodFaithBeliefLawfulAndNecessary(A)": "honestly believing that firing was lawful and necessary",
+            "ExceedsLegalPowers(A)": "firing was beyond the force the law allowed",
+            "WithoutLawfulExcuse(A)": "firing was beyond the force the law allowed"
+          },
+          "precision": 0.75,
+          "recall": 0.667,
+          "f1": 0.706,
+          "missed": [
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "~WithoutIllWill(A, B)"
+          ],
+          "extra": [
+            "IntentionToCauseDeath(A, B)",
+            "WithoutLawfulExcuse(A)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:21:41.965941+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 4.3,
+              "usage": {
+                "completion_tokens": 1796,
+                "prompt_tokens": 1794,
+                "total_tokens": 3590,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1610,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.287910372,
+                "prompt_time": 0.093300443,
+                "completion_time": 3.716158195,
+                "total_time": 3.8094586379999997
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-023": {
+          "extracted": [
+            "Person(A)",
+            "Person(Y)",
+            "Person(Z)",
+            "CausesDeath(A, Z)",
+            "IntentionToCauseDeath(A, Y)",
+            "ImminentlyDangerousAct(A)",
+            "GraveAndSuddenProvocation(Y, A)",
+            "DeprivedOfSelfControl(A)",
+            "~ProvocationVoluntarilySought(A)",
+            "~ProvocationByLawfulPublicServant(Y)",
+            "~ProvocationByLawfulPrivateDefence(Y)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "Y suddenly attacked and gravely humiliated A in public.",
+            "Person(Y)": "Y suddenly attacked and gravely humiliated A in public.",
+            "Person(Z)": "killed Z",
+            "CausesDeath(A, Z)": "killed Z",
+            "IntentionToCauseDeath(A, Y)": "A fired a pistol at Y",
+            "ImminentlyDangerousAct(A)": "A fired a pistol at Y",
+            "GraveAndSuddenProvocation(Y, A)": "Y suddenly attacked and gravely humiliated A in public.",
+            "DeprivedOfSelfControl(A)": "Losing all self-control, A fired a pistol at Y.",
+            "~ProvocationVoluntarilySought(A)": "A had not sought the provocation",
+            "~ProvocationByLawfulPublicServant(Y)": "Y was neither a public servant acting lawfully",
+            "~ProvocationByLawfulPrivateDefence(Y)": "nor acting in private defence"
+          },
+          "precision": 0.818,
+          "recall": 0.818,
+          "f1": 0.818,
+          "missed": [
+            "DeathOfOtherPersonByMistakeOrAccident(A, Z)",
+            "IntentionToCauseDeath(A, Z)"
+          ],
+          "extra": [
+            "ImminentlyDangerousAct(A)",
+            "IntentionToCauseDeath(A, Y)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "MITIGATED_DEFENCE_APPLIED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:21:47.671989+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 5.7,
+              "usage": {
+                "completion_tokens": 1795,
+                "prompt_tokens": 1792,
+                "total_tokens": 3587,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1535,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.37135405,
+                "prompt_time": 0.070122929,
+                "completion_time": 3.742308212,
+                "total_time": 3.8124311410000002
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-024": {
+          "extracted": [
+            "Person(A)",
+            "Person(Y)",
+            "Person(Z)",
+            "CausesDeath(A, Y)",
+            "IntentionToCauseDeath(A, Y)",
+            "GraveAndSuddenProvocation(Z, A)",
+            "~DeathOfOtherPersonByMistakeOrAccident(A, Y)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "Z gravely and suddenly provoked A",
+            "Person(Y)": "A deliberately killed Y",
+            "Person(Z)": "Z gravely and suddenly provoked A",
+            "CausesDeath(A, Y)": "A deliberately killed Y",
+            "IntentionToCauseDeath(A, Y)": "Enraged, A deliberately killed Y",
+            "GraveAndSuddenProvocation(Z, A)": "Z gravely and suddenly provoked A",
+            "~DeathOfOtherPersonByMistakeOrAccident(A, Y)": "Y's death was neither a mistake nor an accident"
+          },
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.933,
+          "missed": [
+            "DeprivedOfSelfControl(A)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:22:17.866978+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 30.2,
+              "usage": {
+                "completion_tokens": 1395,
+                "prompt_tokens": 1766,
+                "total_tokens": 3161,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1235,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.226429703,
+                "prompt_time": 0.118691417,
+                "completion_time": 2.886573204,
+                "total_time": 3.005264621
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "SCEN-BNS-025": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Person(C)",
+            "GroupOfPersons(G)",
+            "MemberOfGroup(A, G)",
+            "MemberOfGroup(C, G)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "ActingInConcertOnDiscriminatoryGround(G, B, Caste)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A struck the blows that killed B",
+            "Person(B)": "A struck the blows that killed B",
+            "Person(C)": "C was part of the mob throughout",
+            "GroupOfPersons(G)": "mob of seven persons (G)",
+            "MemberOfGroup(A, G)": "A struck the blows that killed B",
+            "MemberOfGroup(C, G)": "C was part of the mob throughout",
+            "CausesDeath(A, B)": "A struck the blows that killed B",
+            "IntentionToCauseDeath(A, B)": "intending to kill him",
+            "ActingInConcertOnDiscriminatoryGround(G, B, Caste)": "acting together because of B's caste"
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:22:45.256890+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 27.3,
+              "usage": {
+                "completion_tokens": 1087,
+                "prompt_tokens": 1776,
+                "total_tokens": 2863,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 873,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.286972466,
+                "prompt_time": 0.077998303,
+                "completion_time": 2.24042346,
+                "total_time": 2.318421763
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-001": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "ImminentlyDangerousAct(A)",
+            "KnowledgeOfProbabilityOfDeath(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A and B had a loud quarrel over a land boundary last week.",
+            "Person(B)": "A and B had a loud quarrel over a land boundary last week.",
+            "CausesDeath(A, B)": "A stabbed him in the chest intending to kill him. B died on the spot.",
+            "IntentionToCauseDeath(A, B)": "A stabbed him in the chest intending to kill him.",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)": "A stabbed him in the chest intending to kill him. B died on the spot.",
+            "ImminentlyDangerousAct(A)": "A stabbed him in the chest.",
+            "KnowledgeOfProbabilityOfDeath(A)": "A stabbed him in the chest intending to kill him."
+          },
+          "precision": 0.571,
+          "recall": 0.667,
+          "f1": 0.615,
+          "missed": [
+            "~GraveAndSuddenProvocation(B, A)",
+            "~SuddenFightUponSuddenQuarrel(A, B)"
+          ],
+          "extra": [
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "ImminentlyDangerousAct(A)",
+            "KnowledgeOfProbabilityOfDeath(A)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:23:05.683706+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 20.2,
+              "usage": {
+                "completion_tokens": 1514,
+                "prompt_tokens": 1804,
+                "total_tokens": 3318,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1309,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158108986,
+                "prompt_time": 0.071995247,
+                "completion_time": 3.147802991,
+                "total_time": 3.219798238
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-002": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "CausesDeath(A, Z)",
+            "IntentionToCauseDeath(A, Z)",
+            "VictimConsentsToRiskOfDeath(Z)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "Z, aged 16, begged A to help end his life",
+            "Person(Z)": "Z, aged 16, begged A to help end his life",
+            "CausesDeath(A, Z)": "A gave Z a lethal injection intending to cause his death.",
+            "IntentionToCauseDeath(A, Z)": "A gave Z a lethal injection intending to cause his death.",
+            "VictimConsentsToRiskOfDeath(Z)": "Z, aged 16, begged A to help end his life"
+          },
+          "precision": 1.0,
+          "recall": 0.833,
+          "f1": 0.909,
+          "missed": [
+            "~VictimAboveAge18(Z)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:23:29.022336+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 23.2,
+              "usage": {
+                "completion_tokens": 1309,
+                "prompt_tokens": 1793,
+                "total_tokens": 3102,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1167,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.281384119,
+                "prompt_time": 0.08148752,
+                "completion_time": 2.7585089959999998,
+                "total_time": 2.8399965160000002
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-003": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "During an argument A pushed B",
+            "Person(B)": "During an argument A pushed B",
+            "CausesDeath(A, B)": "A pushed B, intending to hurt him. B fell, hit his head on the kerb and died",
+            "IntentionToCauseBodilyInjury(A, B)": "A pushed B, intending to hurt him"
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:23:51.139565+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 21.7,
+              "usage": {
+                "completion_tokens": 795,
+                "prompt_tokens": 1803,
+                "total_tokens": 2598,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 688,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.370037419,
+                "prompt_time": 0.074434618,
+                "completion_time": 1.652289853,
+                "total_time": 1.726724471
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-004": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "~GraveAndSuddenProvocation(B, A)"
+          ],
+          "rejected": [
+            {
+              "fact": "IntentionToCauseDeath(A,B)",
+              "reason": "positive intention fact cites negated intent; evidence needs review"
+            }
+          ],
+          "evidence": {
+            "Person(A)": "A fired three shots at B's head from close range, and B died",
+            "Person(B)": "A fired three shots at B's head from close range, and B died",
+            "CausesDeath(A, B)": "A fired three shots at B's head from close range, and B died",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)": "A fired three shots at B's head from close range, and B died",
+            "~GraveAndSuddenProvocation(B, A)": "Nor is it the case that B did anything to provoke A"
+          },
+          "precision": 0.8,
+          "recall": 0.667,
+          "f1": 0.727,
+          "missed": [
+            "IntentionToCauseDeath(A, B)",
+            "~ExceedsPrivateDefenceInGoodFaith(A)"
+          ],
+          "extra": [
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:24:10.428890+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 19.2,
+              "usage": {
+                "completion_tokens": 1255,
+                "prompt_tokens": 1777,
+                "total_tokens": 3032,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1054,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.319065259,
+                "prompt_time": 0.073221225,
+                "completion_time": 2.616786679,
+                "total_time": 2.690007904
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-005": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Person(C)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, C)",
+            "ImminentlyDangerousAct(A)",
+            "~GraveAndSuddenProvocation(B, A)",
+            "~GraveAndSuddenProvocation(C, A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A had planned for days to kill C",
+            "Person(B)": "the bullet killed B",
+            "Person(C)": "kill C",
+            "CausesDeath(A, B)": "the bullet killed B",
+            "IntentionToCauseDeath(A, C)": "A had planned for days to kill C",
+            "ImminentlyDangerousAct(A)": "A fired at C in a busy street",
+            "~GraveAndSuddenProvocation(B, A)": "Neither B nor C, nor anyone else, had provoked A in any way",
+            "~GraveAndSuddenProvocation(C, A)": "Neither B nor C, nor anyone else, had provoked A in any way"
+          },
+          "precision": 0.75,
+          "recall": 0.667,
+          "f1": 0.706,
+          "missed": [
+            "DeathOfOtherPersonByMistakeOrAccident(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "~GraveAndSuddenProvocation(A, A)"
+          ],
+          "extra": [
+            "ImminentlyDangerousAct(A)",
+            "IntentionToCauseDeath(A, C)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:24:34.857617+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 24.4,
+              "usage": {
+                "completion_tokens": 1427,
+                "prompt_tokens": 1780,
+                "total_tokens": 3207,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1238,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.378248213,
+                "prompt_time": 0.106762623,
+                "completion_time": 2.973851319,
+                "total_time": 3.080613942
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-006": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "WithoutLawfulExcuse(A)",
+            "GraveAndSuddenProvocation(B, A)",
+            "SuddenFightUponSuddenQuarrel(A, B)"
+          ],
+          "rejected": [
+            {
+              "fact": "~WithoutIntentionOfMoreHarmThanNecessary(A)",
+              "reason": "negated fact, but the evidence quote contains no negation"
+            }
+          ],
+          "evidence": {
+            "Person(A)": "B punched A",
+            "Person(B)": "B punched A",
+            "CausesDeath(A, B)": "and B died",
+            "IntentionToCauseDeath(A, B)": "to make sure he never attacks me again",
+            "IntentionToCauseBodilyInjury(A, B)": "A then stabbed B five more times",
+            "WithoutLawfulExcuse(A)": "A clearly intended to do far more harm than was needed to defend himself",
+            "GraveAndSuddenProvocation(B, A)": "B punched A",
+            "SuddenFightUponSuddenQuarrel(A, B)": "scuffle"
+          },
+          "precision": 0.5,
+          "recall": 0.8,
+          "f1": 0.615,
+          "missed": [
+            "~WithoutIntentionOfMoreHarmThanNecessary(A)"
+          ],
+          "extra": [
+            "GraveAndSuddenProvocation(B, A)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "SuddenFightUponSuddenQuarrel(A, B)",
+            "WithoutLawfulExcuse(A)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:25:00.501107+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 25.6,
+              "usage": {
+                "completion_tokens": 2052,
+                "prompt_tokens": 1789,
+                "total_tokens": 3841,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1845,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369257602,
+                "prompt_time": 0.070613503,
+                "completion_time": 4.311600199,
+                "total_time": 4.382213702
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-007": {
+          "extracted": [
+            "Person(A)",
+            "Person(Z)",
+            "IntentionToCauseDeath(A, Z)",
+            "CausesDeath(A, Z)",
+            "VictimConsentsToRiskOfDeath(Z)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A shot Z",
+            "Person(Z)": "Z, a first-year college student",
+            "IntentionToCauseDeath(A, Z)": "A shot Z intending to kill him",
+            "CausesDeath(A, Z)": "Z died",
+            "VictimConsentsToRiskOfDeath(Z)": "freely consented to die"
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "missed": [],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "INSUFFICIENT_INFORMATION",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:25:25.192904+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 24.6,
+              "usage": {
+                "completion_tokens": 825,
+                "prompt_tokens": 1786,
+                "total_tokens": 2611,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 721,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.16205311,
+                "prompt_time": 0.074923443,
+                "completion_time": 1.7084868119999999,
+                "total_time": 1.7834102550000002
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-008": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)",
+            "GraveAndSuddenProvocation(B, A)",
+            "WithoutPremeditation(A)",
+            "WithoutIntentionOfMoreHarmThanNecessary(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A shot B dead, intending to kill him",
+            "Person(B)": "A shot B dead, intending to kill him",
+            "CausesDeath(A, B)": "A shot B dead, intending to kill him",
+            "IntentionToCauseDeath(A, B)": "A shot B dead, intending to kill him",
+            "GraveAndSuddenProvocation(B, A)": "B attacked A first with an iron rod",
+            "WithoutPremeditation(A)": "Both agree there was no prior planning",
+            "WithoutIntentionOfMoreHarmThanNecessary(A)": "A did not mean to do more harm than he thought necessary"
+          },
+          "precision": 0.857,
+          "recall": 0.75,
+          "f1": 0.8,
+          "missed": [
+            "ExceedsPrivateDefenceInGoodFaith(A)",
+            "~ExceedsPrivateDefenceInGoodFaith(A)"
+          ],
+          "extra": [
+            "GraveAndSuddenProvocation(B, A)"
+          ],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "CONFLICTING",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:25:49.553144+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 24.3,
+              "usage": {
+                "completion_tokens": 1744,
+                "prompt_tokens": 1807,
+                "total_tokens": 3551,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1571,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.158696916,
+                "prompt_time": 0.084407703,
+                "completion_time": 3.62910825,
+                "total_time": 3.713515953
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-009": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)",
+            "IntentionToCauseBodilyInjury(A, B)",
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A, a guard employed by a private security company",
+            "Person(B)": "B walking away from a shop",
+            "CausesDeath(A, B)": "fired at B's chest, inflicting an injury that was sufficient in the ordinary course of nature to cause death. B died.",
+            "BodilyInjurySufficientInOrdinaryCourse(A, B)": "fired at B's chest, inflicting an injury that was sufficient in the ordinary course of nature to cause death.",
+            "IntentionToCauseBodilyInjury(A, B)": "fired at B's chest, inflicting an injury that was sufficient in the ordinary course of nature to cause death.",
+            "IntentionToCauseDeath(A, B)": "fired at B's chest, inflicting an injury that was sufficient in the ordinary course of nature to cause death. B died."
+          },
+          "precision": 0.833,
+          "recall": 0.714,
+          "f1": 0.769,
+          "missed": [
+            "GoodFaithBeliefLawfulAndNecessary(A)",
+            "~PublicServantAdvancingJustice(A)"
+          ],
+          "extra": [
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:26:25.290007+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 35.7,
+              "usage": {
+                "completion_tokens": 1604,
+                "prompt_tokens": 1810,
+                "total_tokens": 3414,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1384,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.317166019,
+                "prompt_time": 0.071334646,
+                "completion_time": 3.326802432,
+                "total_time": 3.398137078
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-010": {
+          "extracted": [
+            "Person(B)",
+            "Person(A)",
+            "GraveAndSuddenProvocation(B, A)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "GraveAndSuddenProvocation(B, A)": "This was a grave and sudden provocation.",
+            "CausesDeath(A, B)": "came back with an axe and killed B",
+            "IntentionToCauseDeath(A, B)": "intending to kill him",
+            "Person(A)": "(declared actor)",
+            "Person(B)": "(declared actor)"
+          },
+          "precision": 1.0,
+          "recall": 0.833,
+          "f1": 0.909,
+          "missed": [
+            "~DeprivedOfSelfControl(A)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "INSUFFICIENT_INFORMATION",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:26:38.148383+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 12.8,
+              "usage": {
+                "completion_tokens": 980,
+                "prompt_tokens": 1793,
+                "total_tokens": 2773,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 896,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1536
+                },
+                "queue_time": 0.370128266,
+                "prompt_time": 0.012225102,
+                "completion_time": 2.042479363,
+                "total_time": 2.054704465
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-011": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "WithoutLawfulExcuse(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A took B's mobile phone",
+            "Person(B)": "While B was asleep",
+            "WithoutLawfulExcuse(A)": "without his consent"
+          },
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "missed": [],
+          "extra": [
+            "WithoutLawfulExcuse(A)"
+          ],
+          "verdict_from_extracted_facts": "OUT_OF_SCOPE",
+          "gold": "OUT_OF_SCOPE",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:26:49.346792+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 11.1,
+              "usage": {
+                "completion_tokens": 1108,
+                "prompt_tokens": 1760,
+                "total_tokens": 2868,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1047,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1536
+                },
+                "queue_time": 0.158332768,
+                "prompt_time": 0.0113711,
+                "completion_time": 2.347594409,
+                "total_time": 2.358965509
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-012": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "~IntentionToCauseDeath(A, B)",
+            "~IntentionToCauseBodilyInjury(A, B)",
+            "~KnowsInjuryLikelyToCauseDeath(A, B)",
+            "~KnowledgeOfProbabilityOfDeath(A)",
+            "ImminentlyDangerousAct(A)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A was driving at 90 km/h in a 40 km/h zone while checking his phone.",
+            "Person(B)": "hit B, who died.",
+            "CausesDeath(A, B)": "hit B, who died.",
+            "~IntentionToCauseDeath(A, B)": "A did not intend to kill or injure anyone",
+            "~IntentionToCauseBodilyInjury(A, B)": "A did not intend to kill or injure anyone",
+            "~KnowsInjuryLikelyToCauseDeath(A, B)": "did not know that his driving would in all probability cause death",
+            "~KnowledgeOfProbabilityOfDeath(A)": "did not know that his driving would in all probability cause death",
+            "ImminentlyDangerousAct(A)": "A was driving at 90 km/h in a 40 km/h zone while checking his phone."
+          },
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857,
+          "missed": [],
+          "extra": [
+            "ImminentlyDangerousAct(A)",
+            "~KnowsInjuryLikelyToCauseDeath(A, B)"
+          ],
+          "verdict_from_extracted_facts": "CONTRADICTED",
+          "gold": "CONTRADICTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:27:01.242664+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 11.9,
+              "usage": {
+                "completion_tokens": 1309,
+                "prompt_tokens": 1792,
+                "total_tokens": 3101,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1076,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.369751971,
+                "prompt_time": 0.073596528,
+                "completion_time": 2.711197468,
+                "total_time": 2.784793996
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-013": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "DishonestlyConcealsFact(A, B, Mortgage)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money20Lakh)",
+            "~Deceives(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A sold a plot of land to B for ₹20 lakh",
+            "Person(B)": "A sold a plot of land to B for ₹20 lakh",
+            "DishonestlyConcealsFact(A, B, Mortgage)": "A knew the plot was already mortgaged to a bank and dishonestly kept this from B",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money20Lakh)": "so that B would pay",
+            "~Deceives(A, B)": "A never said a single false word"
+          },
+          "precision": 0.4,
+          "recall": 0.5,
+          "f1": 0.444,
+          "missed": [
+            "DishonestlyConcealsFact(A, B, PriorMortgage)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money)"
+          ],
+          "extra": [
+            "DishonestlyConcealsFact(A, B, Mortgage)",
+            "FraudulentlyOrDishonestlyInducesDelivery(A, B, Money20Lakh)",
+            "~Deceives(A, B)"
+          ],
+          "verdict_from_extracted_facts": "CONFLICTING",
+          "gold": "SUPPORTED",
+          "correct": false,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:27:20.501077+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 19.2,
+              "usage": {
+                "completion_tokens": 967,
+                "prompt_tokens": 1791,
+                "total_tokens": 2758,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 818,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.318465785,
+                "prompt_time": 0.081558024,
+                "completion_time": 2.020556745,
+                "total_time": 2.102114769
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-014": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "Person(C)",
+            "CausesDeath(C, B)",
+            "IntentionToCauseDeath(C, B)",
+            "ImminentlyDangerousAct(C)",
+            "~IntentionToCauseDeath(A, B)",
+            "~CausesDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A and C went to B's shop together",
+            "Person(B)": "A and C went to B's shop together",
+            "Person(C)": "A and C went to B's shop together",
+            "CausesDeath(C, B)": "shot B dead",
+            "IntentionToCauseDeath(C, B)": "intending to kill him",
+            "ImminentlyDangerousAct(C)": "pulled out a gun A did not know he had and shot B dead",
+            "~IntentionToCauseDeath(A, B)": "had no plan or shared intention with C to harm B",
+            "~CausesDeath(A, B)": "A did not touch B"
+          },
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857,
+          "missed": [],
+          "extra": [
+            "ImminentlyDangerousAct(C)",
+            "~IntentionToCauseDeath(A, B)"
+          ],
+          "verdict_from_extracted_facts": "CONTRADICTED",
+          "gold": "CONTRADICTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:39:36.830614+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 736.3,
+              "usage": {
+                "completion_tokens": 1340,
+                "prompt_tokens": 1793,
+                "total_tokens": 3133,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 1157,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.28690656,
+                "prompt_time": 0.075058718,
+                "completion_time": 2.766982865,
+                "total_time": 2.842041583
+              },
+              "valid_json": true
+            }
+          ]
+        },
+        "HARD-015": {
+          "extracted": [
+            "Person(A)",
+            "Person(B)",
+            "CausesDeath(A, B)",
+            "IntentionToCauseDeath(A, B)"
+          ],
+          "rejected": [],
+          "evidence": {
+            "Person(A)": "A mixed rat poison into B's tea intending to kill him",
+            "Person(B)": "A mixed rat poison into B's tea intending to kill him",
+            "CausesDeath(A, B)": "B died that night",
+            "IntentionToCauseDeath(A, B)": "A mixed rat poison into B's tea intending to kill him"
+          },
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.889,
+          "missed": [
+            "~GraveAndSuddenProvocation(B, A)"
+          ],
+          "extra": [],
+          "verdict_from_extracted_facts": "SUPPORTED",
+          "gold": "SUPPORTED",
+          "correct": true,
+          "unsafe_supported": false,
+          "llm_calls": 1,
+          "clarification_rounds": [],
+          "calls": [
+            {
+              "captured_at": "2026-11-29T07:52:44.232512+00:00",
+              "provider": "groq",
+              "model": "openai/gpt-oss-120b",
+              "model_reported": "openai/gpt-oss-120b",
+              "temperature": 0,
+              "max_completion_tokens": 16384,
+              "finish_reason": "stop",
+              "json_mode": true,
+              "seconds": 787.3,
+              "usage": {
+                "completion_tokens": 891,
+                "prompt_tokens": 1772,
+                "total_tokens": 2663,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 789,
+                  "rejected_prediction_tokens": null
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": null,
+                  "cached_tokens": 1536
+                },
+                "queue_time": 0.158909351,
+                "prompt_time": 0.092817721,
+                "completion_time": 1.886721798,
+                "total_time": 1.979539519
+              },
+              "valid_json": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

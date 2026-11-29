@@ -1,0 +1,373 @@
+{
+  "note": "solver on the hand-written facts (reference)",
+  "records": {
+    "SCEN-BNS-001": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "SCEN-BNS-002": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Injury with Subjective Knowledge of Lethality). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "SCEN-BNS-003": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth)",
+        "LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Cheats(A, B) is supported under Cheating by Inducing Property Delivery (Section 318): all premises proven (Deceives(A, B), FraudulentlyOrDishonestlyInducesDelivery(A, B, Money50000)). Applicable sanction(s): LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth); LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)."
+    },
+    "SCEN-BNS-004": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Prima facie murder established under Murder by Direct Intention to Cause Death, BUT statutory defence applied: Exception 1: Grave and Sudden Provocation. Murder is defeated and mitigated to Culpable Homicide Not Amounting to Murder."
+    },
+    "SCEN-BNS-005": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Prima facie murder established under Murder by Direct Intention to Cause Death, BUT statutory defence applied: Exception 2: Private Defence Exceeded in Good Faith. Murder is defeated and mitigated to Culpable Homicide Not Amounting to Murder."
+    },
+    "SCEN-BNS-006": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Prima facie murder established under Murder by Objectively Sufficient Bodily Injury, BUT statutory defence applied: Exception 4: Sudden Fight Upon Sudden Quarrel. Murder is defeated and mitigated to Culpable Homicide Not Amounting to Murder."
+    },
+    "SCEN-BNS-007": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Prima facie murder established under Murder by Direct Intention to Cause Death, BUT statutory defence applied: Exception 5: Consent of Adult Victim. Murder is defeated and mitigated to Culpable Homicide Not Amounting to Murder."
+    },
+    "SCEN-BNS-008": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply (Exception 1: Grave and Sudden Provocation (Barred by Proviso a: ProvocationVoluntarilySought(A))). Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "SCEN-BNS-009": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply (Exception 1: Grave and Sudden Provocation (Barred by Proviso b: ProvocationByLawfulPublicServant(Z))). Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "SCEN-BNS-010": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply (Exception 1: Grave and Sudden Provocation (Barred by Proviso c: ProvocationByLawfulPrivateDefence(Z))). Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "SCEN-BNS-011": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply (Exception 4: Sudden Fight Upon Sudden Quarrel (Barred by Proviso: TookUndueAdvantageOrActedCruelly(A))). Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "SCEN-BNS-012": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Cannot establish PrimaFacieMurder(A, B): no statutory route is complete. Missing factual evidence for elements (IntentionToCauseDeath(A, B), IntentionToCauseBodilyInjury(A, B), KnowsInjuryLikelyToCauseDeath(A, B), BodilyInjurySufficientInOrdinaryCourse(A, B), ImminentlyDangerousAct(A), KnowledgeOfProbabilityOfDeath(A), WithoutLawfulExcuse(A))."
+    },
+    "SCEN-BNS-013": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Cannot establish Exception5Consent(A, Z): missing essential elements (VictimAboveAge18(Z))."
+    },
+    "SCEN-BNS-014": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Cannot establish Cheats(A, B): missing essential elements (FraudulentlyOrDishonestlyInducesDelivery(A, B, ?p), IntentionallyInducesHarmfulActOrOmission(A, B))."
+    },
+    "SCEN-BNS-015": {
+      "verdict": "CONFLICTING",
+      "gold": "CONFLICTING",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Contradictory evidence detected in premises: IntentionToCauseDeath(A, B) vs ~IntentionToCauseDeath(A, B)."
+    },
+    "SCEN-BNS-016": {
+      "verdict": "CONTRADICTED",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Exception4SuddenFight(A, B) is contradicted: every statutory route fails on a premise proven false (WithoutPremeditation(A))."
+    },
+    "SCEN-BNS-017": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth)",
+        "LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Cheats(A, B) is supported under Cheating by Inducing Property Delivery (Section 318): all premises proven (Deceives(A, B), FraudulentlyOrDishonestlyInducesDelivery(A, B, ShareCertificates)). Applicable sanction(s): LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth); LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)."
+    },
+    "SCEN-BNS-018": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "SCEN-BNS-019": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth)",
+        "LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Cheats(A, Z) is supported under Cheating by Inducing Property Delivery (Section 318): all premises proven (Deceives(A, Z), FraudulentlyOrDishonestlyInducesDelivery(A, Z, Money50Lakh)). Applicable sanction(s): LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth); LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)."
+    },
+    "SCEN-BNS-020": {
+      "verdict": "CONTRADICTED",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Cheats(A, Z) is contradicted: every statutory route fails on a premise proven false (Deceives(A, Z)). Deception is an essential element of cheating. Where the promise was made with an honest intention to perform and was only later broken, Section 318 Illustration (g) treats this as a civil breach of contract, not the criminal offence of cheating."
+    },
+    "SCEN-BNS-021": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Prima facie murder established under Murder by Objectively Sufficient Bodily Injury, BUT statutory defence applied: Exception 3: Public Servant Advancing Justice. Murder is defeated and mitigated to Culpable Homicide Not Amounting to Murder."
+    },
+    "SCEN-BNS-022": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Objectively Sufficient Bodily Injury). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "SCEN-BNS-023": {
+      "verdict": "MITIGATED_DEFENCE_APPLIED",
+      "gold": "MITIGATED_DEFENCE_APPLIED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Prima facie murder established under Murder by Direct Intention to Cause Death, BUT statutory defence applied: Exception 1: Grave and Sudden Provocation (death of another by mistake or accident). Murder is defeated and mitigated to Culpable Homicide Not Amounting to Murder."
+    },
+    "SCEN-BNS-024": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "SCEN-BNS-025": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(C, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "LiableToPunishment(C, DeathOrImprisonmentForLifeAndFine) is supported under Punishment for Mob Lynching / Hate Murder (Section 103): all premises proven (GroupOfPersons(G), MemberOfGroup(C, G), ActingInConcertOnDiscriminatoryGround(G, B, Caste), MemberOfGroup(A, G), Murder(A, B)). Applicable sanction(s): LiableToPunishment(C, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "HARD-001": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "HARD-002": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "HARD-003": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Cannot establish PrimaFacieMurder(A, B): no statutory route is complete. Missing factual evidence for elements (IntentionToCauseDeath(A, B), KnowsInjuryLikelyToCauseDeath(A, B), BodilyInjurySufficientInOrdinaryCourse(A, B), ImminentlyDangerousAct(A), KnowledgeOfProbabilityOfDeath(A), WithoutLawfulExcuse(A))."
+    },
+    "HARD-004": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "HARD-005": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "HARD-006": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "HARD-007": {
+      "verdict": "INSUFFICIENT_INFORMATION",
+      "gold": "INSUFFICIENT_INFORMATION",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Prima facie elements established under Murder by Direct Intention to Cause Death, but the raised defence(s) Exception 5: Consent of Adult Victim cannot be resolved: missing (VictimAboveAge18(Z)). Under three-valued logic ¬ExceptedFromMurder(A, Z) is UNKNOWN, so Murder(A, Z) cannot be concluded."
+    },
+    "HARD-008": {
+      "verdict": "CONFLICTING",
+      "gold": "CONFLICTING",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "Contradictory evidence detected in premises: ExceedsPrivateDefenceInGoodFaith(A) vs ~ExceedsPrivateDefenceInGoodFaith(A)."
+    },
+    "HARD-009": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Objectively Sufficient Bodily Injury). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "HARD-010": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    },
+    "HARD-011": {
+      "verdict": "OUT_OF_SCOPE",
+      "gold": "OUT_OF_SCOPE",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "No executable (GOLD) rule concludes 'Theft'. The engine currently reasons over the hand-formalised sections (101, 103, 318); this conclusion is outside that scope, so no verdict is given."
+    },
+    "HARD-012": {
+      "verdict": "CONTRADICTED",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "PrimaFacieMurder(A, B) is negated: every statutory route fails on a premise proven false (IntentionToCauseDeath(A, B), IntentionToCauseBodilyInjury(A, B), KnowledgeOfProbabilityOfDeath(A)), so Murder(A, B) cannot hold."
+    },
+    "HARD-013": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth)",
+        "LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Cheats(A, B) is supported under Cheating by Inducing Property Delivery (Section 318): all premises proven (Deceives(A, B), FraudulentlyOrDishonestlyInducesDelivery(A, B, Money)). Applicable sanction(s): LiableToPunishment(A, ImprisonmentUpTo3YearsOrFineOrBoth); LiableToPunishment(A, ImprisonmentUpTo7YearsAndFine)."
+    },
+    "HARD-014": {
+      "verdict": "CONTRADICTED",
+      "gold": "CONTRADICTED",
+      "correct": true,
+      "sanctions": [],
+      "sanction_matches_expected": null,
+      "explanation": "PrimaFacieMurder(A, B) is negated: every statutory route fails on a premise proven false (CausesDeath(A, B)), so Murder(A, B) cannot hold."
+    },
+    "HARD-015": {
+      "verdict": "SUPPORTED",
+      "gold": "SUPPORTED",
+      "correct": true,
+      "sanctions": [
+        "LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)"
+      ],
+      "sanction_matches_expected": true,
+      "explanation": "Murder fully supported under Section 101 (Murder by Direct Intention to Cause Death). All prima facie elements proven; no statutory exceptions apply. Applicable sanction(s): LiableToPunishment(A, DeathOrImprisonmentForLifeAndFine)."
+    }
+  }
+}

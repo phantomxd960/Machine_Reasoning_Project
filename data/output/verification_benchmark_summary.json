@@ -1,6 +1,6 @@
 {
-  "total_scenarios_evaluated": 20,
-  "ground_truth_matches": 20,
+  "total_scenarios_evaluated": 25,
+  "ground_truth_matches": 25,
   "verification_accuracy_pct": 100.0,
   "category_breakdown": {
     "STRAIGHTFORWARD": {
@@ -9,13 +9,13 @@
       "accuracy_pct": 100.0
     },
     "STATUTORY_EXCEPTION": {
-      "total": 4,
-      "correct": 4,
+      "total": 6,
+      "correct": 6,
       "accuracy_pct": 100.0
     },
     "PROVISO_OVERRIDE": {
-      "total": 4,
-      "correct": 4,
+      "total": 6,
+      "correct": 6,
       "accuracy_pct": 100.0
     },
     "MISSING_FACTS": {
@@ -29,8 +29,8 @@
       "accuracy_pct": 100.0
     },
     "MULTI_PROVISION": {
-      "total": 3,
-      "correct": 3,
+      "total": 4,
+      "correct": 4,
       "accuracy_pct": 100.0
     },
     "UNSUPPORTED_CONCLUSION": {
@@ -40,16 +40,16 @@
     }
   },
   "verdict_distribution": {
-    "SUPPORTED": 10,
-    "MITIGATED_DEFENCE_APPLIED": 4,
+    "SUPPORTED": 13,
+    "MITIGATED_DEFENCE_APPLIED": 6,
     "INSUFFICIENT_INFORMATION": 3,
     "CONFLICTING": 1,
     "CONTRADICTED": 2
   },
   "failed_scenarios": [],
   "sanction_checks": {
-    "scenarios_with_expected_punishment": 10,
-    "expected_punishment_derived": 10
+    "scenarios_with_expected_punishment": 13,
+    "expected_punishment_derived": 13
   },
   "fact_warnings": 0,
   "all_passed": true

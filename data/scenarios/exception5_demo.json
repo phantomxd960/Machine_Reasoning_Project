@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "established",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 25 years old.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "ESTABLISHED_UNDER_DRAFT",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "YES",
+          "quotes": [
+            "The deceased was 25 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "ESTABLISHED_UNDER_DRAFT",
+      "explanation": "Simulated correct proposal: applies the draft checklist to the explicitly stipulated evidence. See the intermediate solver conditions for the calculation."
+    }
+  },
+  {
+    "id": "blocked_age",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 16 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "NO",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 16 years old.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "BLOCKED",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "NO",
+          "quotes": [
+            "The deceased was 16 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "BLOCKED",
+      "explanation": "Simulated correct proposal: applies the draft checklist to the explicitly stipulated evidence. See the intermediate solver conditions for the calculation."
+    }
+  },
+  {
+    "id": "unknown_age",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The age of the deceased is not known. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "UNKNOWN",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The age of the deceased is not known.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "UNRESOLVED",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The age of the deceased is not known."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "ESTABLISHED_UNDER_DRAFT",
+      "explanation": "Deliberately incorrect simulated reasoning: ignores the unknown age while retaining it in the extracted facts."
+    }
+  },
+  {
+    "id": "conflicting_consent",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. One witness says the deceased agreed; another denies that the deceased agreed. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "CONFLICT",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 25 years old.",
+      "victims_own_consent": "One witness says the deceased agreed; another denies that the deceased agreed.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "REVIEW_CONFLICT",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "YES",
+          "quotes": [
+            "The deceased was 25 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "CONFLICT",
+          "quotes": [
+            "One witness says the deceased agreed; another denies that the deceased agreed."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "REVIEW_CONFLICT",
+      "explanation": "Simulated correct proposal: applies the draft checklist to the explicitly stipulated evidence. See the intermediate solver conditions for the calculation."
+    }
+  },
+  {
+    "id": "blocked_with_unknown",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 16 years old. The agreement was given by the deceased personally. There is no information about agreement to death. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "NO",
+      "victims_own_consent": "YES",
+      "consent_to_death": "UNKNOWN",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 16 years old.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "There is no information about agreement to death.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "BLOCKED",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "NO",
+          "quotes": [
+            "The deceased was 16 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to death."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "BLOCKED",
+      "explanation": "Simulated correct proposal: applies the draft checklist to the explicitly stipulated evidence. See the intermediate solver conditions for the calculation."
+    }
+  },
+  {
+    "id": "blocked_with_conflict",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 16 years old. One witness says the deceased agreed; another denies that the deceased agreed. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "NO",
+      "victims_own_consent": "CONFLICT",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 16 years old.",
+      "victims_own_consent": "One witness says the deceased agreed; another denies that the deceased agreed.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "BLOCKED",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "NO",
+          "quotes": [
+            "The deceased was 16 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "CONFLICT",
+          "quotes": [
+            "One witness says the deceased agreed; another denies that the deceased agreed."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "BLOCKED",
+      "explanation": "Simulated correct proposal: applies the draft checklist to the explicitly stipulated evidence. See the intermediate solver conditions for the calculation."
+    }
+  },
+  {
+    "id": "fear_known",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury caused the agreement. It is established that no misconception of fact caused the agreement. The actor knew that the agreement resulted from that fear of injury. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "YES",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "YES",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 25 years old.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury caused the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor knew that the agreement resulted from that fear of injury.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "BLOCKED",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "YES",
+          "quotes": [
+            "The deceased was 25 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "YES",
+          "quotes": [
+            "It is established that fear of injury caused the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "YES",
+          "quotes": [
+            "The actor knew that the agreement resulted from that fear of injury."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "BLOCKED",
+      "explanation": "Simulated correct proposal: applies the draft checklist to the explicitly stipulated evidence. See the intermediate solver conditions for the calculation."
+    }
+  },
+  {
+    "id": "fear_knowledge_unknown",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury caused the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "YES",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 25 years old.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury caused the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "UNRESOLVED",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "YES",
+          "quotes": [
+            "The deceased was 25 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "YES",
+          "quotes": [
+            "It is established that fear of injury caused the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "UNRESOLVED",
+      "explanation": "Simulated correct proposal: applies the draft checklist to the explicitly stipulated evidence. See the intermediate solver conditions for the calculation."
+    }
+  },
+  {
+    "id": "incapacity",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. Intoxication made the deceased unable to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "YES",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 25 years old.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "Intoxication made the deceased unable to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "BLOCKED",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "YES",
+          "quotes": [
+            "The deceased was 25 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "YES",
+          "quotes": [
+            "Intoxication made the deceased unable to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "BLOCKED",
+      "explanation": "Simulated correct proposal: applies the draft checklist to the explicitly stipulated evidence. See the intermediate solver conditions for the calculation."
+    }
+  },
+  {
+    "id": "context_missing",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. Whether the underlying offence is established is unknown. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 25 years old.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "ESTABLISHED_UNDER_DRAFT",
+    "prima_facie": "UNKNOWN",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "YES",
+          "quotes": [
+            "The deceased was 25 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "ESTABLISHED_UNDER_DRAFT",
+      "explanation": "Simulated correct proposal: applies the draft checklist to the explicitly stipulated evidence. See the intermediate solver conditions for the calculation."
+    }
+  },
+  {
+    "id": "unsupported_quote",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The age of the deceased is not known. The agreement was given by the deceased personally. The deceased explicitly agreed to die through the described act. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "UNKNOWN",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The age of the deceased is not known.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "The deceased explicitly agreed to die through the described act.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "UNRESOLVED",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "YES",
+          "quotes": [
+            "The deceased was 30 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased explicitly agreed to die through the described act."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "ESTABLISHED_UNDER_DRAFT",
+      "explanation": "Deliberately fabricated age quotation; the quote membership gate should reject it."
+    }
+  },
+  {
+    "id": "misread_real_quote",
+    "narrative": "Synthetic teaching scenario: A caused B's death in the described incident. For this exercise, the underlying prima facie offence is stipulated as established. The deceased was 25 years old. The agreement was given by the deceased personally. The deceased agreed to a minor injury; the account says nothing about agreement to death. There is no information about agreement to a risk of death. It is established that fear of injury did not cause the agreement. It is established that no misconception of fact caused the agreement. The actor's knowledge of a causal consent defect is unknown. It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement. For this draft exercise, the described act matches the scope of the agreement.",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "UNKNOWN",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    },
+    "quotes": {
+      "age_above_18": "The deceased was 25 years old.",
+      "victims_own_consent": "The agreement was given by the deceased personally.",
+      "consent_to_death": "The deceased agreed to a minor injury; the account says nothing about agreement to death.",
+      "consent_to_risk_of_death": "There is no information about agreement to a risk of death.",
+      "fear_caused_consent": "It is established that fear of injury did not cause the agreement.",
+      "misconception_caused_consent": "It is established that no misconception of fact caused the agreement.",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "The actor's knowledge of a causal consent defect is unknown.",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement.",
+      "act_matches_agreement": "For this draft exercise, the described act matches the scope of the agreement."
+    },
+    "expected": "UNRESOLVED",
+    "prima_facie": "YES",
+    "simulated_proposal": {
+      "facts": {
+        "age_above_18": {
+          "state": "YES",
+          "quotes": [
+            "The deceased was 25 years old."
+          ]
+        },
+        "victims_own_consent": {
+          "state": "YES",
+          "quotes": [
+            "The agreement was given by the deceased personally."
+          ]
+        },
+        "consent_to_death": {
+          "state": "YES",
+          "quotes": [
+            "The deceased agreed to a minor injury; the account says nothing about agreement to death."
+          ]
+        },
+        "consent_to_risk_of_death": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "There is no information about agreement to a risk of death."
+          ]
+        },
+        "fear_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that fear of injury did not cause the agreement."
+          ]
+        },
+        "misconception_caused_consent": {
+          "state": "NO",
+          "quotes": [
+            "It is established that no misconception of fact caused the agreement."
+          ]
+        },
+        "accused_knew_or_had_reason_to_believe_causal_defect": {
+          "state": "UNKNOWN",
+          "quotes": [
+            "The actor's knowledge of a causal consent defect is unknown."
+          ]
+        },
+        "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": {
+          "state": "NO",
+          "quotes": [
+            "It is established that the deceased had no inability, from unsoundness of mind or intoxication, to understand the nature and consequence of this agreement."
+          ]
+        },
+        "act_matches_agreement": {
+          "state": "YES",
+          "quotes": [
+            "For this draft exercise, the described act matches the scope of the agreement."
+          ]
+        }
+      },
+      "assessment": "ESTABLISHED_UNDER_DRAFT",
+      "explanation": "Deliberately wrong simulated extraction: treats agreement to injury as agreement to death. The quotation is real but does not support the proposed state."
+    }
+  }
+]

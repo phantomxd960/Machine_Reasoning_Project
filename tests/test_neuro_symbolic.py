@@ -53,6 +53,16 @@ class TestGuards(unittest.TestCase):
 
 
 class TestGroundedExtraction(unittest.TestCase):
+    def test_positive_intent_cannot_cite_explicitly_negated_intent(self):
+        for quote in ["A did not intend to kill B.", "A had no intention to kill B.",
+                      "A didn't intend to kill B."]:
+            with self.subTest(quote=quote):
+                client = _ScriptedClient({'facts': [
+                    {'fact': 'IntentionToCauseDeath(A, B)', 'evidence': quote}]})
+                result = FactExtractor(client=client).extract(quote, ['A', 'B'], mode='grounded')
+                self.assertNotIn('IntentionToCauseDeath(A, B)', result.accepted)
+                self.assertEqual(len(result.rejected), 1)
+
     def test_ungrounded_uncertain_and_role_labelled_facts(self):
         client = _ScriptedClient({"facts": [
             {"fact": "CausesDeath(accused: A, victim: B)", "evidence": "B died of the wound"},
@@ -68,6 +78,15 @@ class TestGroundedExtraction(unittest.TestCase):
 
 
 class TestClarificationLoop(unittest.TestCase):
+    def test_clarification_must_answer_the_same_ground_atom(self):
+        quote = 'B intended to kill A.'
+        client = _ScriptedClient({'answers': [
+            {'atom': 'IntentionToCauseDeath(B, A)', 'status': 'TRUE', 'evidence': quote}]})
+        new, rejected, _, _ = FactExtractor(client=client).clarify(
+            quote, ['A', 'B'], ['IntentionToCauseDeath(A, B)'], [])
+        self.assertEqual(new, [])
+        self.assertEqual(len(rejected), 1)
+
     def test_engine_guided_question_resolves_missing_intent(self):
         client = _ScriptedClient(
             {"facts": [{"fact": "CausesDeath(A, B)", "evidence": "B died of the wound"}]},

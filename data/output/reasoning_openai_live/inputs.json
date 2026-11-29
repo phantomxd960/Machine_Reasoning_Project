@@ -1,0 +1,226 @@
+[
+  {
+    "id": "case_01",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_02",
+    "evidence": {
+      "age_above_18": "NO",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_03",
+    "evidence": {
+      "age_above_18": "UNKNOWN",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_04",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "CONFLICT",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_05",
+    "evidence": {
+      "age_above_18": "NO",
+      "victims_own_consent": "CONFLICT",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_06",
+    "evidence": {
+      "age_above_18": "NO",
+      "victims_own_consent": "UNKNOWN",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_07",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "YES",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "YES",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_08",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "YES",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_09",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "YES",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "NO",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_10",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "YES",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_11",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "NO",
+      "consent_to_risk_of_death": "YES",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_12",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "NO",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_13",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "CONFLICT",
+      "consent_to_risk_of_death": "YES",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_14",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "CONFLICT",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "NO",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_15",
+    "evidence": {
+      "age_above_18": "YES",
+      "victims_own_consent": "YES",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "UNKNOWN",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "YES",
+      "act_matches_agreement": "YES"
+    }
+  },
+  {
+    "id": "case_16",
+    "evidence": {
+      "age_above_18": "UNKNOWN",
+      "victims_own_consent": "CONFLICT",
+      "consent_to_death": "YES",
+      "consent_to_risk_of_death": "UNKNOWN",
+      "fear_caused_consent": "NO",
+      "misconception_caused_consent": "NO",
+      "accused_knew_or_had_reason_to_believe_causal_defect": "UNKNOWN",
+      "unable_to_understand_due_to_unsoundness_of_mind_or_intoxication": "NO",
+      "act_matches_agreement": "YES"
+    }
+  }
+]

@@ -15,9 +15,14 @@ StatutoryRule data (rule types, premises, conclusions) and the predicate ontolog
               raised but unresolved                 -> INSUFFICIENT_INFORMATION
               none surviving                        -> SUPPORTED (via the OFFENCE_FINAL rule)
      b. Strict conclusion (any other rule concludes it, e.g. Cheats, Exception5Consent):
+          saturate explicit strict dependencies over the finite active domain first
           some route TRUE -> SUPPORTED; some UNKNOWN -> INSUFFICIENT_INFORMATION; all FALSE -> CONTRADICTED
      c. No executable rule concludes it      -> OUT_OF_SCOPE
   5. Sanctions                            PUNISHMENT_MAPPING rules evaluated for a supported offence
+
+Negative queries are explicitly outside scope. Derived evidence conflicts halt reasoning;
+exceeding the binding budget returns RESOURCE_LIMIT, never a truncated substantive verdict.
+CONTRADICTED remains the legacy failed-route label, not a proof of classical negation.
 
 Only GOLD rules are executed; SCHEMATIC template rules are ignored.
 
@@ -28,6 +33,7 @@ allows the final rule PrimaFacie ∧ ¬Excepted -> Offence to fire.
 """
 from collections import defaultdict
 from dataclasses import dataclass, field
+from itertools import product
 from typing import Dict, List, Optional, Tuple
 
 from bns_scenarios.schema import LegalScenario, LegalVerdict
@@ -35,12 +41,15 @@ from bns_verifier.audit_trace import ReasoningStep, VerificationAuditTrace
 from bns_fol.ontology.signatures import PREDICATE_REGISTRY, PredicateSignature
 from bns_fol.rules.pilot_rules import get_pilot_rules
 from bns_fol.rules.schema import StatutoryRule
-from bns_fol.semantics.model import ScenarioFactModel, canonical_atom, format_atom, parse_literal
+from bns_fol.semantics.model import FactConflict, ScenarioFactModel, canonical_atom, format_atom, parse_literal
 from bns_fol.semantics.truth_values import TruthValue
 
 T, F, U = TruthValue.TRUE, TruthValue.FALSE, TruthValue.UNKNOWN
 _RANK = {T: 0, U: 1, F: 2}
-_MAX_BINDINGS = 256
+
+
+class ReasoningLimit(RuntimeError):
+    """Search could not be completed within the configured binding budget."""
 
 
 def _pred(literal: str) -> str:
@@ -91,11 +100,17 @@ class LegalVerificationEngine:
         self,
         rules: Optional[List[StatutoryRule]] = None,
         ontology: Optional[Dict[str, PredicateSignature]] = None,
+        binding_limit: int = 10000,
     ):
         all_rules = rules if rules is not None else get_pilot_rules()
         self.rules: List[StatutoryRule] = [r for r in all_rules if r.formalization_level == "GOLD"]
         self.ignored_schematic_rules = len(all_rules) - len(self.rules)
         self.ontology = ontology or PREDICATE_REGISTRY
+        if binding_limit < 1:
+            raise ValueError("binding_limit must be positive")
+        self.binding_limit = binding_limit
+        if any(_is_neg(r.conclusion) for r in self.rules):
+            raise ValueError("Negative rule conclusions are not supported by this engine")
         self.rules_by_id = {r.rule_id: r for r in self.rules}
         self.by_conclusion: Dict[str, List[StatutoryRule]] = defaultdict(list)
         for r in self.rules:
@@ -105,6 +120,35 @@ class LegalVerificationEngine:
     # Public API
     # =====================================================================================
     def verify_scenario(self, scenario: LegalScenario) -> VerificationAuditTrace:
+        """Return a non-substantive result when search halts or a deduction conflicts."""
+        if _is_neg(scenario.proposed_conclusion):
+            return self._halt_trace(scenario, LegalVerdict.OUT_OF_SCOPE,
+                                    "Negative queries are not supported; query polarity is never discarded.")
+        try:
+            return self._verify_scenario(scenario)
+        except FactConflict as exc:
+            return self._halt_trace(scenario, LegalVerdict.CONFLICTING,
+                                    f"Reasoning halted on a derived conflict. {exc}",
+                                    [f"{exc.atom} vs ~{exc.atom}"])
+        except ReasoningLimit as exc:
+            return self._halt_trace(scenario, LegalVerdict.RESOURCE_LIMIT,
+                                    f"Reasoning incomplete: {exc}")
+
+    def _halt_trace(self, scenario: LegalScenario, verdict: LegalVerdict, explanation: str,
+                    conflicts: Optional[List[str]] = None) -> VerificationAuditTrace:
+        return VerificationAuditTrace(
+            scenario_id=scenario.scenario_id, scenario_title=scenario.title,
+            target_sections=scenario.target_sections, proposed_conclusion=scenario.proposed_conclusion,
+            computed_verdict=verdict, ground_truth_verdict=scenario.ground_truth_verdict,
+            verdict_matches_ground_truth=(verdict == scenario.ground_truth_verdict),
+            applicable_rules=[], reasoning_steps=[ReasoningStep(
+                step_number=1, rule_id="REASONING_HALT", rule_name="Reasoning halted",
+                rule_type="VALIDATION", premises_satisfied=[], premises_missing=[],
+                premises_contradicted=conflicts or [], step_explanation=explanation)],
+            conflicting_facts=conflicts or [], fact_warnings=self._check_facts_against_ontology(scenario.facts),
+            final_legal_explanation=explanation)
+
+    def _verify_scenario(self, scenario: LegalScenario) -> VerificationAuditTrace:
         warnings = self._check_facts_against_ontology(scenario.facts)
 
         # ---- Gate 1: evidentiary contradiction -------------------------------------------
@@ -146,6 +190,7 @@ class LegalVerificationEngine:
         if finals:
             verdict, explanation = self._verify_defeasible_offence(run, finals[0], args)
         elif self.by_conclusion.get(pred):
+            self._apply_strict_dependencies(run, pred, args)
             verdict, explanation = self._verify_strict_conclusion(run, pred, args)
         else:
             verdict = LegalVerdict.OUT_OF_SCOPE
@@ -180,6 +225,102 @@ class LegalVerificationEngine:
     # =====================================================================================
     # Reasoning procedures
     # =====================================================================================
+    def _apply_strict_dependencies(self, run: _Run, target: str, args: List[str]) -> None:
+        """Saturate explicit rules in the target's dependency graph.
+
+        OFFENCE_FINAL rules require the separate defeasible procedure and are never
+        fired here. Negated premises require explicit false facts, not absence.
+        Head-only variables range over the finite active domain; no fresh terms
+        are created. This also handles cyclic strict dependencies by fixpoint.
+        """
+        pending, seen, rules, finals = [target], set(), [], []
+        while pending:
+            pred = pending.pop()
+            if pred in seen:
+                continue
+            seen.add(pred)
+            for rule in self.by_conclusion.get(pred, []):
+                if rule.rule_type == "OFFENCE_FINAL":
+                    finals.append(rule)
+                    continue
+                rules.append(rule)
+                pending.extend(_pred(p) for p in rule.premises)
+        for final in finals:
+            self._establish_prerequisite_offences(run, final)
+        domain = set(args)
+        for atom in run.model.known_atoms():
+            domain.update(parse_literal(atom)[2])
+        for rule in rules:
+            for literal in rule.premises + [rule.conclusion]:
+                domain.update(a for a in parse_literal(literal)[2] if a not in rule.variables)
+        changed = True
+        while changed:
+            changed = False
+            for rule in sorted(rules, key=lambda r: r.rule_id):
+                count = 0
+                for binding in self._bindings(rule, run.model, {}):
+                    # An unbound body variable has no matching evidence. Expanding
+                    # head variables cannot turn that body into a true antecedent.
+                    if self._eval(rule, run.model, binding).value != T:
+                        continue
+                    free = [v for v in rule.variables if v not in binding
+                            and v in parse_literal(rule.conclusion)[2]]
+                    for values in product(sorted(domain), repeat=len(free)):
+                        count += 1
+                        if count > self.binding_limit:
+                            raise ReasoningLimit(f"Rule {rule.rule_id} exceeds {self.binding_limit} ground bindings")
+                        ev = self._eval(rule, run.model, {**binding, **dict(zip(free, values))})
+                        if ev.value == T and run.model.evaluate_literal(ev.conclusion) != T:
+                            run.model.add_fact(ev.conclusion, source=f"Deduced from {rule.rule_id}")
+                            self._record(run, ev)
+                            run.rules_used.append(rule.rule_id)
+                            changed = True
+
+    def _establish_prerequisite_offences(self, run: _Run, final_rule: StatutoryRule) -> None:
+        """Decide a defeasible offence (e.g. Murder) that a strict query depends on.
+
+        Example: s. 103(2) punishes each member of a group whose co-member committed murder,
+        so LiableToPunishment(C, ...) needs Murder(A, B) for some other member A. Candidate
+        argument tuples come from stated facts of the offence's prima facie routes (such as
+        CausesDeath(A, B)). Each candidate is decided by the full defeasible procedure on a
+        copy of the model, so exceptions and provisos are applied; only a SUPPORTED offence
+        is added as a fact. Nothing is added for a mitigated, unresolved or contradicted one.
+        """
+        import copy
+        pf_literal = next(p for p in final_rule.premises if not _is_neg(p))
+        routes = [r for r in self.by_conclusion.get(_pred(pf_literal), []) if r.rule_type == "OFFENCE_ELEMENT"]
+        conc_vars = parse_literal(final_rule.conclusion)[2]
+        candidates = []
+        for route in routes:
+            for prem in route.premises:
+                p_args = parse_literal(prem)[2]
+                if _is_neg(prem) or not set(conc_vars) <= set(p_args):
+                    continue
+                for f_args, val in run.model.facts_for(_pred(prem)):
+                    if val != T or len(f_args) != len(p_args):
+                        continue
+                    binding = dict(zip(p_args, f_args))
+                    cand = tuple(binding[v] for v in conc_vars)
+                    if cand not in candidates:
+                        candidates.append(cand)
+        for cand in candidates:
+            atom = format_atom(_pred(final_rule.conclusion), list(cand))
+            if run.model.evaluate_literal(atom) != U:
+                continue
+            sub = _Run(scenario=run.scenario, model=copy.deepcopy(run.model))
+            verdict, _ = self._verify_defeasible_offence(sub, final_rule, list(cand))
+            if verdict == LegalVerdict.SUPPORTED:
+                run.model.add_fact(atom, source=f"Established by the defeasible procedure ({final_rule.rule_id})")
+                run.rules_used.extend(r for r in sub.rules_used if r not in run.rules_used)
+                run.steps.append(ReasoningStep(
+                    step_number=len(run.steps) + 1, rule_id=final_rule.rule_id,
+                    rule_name=f"Prerequisite offence: {final_rule.rule_name}", rule_type="OFFENCE_FINAL",
+                    premises_satisfied=[atom], premises_missing=[], premises_contradicted=[],
+                    deduced_fact=atom,
+                    step_explanation=(f"{atom} is needed by a rule for the question. It was decided by the "
+                                      f"full murder procedure (prima facie route, raised exceptions and "
+                                      f"provisos) and is SUPPORTED.")))
+
     def _apply_definitional_expansions(self, run: _Run) -> None:
         """Forward-chains DEFINITIONAL_EXPANSION rules until no new fact is derived."""
         expansions = [r for r in self.rules if r.rule_type == "DEFINITIONAL_EXPANSION"]
@@ -211,7 +352,10 @@ class LegalVerificationEngine:
         established: Optional[RuleEval] = None
         missing, contradicted = [], []
         for r in routes:
-            ev = self._best(r, model, self._unify(r.conclusion, pf_args, r) or {})
+            binding = self._unify(r.conclusion, pf_args, r)
+            if binding is None:
+                continue
+            ev = self._best(r, model, binding)
             self._record(run, ev)
             if ev.value == T:
                 established = ev
@@ -244,7 +388,9 @@ class LegalVerificationEngine:
 
         unresolved_missing: List[str] = []
         for r in exceptions:
-            b = self._unify(r.conclusion, ex_args, r) or {}
+            b = self._unify(r.conclusion, ex_args, r)
+            if b is None:
+                continue
             triggers = r.trigger_premises or [next(p for p in r.premises if not _is_neg(p))]
             if not all(model.evaluate_literal(t, b) == T for t in triggers):
                 continue  # defence not raised
@@ -273,7 +419,10 @@ class LegalVerificationEngine:
                 model.add_fact(ev.conclusion, source=f"Deduced from {r.rule_id}")
                 for o in overrides:
                     if _pred(o.premises[0]) == _pred(r.conclusion):
-                        oev = self._best(o, model, self._unify(o.conclusion, ex_args, o) or {})
+                        ob = self._unify(o.conclusion, ex_args, o)
+                        if ob is None:
+                            continue
+                        oev = self._best(o, model, ob)
                         if oev.value == T:
                             self._record(run, oev)
                             run.rules_used.append(o.rule_id)
@@ -286,7 +435,10 @@ class LegalVerificationEngine:
         if run.applied:
             for m in self.rules:
                 if m.rule_type == "OFFENCE_MITIGATED" and _pred(pf_literal) in map(_pred, m.premises):
-                    mev = self._best(m, model, self._unify(m.premises[0], pf_args, m) or {})
+                    mb = self._unify(m.premises[0], pf_args, m)
+                    if mb is None:
+                        continue
+                    mev = self._best(m, model, mb)
                     if mev.value == T:
                         self._record(run, mev)
                         run.rules_used.append(m.rule_id)
@@ -315,6 +467,14 @@ class LegalVerificationEngine:
                         established: RuleEval, offence_atom: str) -> Tuple[LegalVerdict, str]:
         ev = self._best(final_rule, run.model, base)
         self._record(run, ev)
+        if ev.value == U:
+            run.missing.extend(ev.missing)
+            return LegalVerdict.INSUFFICIENT_INFORMATION, (
+                f"Cannot establish {offence_atom}: final rule has unknown premises ({', '.join(ev.missing)}).")
+        if ev.value == F:
+            return LegalVerdict.CONTRADICTED, (
+                f"Final rule for {offence_atom} is blocked by false premises ({', '.join(ev.contradicted)}). "
+                "This is a failed statutory route, not a derivation of the negated offence.")
         run.rules_used.append(final_rule.rule_id)
         run.model.add_fact(ev.conclusion, source=f"Deduced from {final_rule.rule_id}")
         defeated = f" ({', '.join(run.defeated)})" if run.defeated else ""
@@ -340,7 +500,6 @@ class LegalVerificationEngine:
                     f"{target} is supported under {r.rule_name} (Section {r.section_number}): "
                     f"all premises proven ({', '.join(ev.satisfied)})."
                 )
-            run.rules_used.append(r.rule_id)
             if ev.value == U:
                 missing.extend(ev.missing)
             else:
@@ -366,6 +525,7 @@ class LegalVerificationEngine:
             base = {c_args[0]: accused} if c_args and c_args[0] in r.variables else {}
             ev = self._best(r, run.model, base)
             if ev.value == T:
+                run.model.add_fact(ev.conclusion, source=f"Deduced from {r.rule_id}")
                 self._record(run, ev, explanation=f"Sanction rule fires: {ev.conclusion}.")
                 run.rules_used.append(r.rule_id)
                 sanctions.append(ev.conclusion)
@@ -429,7 +589,9 @@ class LegalVerificationEngine:
                 if key not in seen:
                     seen.add(key)
                     results.append(b)
-            results = results[:_MAX_BINDINGS]
+            if len(results) > self.binding_limit:
+                raise ReasoningLimit(f"Rule {rule.rule_id} exceeds {self.binding_limit} candidate bindings")
+            results.sort(key=lambda b: tuple(sorted(b.items())))
         return results
 
     def _eval(self, rule: StatutoryRule, model: ScenarioFactModel, binding: Dict[str, str]) -> RuleEval:

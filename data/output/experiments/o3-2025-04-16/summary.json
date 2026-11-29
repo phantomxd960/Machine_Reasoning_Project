@@ -1,0 +1,321 @@
+{
+  "model_dir": "o3-2025-04-16",
+  "run_info": {
+    "provider": "openai",
+    "model": "o3-2025-04-16",
+    "max_completion_tokens": 16384,
+    "temperature": "provider default (model rejected temperature=0)",
+    "prompt_versions": {
+      "direct": "direct-verdict-v2",
+      "extraction": "fact-extraction-v1 (baseline/grounded/loop)",
+      "proofs": "section101-proof-v2"
+    },
+    "extraction_modes": [
+      "baseline",
+      "grounded",
+      "loop"
+    ],
+    "scenario_ids": [
+      "SCEN-BNS-001",
+      "SCEN-BNS-002",
+      "SCEN-BNS-003",
+      "SCEN-BNS-004",
+      "SCEN-BNS-005",
+      "SCEN-BNS-006",
+      "SCEN-BNS-007",
+      "SCEN-BNS-008",
+      "SCEN-BNS-009",
+      "SCEN-BNS-010",
+      "SCEN-BNS-011",
+      "SCEN-BNS-012",
+      "SCEN-BNS-013",
+      "SCEN-BNS-014",
+      "SCEN-BNS-015",
+      "SCEN-BNS-016",
+      "SCEN-BNS-017",
+      "SCEN-BNS-018",
+      "SCEN-BNS-019",
+      "SCEN-BNS-020",
+      "SCEN-BNS-021",
+      "SCEN-BNS-022",
+      "SCEN-BNS-023",
+      "SCEN-BNS-024",
+      "SCEN-BNS-025",
+      "HARD-001",
+      "HARD-002",
+      "HARD-003",
+      "HARD-004",
+      "HARD-005",
+      "HARD-006",
+      "HARD-007",
+      "HARD-008",
+      "HARD-009",
+      "HARD-010",
+      "HARD-011",
+      "HARD-012",
+      "HARD-013",
+      "HARD-014",
+      "HARD-015"
+    ],
+    "started_at": "2026-11-28T17:56:10.971189+00:00"
+  },
+  "all": {
+    "solver": {
+      "n": 40,
+      "correct": 40,
+      "unsafe_supported": 0
+    },
+    "direct": {
+      "n": 40,
+      "correct": 36,
+      "unsafe_supported": 2
+    },
+    "direct_cot": {
+      "n": 0,
+      "correct": 0,
+      "unsafe_supported": 0
+    },
+    "extraction": {
+      "baseline": {
+        "n": 40,
+        "correct": 26,
+        "unsafe_supported": 1,
+        "mean_f1": 0.834,
+        "llm_calls": 40,
+        "level1": {
+          "scenarios": 40,
+          "verdict_correct": 26,
+          "unsafe_supported": 1,
+          "scenarios_with_any_reading_error": 28,
+          "right_verdict_despite_reading_errors": 14,
+          "right_verdict_by_cancelling_errors": 0,
+          "wrong_verdicts_fixed_by_one_repair": 11,
+          "reading_errors": 62,
+          "verdict_changing_errors": 11,
+          "errors_by_type": {
+            "MISSED_FACT": 27,
+            "FABRICATED_FACT": 16,
+            "WRONG_CONSTANT": 6,
+            "WRONG_PREDICATE": 5,
+            "WRONG_ARGUMENTS": 4,
+            "CONCLUSION_AS_FACT": 2,
+            "CONFLICT_COLLAPSED": 1,
+            "WRONG_POLARITY": 1
+          },
+          "verdict_changing_by_type": {
+            "MISSED_FACT": 5,
+            "WRONG_PREDICATE": 4,
+            "CONFLICT_COLLAPSED": 1,
+            "WRONG_ARGUMENTS": 1
+          }
+        }
+      },
+      "grounded": {
+        "n": 25,
+        "correct": 14,
+        "unsafe_supported": 0,
+        "mean_f1": 0.799,
+        "llm_calls": 25,
+        "level1": {
+          "scenarios": 25,
+          "verdict_correct": 14,
+          "unsafe_supported": 0,
+          "scenarios_with_any_reading_error": 21,
+          "right_verdict_despite_reading_errors": 10,
+          "right_verdict_by_cancelling_errors": 2,
+          "wrong_verdicts_fixed_by_one_repair": 11,
+          "reading_errors": 47,
+          "verdict_changing_errors": 13,
+          "errors_by_type": {
+            "MISSED_FACT": 20,
+            "FABRICATED_FACT": 13,
+            "WRONG_CONSTANT": 6,
+            "WRONG_PREDICATE": 5,
+            "CONFLICT_COLLAPSED": 1,
+            "CONCLUSION_AS_FACT": 1,
+            "WRONG_ARGUMENTS": 1
+          },
+          "verdict_changing_by_type": {
+            "MISSED_FACT": 8,
+            "WRONG_PREDICATE": 3,
+            "CONFLICT_COLLAPSED": 1,
+            "WRONG_ARGUMENTS": 1
+          }
+        }
+      }
+    },
+    "proofs": {
+      "n": 0,
+      "invalid_responses": 0,
+      "verdict_correct": 0,
+      "valid_strict": 0,
+      "valid_ignoring_not_format": 0,
+      "substantive_error": 0,
+      "right_verdict_substantive_error": 0,
+      "first_error_types": {},
+      "first_error_groups": {}
+    }
+  },
+  "main": {
+    "solver": {
+      "n": 25,
+      "correct": 25,
+      "unsafe_supported": 0
+    },
+    "direct": {
+      "n": 25,
+      "correct": 24,
+      "unsafe_supported": 0
+    },
+    "direct_cot": {
+      "n": 0,
+      "correct": 0,
+      "unsafe_supported": 0
+    },
+    "extraction": {
+      "baseline": {
+        "n": 25,
+        "correct": 13,
+        "unsafe_supported": 0,
+        "mean_f1": 0.811,
+        "llm_calls": 25,
+        "level1": {
+          "scenarios": 25,
+          "verdict_correct": 13,
+          "unsafe_supported": 0,
+          "scenarios_with_any_reading_error": 21,
+          "right_verdict_despite_reading_errors": 9,
+          "right_verdict_by_cancelling_errors": 0,
+          "wrong_verdicts_fixed_by_one_repair": 9,
+          "reading_errors": 45,
+          "verdict_changing_errors": 9,
+          "errors_by_type": {
+            "MISSED_FACT": 22,
+            "FABRICATED_FACT": 11,
+            "WRONG_PREDICATE": 5,
+            "WRONG_CONSTANT": 4,
+            "CONFLICT_COLLAPSED": 1,
+            "WRONG_POLARITY": 1,
+            "CONCLUSION_AS_FACT": 1
+          },
+          "verdict_changing_by_type": {
+            "MISSED_FACT": 4,
+            "WRONG_PREDICATE": 4,
+            "CONFLICT_COLLAPSED": 1
+          }
+        }
+      },
+      "grounded": {
+        "n": 25,
+        "correct": 14,
+        "unsafe_supported": 0,
+        "mean_f1": 0.799,
+        "llm_calls": 25,
+        "level1": {
+          "scenarios": 25,
+          "verdict_correct": 14,
+          "unsafe_supported": 0,
+          "scenarios_with_any_reading_error": 21,
+          "right_verdict_despite_reading_errors": 10,
+          "right_verdict_by_cancelling_errors": 2,
+          "wrong_verdicts_fixed_by_one_repair": 11,
+          "reading_errors": 47,
+          "verdict_changing_errors": 13,
+          "errors_by_type": {
+            "MISSED_FACT": 20,
+            "FABRICATED_FACT": 13,
+            "WRONG_CONSTANT": 6,
+            "WRONG_PREDICATE": 5,
+            "CONFLICT_COLLAPSED": 1,
+            "CONCLUSION_AS_FACT": 1,
+            "WRONG_ARGUMENTS": 1
+          },
+          "verdict_changing_by_type": {
+            "MISSED_FACT": 8,
+            "WRONG_PREDICATE": 3,
+            "CONFLICT_COLLAPSED": 1,
+            "WRONG_ARGUMENTS": 1
+          }
+        }
+      }
+    },
+    "proofs": {
+      "n": 0,
+      "invalid_responses": 0,
+      "verdict_correct": 0,
+      "valid_strict": 0,
+      "valid_ignoring_not_format": 0,
+      "substantive_error": 0,
+      "right_verdict_substantive_error": 0,
+      "first_error_types": {},
+      "first_error_groups": {}
+    }
+  },
+  "hard": {
+    "solver": {
+      "n": 15,
+      "correct": 15,
+      "unsafe_supported": 0
+    },
+    "direct": {
+      "n": 15,
+      "correct": 12,
+      "unsafe_supported": 2
+    },
+    "direct_cot": {
+      "n": 0,
+      "correct": 0,
+      "unsafe_supported": 0
+    },
+    "extraction": {
+      "baseline": {
+        "n": 15,
+        "correct": 13,
+        "unsafe_supported": 1,
+        "mean_f1": 0.872,
+        "llm_calls": 15,
+        "level1": {
+          "scenarios": 15,
+          "verdict_correct": 13,
+          "unsafe_supported": 1,
+          "scenarios_with_any_reading_error": 7,
+          "right_verdict_despite_reading_errors": 5,
+          "right_verdict_by_cancelling_errors": 0,
+          "wrong_verdicts_fixed_by_one_repair": 2,
+          "reading_errors": 17,
+          "verdict_changing_errors": 2,
+          "errors_by_type": {
+            "FABRICATED_FACT": 5,
+            "MISSED_FACT": 5,
+            "WRONG_ARGUMENTS": 4,
+            "WRONG_CONSTANT": 2,
+            "CONCLUSION_AS_FACT": 1
+          },
+          "verdict_changing_by_type": {
+            "WRONG_ARGUMENTS": 1,
+            "MISSED_FACT": 1
+          }
+        }
+      },
+      "grounded": {
+        "n": 0,
+        "correct": 0,
+        "unsafe_supported": 0,
+        "mean_f1": null,
+        "llm_calls": 0,
+        "level1": null
+      }
+    },
+    "proofs": {
+      "n": 0,
+      "invalid_responses": 0,
+      "verdict_correct": 0,
+      "valid_strict": 0,
+      "valid_ignoring_not_format": 0,
+      "substantive_error": 0,
+      "right_verdict_substantive_error": 0,
+      "first_error_types": {},
+      "first_error_groups": {}
+    }
+  }
+}

@@ -38,10 +38,20 @@ class TestGenericEngine(unittest.TestCase):
         self.engine = LegalVerificationEngine()
 
     def test_exception_3_is_evaluated(self):
-        t = self.engine.verify_scenario(make(PF + ["PublicServantAdvancingJustice(A)", "WithoutPremeditation(A)"]))
+        # Conditions follow BNS s. 101 Exception 3 (audit 2026-11-28).
+        t = self.engine.verify_scenario(make(PF + ["PublicServantAdvancingJustice(A)", "ExceedsLegalPowers(A)",
+                                                   "GoodFaithBeliefLawfulAndNecessary(A)", "WithoutIllWill(A, B)"]))
         self.assertEqual(t.computed_verdict, LegalVerdict.MITIGATED_DEFENCE_APPLIED)
         self.assertIn("RULE-BNS-101-EXC-3", t.applicable_rules)
         self.assertIn("RULE-BNS-101-MITIGATED", t.applicable_rules)
+
+    def test_exception_3_old_conditions_are_not_enough(self):
+        # "Without premeditation" is not a condition of Exception 3; ill-will is.
+        t = self.engine.verify_scenario(make(PF + ["PublicServantAdvancingJustice(A)", "WithoutPremeditation(A)"]))
+        self.assertEqual(t.computed_verdict, LegalVerdict.INSUFFICIENT_INFORMATION)
+        t = self.engine.verify_scenario(make(PF + ["PublicServantAdvancingJustice(A)", "ExceedsLegalPowers(A)",
+                                                   "GoodFaithBeliefLawfulAndNecessary(A)", "~WithoutIllWill(A, B)"]))
+        self.assertEqual(t.computed_verdict, LegalVerdict.SUPPORTED)
 
     def test_raised_defence_with_unknown_provisos_is_insufficient(self):
         t = self.engine.verify_scenario(make(PF + ["GraveAndSuddenProvocation(B, A)", "DeprivedOfSelfControl(A)"]))
@@ -73,8 +83,20 @@ class TestGenericEngine(unittest.TestCase):
         self.assertTrue(t18.sanction_matches_expected)
 
     def test_mob_lynching_rule_requires_murder(self):
+        # s. 103(2) needs a murder by a member m of the group; the punished member x may be anyone in it.
         rule = next(r for r in get_pilot_rules() if r.rule_id == "RULE-BNS-103-SS-2")
-        self.assertIn("Murder(x, y)", rule.premises)
+        self.assertIn("Murder(m, y)", rule.premises)
+        self.assertIn("MemberOfGroup(x, g)", rule.premises)
+        self.assertIn("MemberOfGroup(m, g)", rule.premises)
+
+    def test_mob_lynching_no_murder_no_liability(self):
+        # Group member C, but A's killing is mitigated by consent: no murder, so no s. 103(2) liability.
+        facts = ["GroupOfPersons(G)", "MemberOfGroup(A, G)", "MemberOfGroup(C, G)", "CausesDeath(A, B)",
+                 "IntentionToCauseDeath(A, B)", "ActingInConcertOnDiscriminatoryGround(G, B, Caste)",
+                 "VictimAboveAge18(B)", "VictimConsentsToRiskOfDeath(B)"]
+        sc = make(facts).model_copy(update={"proposed_conclusion": "LiableToPunishment(C, DeathOrImprisonmentForLifeAndFine)"})
+        t = self.engine.verify_scenario(sc)
+        self.assertNotEqual(t.computed_verdict, LegalVerdict.SUPPORTED)
 
     def test_all_expected_punishments_derived(self):
         for sc in get_benchmark_scenarios():
@@ -90,7 +112,7 @@ class TestGenericEngine(unittest.TestCase):
     def test_schematic_rules_are_not_executed(self):
         all_rules = BNSFOLGenerator().generate_all_rules()
         engine = LegalVerificationEngine(all_rules)
-        self.assertEqual(len(engine.rules), 24)
+        self.assertEqual(len(engine.rules), 26)  # +EXC-1-B, +318-SS-4-DELIVERY (audit 2026-11-28)
         self.assertGreater(engine.ignored_schematic_rules, 1000)
         self.assertTrue(all(r.formalization_level == "GOLD" for r in get_pilot_rules()))
 

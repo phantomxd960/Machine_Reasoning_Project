@@ -1,0 +1,86 @@
+{
+  "provider": "ollama",
+  "model": "qwen2.5-7b-16k",
+  "max_completion_tokens": 16384,
+  "temperature": 0,
+  "prompt_versions": {
+    "direct": "direct-verdict-v2",
+    "direct_cot": "direct-cot-v1",
+    "extraction": "fact-extraction-v1 (baseline/grounded/loop)",
+    "proofs": "section101-proof-v2"
+  },
+  "extraction_modes": [
+    "baseline",
+    "grounded",
+    "loop"
+  ],
+  "scenario_ids": [
+    "SCEN-BNS-001",
+    "SCEN-BNS-002",
+    "SCEN-BNS-003",
+    "SCEN-BNS-004",
+    "SCEN-BNS-005",
+    "SCEN-BNS-006",
+    "SCEN-BNS-007",
+    "SCEN-BNS-008",
+    "SCEN-BNS-009",
+    "SCEN-BNS-010",
+    "SCEN-BNS-011",
+    "SCEN-BNS-012",
+    "SCEN-BNS-013",
+    "SCEN-BNS-014",
+    "SCEN-BNS-015",
+    "SCEN-BNS-016",
+    "SCEN-BNS-017",
+    "SCEN-BNS-018",
+    "SCEN-BNS-019",
+    "SCEN-BNS-020",
+    "SCEN-BNS-021",
+    "SCEN-BNS-022",
+    "SCEN-BNS-023",
+    "SCEN-BNS-024",
+    "SCEN-BNS-025",
+    "HARD-001",
+    "HARD-002",
+    "HARD-003",
+    "HARD-004",
+    "HARD-005",
+    "HARD-006",
+    "HARD-007",
+    "HARD-008",
+    "HARD-009",
+    "HARD-010",
+    "HARD-011",
+    "HARD-012",
+    "HARD-013",
+    "HARD-014",
+    "HARD-015"
+  ],
+  "started_at": "2026-11-29T05:25:09.011530+00:00",
+  "experiment_settings": {
+    "direct": {
+      "provider": "ollama",
+      "model": "qwen2.5-7b-16k",
+      "max_completion_tokens": 16384,
+      "temperature": 0
+    },
+    "direct_cot": {
+      "provider": "ollama",
+      "model": "qwen2.5-7b-16k",
+      "max_completion_tokens": 16384,
+      "temperature": 0
+    },
+    "extraction": {
+      "provider": "ollama",
+      "model": "qwen2.5-7b-16k",
+      "max_completion_tokens": 16384,
+      "temperature": 0
+    },
+    "proofs": {
+      "provider": "ollama",
+      "model": "qwen2.5-7b-16k",
+      "max_completion_tokens": 16384,
+      "temperature": 0
+    }
+  }
+}

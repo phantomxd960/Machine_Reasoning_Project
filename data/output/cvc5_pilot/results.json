@@ -1,0 +1,289 @@
+{
+  "supported": {
+    "verdict": "SUPPORTED",
+    "conclusion": "PrimaFacieMurder(A, B)",
+    "facts": [
+      "CausesDeath(A, B)",
+      "IntentionToCauseDeath(A, B)"
+    ],
+    "checks": {
+      "consistency": "sat",
+      "negated_query": "unsat"
+    },
+    "witnesses": {
+      "consistency": {
+        "D": true,
+        "I": true,
+        "Q": true
+      }
+    },
+    "certificate": {
+      "spec_version": "101a-implication-v1",
+      "columns": [
+        "death",
+        "intent",
+        "prima_facie"
+      ],
+      "models": [
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "verdict": "SUPPORTED"
+    },
+    "independent_semantic_check_passed": true,
+    "cvc5_version": "1.3.2",
+    "explanation": "Death and intention entail prima facie murder under the single encoded implication.",
+    "solver_proof_independently_checked": true,
+    "proof_artifacts": {
+      "negated_query": "supported_negated_query.alethe"
+    },
+    "smt_artifacts": {
+      "consistency": "supported_consistency.smt2",
+      "negated_query": "supported_negated_query.smt2"
+    }
+  },
+  "missing_intent": {
+    "verdict": "UNDETERMINED",
+    "conclusion": "PrimaFacieMurder(A, B)",
+    "facts": [
+      "CausesDeath(A, B)"
+    ],
+    "checks": {
+      "consistency": "sat",
+      "negated_query": "sat",
+      "positive_query": "sat"
+    },
+    "witnesses": {
+      "consistency": {
+        "D": true,
+        "I": false,
+        "Q": false
+      },
+      "negated_query": {
+        "D": true,
+        "I": false,
+        "Q": false
+      },
+      "positive_query": {
+        "D": true,
+        "I": false,
+        "Q": true
+      }
+    },
+    "certificate": {
+      "spec_version": "101a-implication-v1",
+      "columns": [
+        "death",
+        "intent",
+        "prima_facie"
+      ],
+      "models": [
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "verdict": "UNDETERMINED"
+    },
+    "independent_semantic_check_passed": true,
+    "cvc5_version": "1.3.2",
+    "explanation": "Both Q and not-Q have consistent models. Missing or false premises do not prove not-Q.",
+    "solver_proof_independently_checked": false,
+    "proof_artifacts": {},
+    "smt_artifacts": {
+      "consistency": "missing_intent_consistency.smt2",
+      "negated_query": "missing_intent_negated_query.smt2",
+      "positive_query": "missing_intent_positive_query.smt2"
+    }
+  },
+  "false_intent": {
+    "verdict": "UNDETERMINED",
+    "conclusion": "PrimaFacieMurder(A, B)",
+    "facts": [
+      "CausesDeath(A, B)",
+      "~IntentionToCauseDeath(A, B)"
+    ],
+    "checks": {
+      "consistency": "sat",
+      "negated_query": "sat",
+      "positive_query": "sat"
+    },
+    "witnesses": {
+      "consistency": {
+        "D": true,
+        "I": false,
+        "Q": false
+      },
+      "negated_query": {
+        "D": true,
+        "I": false,
+        "Q": false
+      },
+      "positive_query": {
+        "D": true,
+        "I": false,
+        "Q": true
+      }
+    },
+    "certificate": {
+      "spec_version": "101a-implication-v1",
+      "columns": [
+        "death",
+        "intent",
+        "prima_facie"
+      ],
+      "models": [
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true
+        ]
+      ],
+      "verdict": "UNDETERMINED"
+    },
+    "independent_semantic_check_passed": true,
+    "cvc5_version": "1.3.2",
+    "explanation": "Both Q and not-Q have consistent models. Missing or false premises do not prove not-Q.",
+    "solver_proof_independently_checked": false,
+    "proof_artifacts": {},
+    "smt_artifacts": {
+      "consistency": "false_intent_consistency.smt2",
+      "negated_query": "false_intent_negated_query.smt2",
+      "positive_query": "false_intent_positive_query.smt2"
+    }
+  },
+  "conflicting_death": {
+    "verdict": "CONFLICTING",
+    "conclusion": "PrimaFacieMurder(A, B)",
+    "facts": [
+      "CausesDeath(A, B)",
+      "~CausesDeath(A, B)"
+    ],
+    "checks": {
+      "consistency": "unsat"
+    },
+    "witnesses": {},
+    "certificate": {
+      "spec_version": "101a-implication-v1",
+      "columns": [
+        "death",
+        "intent",
+        "prima_facie"
+      ],
+      "models": [],
+      "verdict": "CONFLICTING"
+    },
+    "independent_semantic_check_passed": true,
+    "cvc5_version": "1.3.2",
+    "explanation": "The supplied assumptions are inconsistent; no legal conclusion is issued.",
+    "solver_proof_independently_checked": true,
+    "proof_artifacts": {
+      "consistency": "conflicting_death_consistency.alethe"
+    },
+    "smt_artifacts": {
+      "consistency": "conflicting_death_consistency.smt2"
+    }
+  },
+  "empty_evidence": {
+    "verdict": "UNDETERMINED",
+    "conclusion": "PrimaFacieMurder(A, B)",
+    "facts": [],
+    "checks": {
+      "consistency": "sat",
+      "negated_query": "sat",
+      "positive_query": "sat"
+    },
+    "witnesses": {
+      "consistency": {
+        "D": false,
+        "I": false,
+        "Q": false
+      },
+      "negated_query": {
+        "D": false,
+        "I": false,
+        "Q": false
+      },
+      "positive_query": {
+        "D": false,
+        "I": false,
+        "Q": true
+      }
+    },
+    "certificate": {
+      "spec_version": "101a-implication-v1",
+      "columns": [
+        "death",
+        "intent",
+        "prima_facie"
+      ],
+      "models": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "verdict": "UNDETERMINED"
+    },
+    "independent_semantic_check_passed": true,
+    "cvc5_version": "1.3.2",
+    "explanation": "Both Q and not-Q have consistent models. Missing or false premises do not prove not-Q.",
+    "solver_proof_independently_checked": false,
+    "proof_artifacts": {},
+    "smt_artifacts": {
+      "consistency": "empty_evidence_consistency.smt2",
+      "negated_query": "empty_evidence_negated_query.smt2",
+      "positive_query": "empty_evidence_positive_query.smt2"
+    }
+  }
+}
