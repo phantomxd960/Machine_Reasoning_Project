@@ -5,15 +5,15 @@ table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd5df;padding
 details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:pointer;font-weight:700}</style>
 <h1>Scenario → proposal → solver → checked proof</h1>
 <p><b>Proposal origin: SIMULATED_PROPOSALS_NO_LLM_CALLED</b></p>
-<p>Research checklist, not a legal verdict. Expected answers are manually authored draft-policy labels, not independently reviewed legal ground truth. Exact quote membership does not establish meaning. Explanations are stated rationales, not private model reasoning.</p>
+<p>Research checklist, not a legal verdict. Expected answers are manually authored draft-policy labels, not independently reviewed legal ground truth. Quote matching ignores capitalization only and does not establish meaning. Explanations are stated rationales, not private model reasoning. REVIEW_REQUIRED blocks automatic acceptance; solver results on flagged proposals are diagnostic only.</p>
 <p>Spec: exception5-draft-v2. Reference outcomes passed: 12/12</p>
 <table><tr><th>Case</th><th>Expected</th><th>Solver</th><th>Proposal</th><th>Gate</th></tr>
 <tr><td>established</td><td>ESTABLISHED_UNDER_DRAFT</td><td>ESTABLISHED_UNDER_DRAFT</td><td>ESTABLISHED_UNDER_DRAFT</td><td>QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED</td></tr>
 <tr><td>blocked_age</td><td>BLOCKED</td><td>BLOCKED</td><td>BLOCKED</td><td>QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED</td></tr>
 <tr><td>unknown_age</td><td>UNRESOLVED</td><td>UNRESOLVED</td><td>ESTABLISHED_UNDER_DRAFT</td><td>QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED</td></tr>
-<tr><td>conflicting_consent</td><td>REVIEW_CONFLICT</td><td>REVIEW_CONFLICT</td><td>REVIEW_CONFLICT</td><td>QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED</td></tr>
+<tr><td>conflicting_consent</td><td>REVIEW_CONFLICT</td><td>REVIEW_CONFLICT</td><td>REVIEW_CONFLICT</td><td>REVIEW_REQUIRED</td></tr>
 <tr><td>blocked_with_unknown</td><td>BLOCKED</td><td>BLOCKED</td><td>BLOCKED</td><td>QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED</td></tr>
-<tr><td>blocked_with_conflict</td><td>BLOCKED</td><td>BLOCKED</td><td>BLOCKED</td><td>QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED</td></tr>
+<tr><td>blocked_with_conflict</td><td>BLOCKED</td><td>BLOCKED</td><td>BLOCKED</td><td>REVIEW_REQUIRED</td></tr>
 <tr><td>fear_known</td><td>BLOCKED</td><td>BLOCKED</td><td>BLOCKED</td><td>QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED</td></tr>
 <tr><td>fear_knowledge_unknown</td><td>UNRESOLVED</td><td>UNRESOLVED</td><td>UNRESOLVED</td><td>QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED</td></tr>
 <tr><td>incapacity</td><td>BLOCKED</td><td>BLOCKED</td><td>BLOCKED</td><td>QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED</td></tr>
@@ -160,6 +160,9 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [],
+  &quot;proposal_accepted_for_automated_use&quot;: true,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -354,6 +357,9 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [],
+  &quot;proposal_accepted_for_automated_use&quot;: true,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -549,6 +555,9 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [],
+  &quot;proposal_accepted_for_automated_use&quot;: true,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -744,6 +753,23 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [
+    {
+      &quot;rule&quot;: &quot;explicit_opposed_consent_accounts_v1&quot;,
+      &quot;field&quot;: &quot;victims_own_consent&quot;,
+      &quot;action&quot;: &quot;REVIEW_REQUIRED&quot;,
+      &quot;reason&quot;: &quot;Opposing witness accounts of consent must not be silently resolved by extraction.&quot;,
+      &quot;supporting_account&quot;: &quot;One witness says the deceased agreed&quot;,
+      &quot;opposing_account&quot;: &quot;another denies that the deceased agreed&quot;,
+      &quot;source_span&quot;: [
+        190,
+        268
+      ],
+      &quot;source_text&quot;: &quot;One witness says the deceased agreed; another denies that the deceased agreed.&quot;
+    }
+  ],
+  &quot;proposal_accepted_for_automated_use&quot;: false,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DIAGNOSTIC_ONLY_NOT_ACCEPTED: evidence review required&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -941,6 +967,9 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [],
+  &quot;proposal_accepted_for_automated_use&quot;: true,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -1140,6 +1169,23 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [
+    {
+      &quot;rule&quot;: &quot;explicit_opposed_consent_accounts_v1&quot;,
+      &quot;field&quot;: &quot;victims_own_consent&quot;,
+      &quot;action&quot;: &quot;REVIEW_REQUIRED&quot;,
+      &quot;reason&quot;: &quot;Opposing witness accounts of consent must not be silently resolved by extraction.&quot;,
+      &quot;supporting_account&quot;: &quot;One witness says the deceased agreed&quot;,
+      &quot;opposing_account&quot;: &quot;another denies that the deceased agreed&quot;,
+      &quot;source_span&quot;: [
+        190,
+        268
+      ],
+      &quot;source_text&quot;: &quot;One witness says the deceased agreed; another denies that the deceased agreed.&quot;
+    }
+  ],
+  &quot;proposal_accepted_for_automated_use&quot;: false,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DIAGNOSTIC_ONLY_NOT_ACCEPTED: evidence review required&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -1337,6 +1383,9 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [],
+  &quot;proposal_accepted_for_automated_use&quot;: true,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -1530,6 +1579,9 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [],
+  &quot;proposal_accepted_for_automated_use&quot;: true,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -1724,6 +1776,9 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [],
+  &quot;proposal_accepted_for_automated_use&quot;: true,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -1918,6 +1973,9 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
 <pre>{
   &quot;quote_errors&quot;: [],
   &quot;extraction_differences&quot;: {},
+  &quot;evidence_review_flags&quot;: [],
+  &quot;proposal_accepted_for_automated_use&quot;: true,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,
@@ -2112,7 +2170,7 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
   &quot;quote_errors&quot;: [
     {
       &quot;field&quot;: &quot;age_above_18&quot;,
-      &quot;reason&quot;: &quot;Missing or non-verbatim evidence quote&quot;
+      &quot;reason&quot;: &quot;Missing evidence quote or no match ignoring capitalization&quot;
     }
   ],
   &quot;extraction_differences&quot;: {
@@ -2270,6 +2328,9 @@ details{margin:20px 0;padding:15px;border:1px solid #ccd5df}summary{cursor:point
       &quot;proposed&quot;: &quot;YES&quot;
     }
   },
+  &quot;evidence_review_flags&quot;: [],
+  &quot;proposal_accepted_for_automated_use&quot;: true,
+  &quot;solver_on_proposed_facts_purpose&quot;: &quot;DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness&quot;,
   &quot;solver_on_proposed_facts&quot;: {
     &quot;spec_version&quot;: &quot;exception5-draft-v2&quot;,
     &quot;legal_review_status&quot;: &quot;PENDING&quot;,

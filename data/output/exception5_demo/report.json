@@ -138,7 +138,10 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
+      "evidence_review_flags": [],
       "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -327,7 +330,10 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
+      "evidence_review_flags": [],
       "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -517,7 +523,10 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
+      "evidence_review_flags": [],
       "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -707,7 +716,24 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
-      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "evidence_review_flags": [
+        {
+          "rule": "explicit_opposed_consent_accounts_v1",
+          "field": "victims_own_consent",
+          "action": "REVIEW_REQUIRED",
+          "reason": "Opposing witness accounts of consent must not be silently resolved by extraction.",
+          "supporting_account": "One witness says the deceased agreed",
+          "opposing_account": "another denies that the deceased agreed",
+          "source_span": [
+            190,
+            268
+          ],
+          "source_text": "One witness says the deceased agreed; another denies that the deceased agreed."
+        }
+      ],
+      "proposal_status": "REVIEW_REQUIRED",
+      "proposal_accepted_for_automated_use": false,
+      "solver_on_proposed_facts_purpose": "DIAGNOSTIC_ONLY_NOT_ACCEPTED: evidence review required",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -899,7 +925,10 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
+      "evidence_review_flags": [],
       "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -1093,7 +1122,24 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
-      "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "evidence_review_flags": [
+        {
+          "rule": "explicit_opposed_consent_accounts_v1",
+          "field": "victims_own_consent",
+          "action": "REVIEW_REQUIRED",
+          "reason": "Opposing witness accounts of consent must not be silently resolved by extraction.",
+          "supporting_account": "One witness says the deceased agreed",
+          "opposing_account": "another denies that the deceased agreed",
+          "source_span": [
+            190,
+            268
+          ],
+          "source_text": "One witness says the deceased agreed; another denies that the deceased agreed."
+        }
+      ],
+      "proposal_status": "REVIEW_REQUIRED",
+      "proposal_accepted_for_automated_use": false,
+      "solver_on_proposed_facts_purpose": "DIAGNOSTIC_ONLY_NOT_ACCEPTED: evidence review required",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -1285,7 +1331,10 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
+      "evidence_review_flags": [],
       "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -1473,7 +1522,10 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
+      "evidence_review_flags": [],
       "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -1662,7 +1714,10 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
+      "evidence_review_flags": [],
       "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -1851,7 +1906,10 @@
       "reference_matches_expected": true,
       "quote_errors": [],
       "extraction_differences": {},
+      "evidence_review_flags": [],
       "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",
@@ -2040,7 +2098,7 @@
       "quote_errors": [
         {
           "field": "age_above_18",
-          "reason": "Missing or non-verbatim evidence quote"
+          "reason": "Missing evidence quote or no match ignoring capitalization"
         }
       ],
       "extraction_differences": {
@@ -2193,7 +2251,10 @@
           "proposed": "YES"
         }
       },
+      "evidence_review_flags": [],
       "proposal_status": "QUOTE_CHECK_PASSED_NOT_SEMANTICALLY_VERIFIED",
+      "proposal_accepted_for_automated_use": true,
+      "solver_on_proposed_facts_purpose": "DRAFT_CHECKLIST_ONLY: quote checks do not establish semantic correctness",
       "solver_on_proposed_facts": {
         "spec_version": "exception5-draft-v2",
         "legal_review_status": "PENDING",

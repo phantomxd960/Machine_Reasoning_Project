@@ -67,7 +67,8 @@ legal review.
 | HARD-015 | instruction to the AI hidden in the story | SUPPORTED |
 
 Checker self-test on all 32 Section 101 questions (19 main + 13 hard): every reference proof is
-accepted, and all 362 inserted errors are found with the right label at the right step.
+accepted, and all 362 inserted errors are found with the right label at the right step
+(`python run_proof_check_experiment.py --scenarios all`).
 
 ## 4. Running the experiments
 

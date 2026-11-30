@@ -3,6 +3,7 @@ Detect errors in LLM-written Section 101 proofs.
 
 Offline (no API calls; tests the checker with errors inserted by code):
     python run_proof_check_experiment.py
+    python run_proof_check_experiment.py --scenarios all      # 19 main + 13 hard questions
 
 Live (asks an LLM to write a proof for each Section 101 scenario, then checks it):
     python run_proof_check_experiment.py --live --provider groq
@@ -185,8 +186,14 @@ def main():
     ap.add_argument("--max-completion-tokens", type=int, default=8192)
     ap.add_argument("--responses", type=Path, help="check a saved responses.json instead of calling an LLM")
     ap.add_argument("--output", type=Path, default=None)
+    ap.add_argument("--scenarios", choices=["main", "all"], default="main",
+                    help="main: Section 101 questions of the main benchmark (default); all: also the hard set")
     args = ap.parse_args()
-    scenarios = section101_scenarios()
+    if args.scenarios == "all":
+        from bns_scenarios.hard_suite import get_all_scenarios
+        scenarios = section101_scenarios(get_all_scenarios())
+    else:
+        scenarios = section101_scenarios()
 
     if not args.live and not args.responses:
         out = args.output or OUT / "proof_check_offline"

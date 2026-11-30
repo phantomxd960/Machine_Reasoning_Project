@@ -7,7 +7,7 @@
 *Right answers, checked for the right reasons.*
 
 ![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue)
-![Tests](https://img.shields.io/badge/tests-162%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-163%20passing-brightgreen)
 ![Scenarios](https://img.shields.io/badge/scenarios-40%20(25%20%2B%2015%20adversarial)-orange)
 ![Checker self-test](https://img.shields.io/badge/checker%20self--test-362%2F362-brightgreen)
 ![Models](https://img.shields.io/badge/LLMs%20evaluated-o3%20%7C%20GPT--OSS--120B%20%7C%20gpt--4o--mini%20%7C%20Qwen2.5--7B-purple)
@@ -29,7 +29,7 @@ reference to find *exactly where* an LLM's legal reasoning breaks: in **reading*
 | | |
 |---|---|
 | 🧠 **Formal BNS encoding** | Section 101 (murder: 4 clauses, 5 exceptions, provisos), s.103 (punishment, incl. mob lynching), s.318 (cheating) as **26 audited rules** |
-| ⚖️ **A solver built for law** | Open-world, four-valued logic (TRUE / FALSE / UNKNOWN / CONFLICT), defeasible exceptions, raised defences, a rule-by-rule audit trace |
+| ⚖️ **A solver built for law** | Open-world, three-valued logic (TRUE / FALSE / UNKNOWN) with a conflict check that halts on contradictory evidence, defeasible exceptions, raised defences, a rule-by-rule audit trace |
 | 🔍 **Two levels of error detection** | **Level 1** finds misread facts and which ones flip the verdict. **Level 2** checks an LLM's proof step by step and names the first wrong step |
 | 🎯 **Adversarial benchmark** | 40 scenarios incl. 15 traps: red herrings, double negatives, a lawyer stating the conclusion, cooled-down provocation, a hidden prompt injection |
 | ✅ **A checker you can trust** | Finds **362/362** errors inserted into correct proofs, with the right label at the right step |
@@ -54,10 +54,10 @@ checker verified every step:
 
 | Model | Verdict right | Every step valid | Right verdict, **wrong reasoning** |
 |---|:---:|:---:|:---:|
-| GPT-OSS-120B | **30/32** | 21/32 | **8** |
+| GPT-OSS-120B | **30/32** | 21/32 | **9** |
 | gpt-4o-mini | 22/32 | **4/32** | **18** |
 
-Even the strongest model reaches a quarter of its right verdicts through a flawed step. Only a step-level
+Even the strongest model reaches nearly a third of its right verdicts through a flawed step. Only a step-level
 checker finds them.
 
 ### Five findings
@@ -66,7 +66,7 @@ checker finds them.
 2. **Reading is the bottleneck.** An LLM's own facts fed into the solver usually score *below* the LLM
    answering directly. A handful of verdict-changing misreadings decide each run.
 3. **Right ≠ right for the right reasons.** gpt-4o-mini: 18 of 22 right proof verdicts contain a real
-   reasoning error; GPT-OSS-120B: 8 of 30.
+   reasoning error; GPT-OSS-120B: 9 of 30.
 4. **The errors are legal, not cosmetic:** defences called "not raised" when raised and defeated, unknown
    facts treated as known (closed-world thinking), conflicting witnesses silently "resolved", mitigation
    read as "no crime", and hallucinated statute ("murder is not in s.101").
@@ -276,7 +276,7 @@ audience's own story.
 
 ```bash
 pip install -r requirements.txt
-python -m unittest discover -s tests          # 162 tests, no API key needed
+python -m unittest discover -s tests          # 163 tests (10 need the optional cvc5), no API key needed
 ```
 
 Set a key in the same terminal (PowerShell: `$env:OPENAI_API_KEY = "sk-..."`, or `GROQ_API_KEY`,
@@ -333,7 +333,7 @@ Fifteen scenarios, each built around one trap that pulls an unaided reader to th
 | `bns_verifier/llm_proof_checker.py` | 🧾 Level 2: the proof checker (20 error types) |
 | `bns_verifier/fact_extractor.py`, `llm_client.py`, `direct_verdict.py` | LLM extraction, the shared LLM client, direct and CoT prompts |
 | `bns_scenarios/` | the 25 main + 15 adversarial scenarios |
-| `tests/` | 162 unit tests |
+| `tests/` | 163 unit tests (10 skip without the optional cvc5) |
 | `data/output/experiments/` | unified results per model + `comparison.md` |
 | `docs/` | design notes, the reference audit, guides ([index](docs/README.md)) |
 
@@ -346,7 +346,8 @@ Earlier stage scripts (knowledge base, original benchmark, Exception 5 and cvc5 
   exception), and case law: *Nanavati* (provocation), *Surinder Kumar* (sudden fight), *Dasrath Paswan*
   (consent). **Four rule errors found and fixed**, including a bystander killed by accident being convicted
   as murder, against the statute's own illustration.
-- The checker's mutation self-test: **362/362** inserted errors found, with the right label at the right step.
+- The checker's mutation self-test: **362/362** inserted errors found, with the right label at the right step
+  (`python run_proof_check_experiment.py --scenarios all`; the default 19 main questions give 219/219).
 - Details: [`docs/BENCHMARK_REFERENCE_AUDIT.md`](docs/BENCHMARK_REFERENCE_AUDIT.md).
 
 ## ⚠️ Limitations

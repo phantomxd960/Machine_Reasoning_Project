@@ -67,7 +67,7 @@ def level1(paths) -> dict:
                 row = analyse_scenario(scenarios[rec["scenario_id"]], rec["extracted"], engine)
                 row["saved_verdict"] = rec.get("verdict_from_extracted_facts")
                 rows.append(row)
-            runs.append({"source": str(path), "model": data.get("model"), "mode": mode,
+            runs.append({"source": Path(path).as_posix(), "model": data.get("model"), "mode": mode,
                          "summary": summarise(rows), "rows": rows})
     return {"runs": runs}
 

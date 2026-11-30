@@ -138,6 +138,9 @@ proof consistently from one misread fact).
 | Detected | 219 |
 | Correct label at the correct step | 219 |
 
+With `--scenarios all` (the 19 main plus 13 hard Section 101 questions) the same test inserts 362 errors and
+finds all 362 with the right label at the right step.
+
 This shows that the checker implements its taxonomy consistently. **It is not evidence
 about LLM error rates.** The operators and the checker were written together, so a
 real LLM may make errors that fall between labels. Report the live run for that.

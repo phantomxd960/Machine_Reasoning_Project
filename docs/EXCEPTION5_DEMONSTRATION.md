@@ -109,7 +109,7 @@ then paste the key only when prompted:
 $secret = Read-Host "Paste your Groq API key, then press Enter" -AsSecureString
 $env:GROQ_API_KEY = [System.Net.NetworkCredential]::new("", $secret).Password
 $env:PYTHONPATH = Join-Path (Get-Location) ".pilot_deps"
-& "C:\Users\raipr\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe" run_exception5_demo.py --live --provider groq
+python run_exception5_demo.py --live --provider groq
 ```
 
 The default is `openai/gpt-oss-20b`, a Groq-hosted GPT-OSS model, not Llama.
