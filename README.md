@@ -3,6 +3,7 @@
 Step-level verification of LLM legal reasoning on the Bharatiya Nyaya Sanhita (BNS), 2023.
 
 **Authors:** S Tharun Kumar, M S Vijay Vignesh, Bhushitha Nagendra Kumar, Pragya Rai
+
 **Context:** Machine Reasoning course project, IIIT Bangalore
 
 ## Overview
