@@ -73,12 +73,14 @@
     "extraction": {
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "max_completion_tokens": 16384
+      "max_completion_tokens": 16384,
+      "temperature": 0
     },
     "proofs": {
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
-      "max_completion_tokens": 16384
+      "max_completion_tokens": 16384,
+      "temperature": 0
     }
   },
   "resumed_at": [

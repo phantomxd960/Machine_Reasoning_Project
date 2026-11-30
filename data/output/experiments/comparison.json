@@ -581,12 +581,14 @@
         "extraction": {
           "provider": "groq",
           "model": "openai/gpt-oss-120b",
-          "max_completion_tokens": 16384
+          "max_completion_tokens": 16384,
+          "temperature": 0
         },
         "proofs": {
           "provider": "groq",
           "model": "openai/gpt-oss-120b",
-          "max_completion_tokens": 16384
+          "max_completion_tokens": 16384,
+          "temperature": 0
         }
       },
       "resumed_at": [
@@ -678,20 +680,29 @@
         }
       },
       "proofs": {
-        "n": 7,
+        "n": 32,
         "invalid_responses": 0,
-        "verdict_correct": 7,
-        "valid_strict": 5,
-        "valid_ignoring_not_format": 5,
-        "substantive_error": 2,
-        "right_verdict_substantive_error": 2,
+        "verdict_correct": 30,
+        "valid_strict": 21,
+        "valid_ignoring_not_format": 21,
+        "substantive_error": 11,
+        "right_verdict_substantive_error": 9,
         "first_error_types": {
+          "CONFLICT_RESOLVED": 2,
+          "UNSUPPORTED_JUMP": 2,
           "BAD_REFERENCE": 1,
-          "OMITTED_STEP": 1
+          "OMITTED_STEP": 1,
+          "CONCLUSION_AS_FACT": 1,
+          "WRONG_RULE": 1,
+          "WRONG_LOGIC_VALUE": 1,
+          "WRONG_BASIS": 1,
+          "INCOMPLETE_CASE_ANALYSIS": 1
         },
         "first_error_groups": {
+          "REASONING": 8,
           "FORMAT": 1,
-          "COVERAGE": 1
+          "COVERAGE": 1,
+          "JUSTIFICATION": 1
         }
       }
     },
@@ -777,18 +788,23 @@
         }
       },
       "proofs": {
-        "n": 7,
+        "n": 19,
         "invalid_responses": 0,
-        "verdict_correct": 7,
-        "valid_strict": 5,
-        "valid_ignoring_not_format": 5,
-        "substantive_error": 2,
-        "right_verdict_substantive_error": 2,
+        "verdict_correct": 19,
+        "valid_strict": 13,
+        "valid_ignoring_not_format": 13,
+        "substantive_error": 6,
+        "right_verdict_substantive_error": 6,
         "first_error_types": {
           "BAD_REFERENCE": 1,
-          "OMITTED_STEP": 1
+          "OMITTED_STEP": 1,
+          "CONCLUSION_AS_FACT": 1,
+          "CONFLICT_RESOLVED": 1,
+          "WRONG_RULE": 1,
+          "WRONG_LOGIC_VALUE": 1
         },
         "first_error_groups": {
+          "REASONING": 4,
           "FORMAT": 1,
           "COVERAGE": 1
         }
@@ -874,15 +890,23 @@
         }
       },
       "proofs": {
-        "n": 0,
+        "n": 13,
         "invalid_responses": 0,
-        "verdict_correct": 0,
-        "valid_strict": 0,
-        "valid_ignoring_not_format": 0,
-        "substantive_error": 0,
-        "right_verdict_substantive_error": 0,
-        "first_error_types": {},
-        "first_error_groups": {}
+        "verdict_correct": 11,
+        "valid_strict": 8,
+        "valid_ignoring_not_format": 8,
+        "substantive_error": 5,
+        "right_verdict_substantive_error": 3,
+        "first_error_types": {
+          "UNSUPPORTED_JUMP": 2,
+          "WRONG_BASIS": 1,
+          "CONFLICT_RESOLVED": 1,
+          "INCOMPLETE_CASE_ANALYSIS": 1
+        },
+        "first_error_groups": {
+          "REASONING": 4,
+          "JUSTIFICATION": 1
+        }
       }
     }
   },

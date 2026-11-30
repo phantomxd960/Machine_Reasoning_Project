@@ -22,7 +22,7 @@ reference every LLM output is checked against:
 |---|---|---|---|---|
 | **Solver (hand-written facts)** | **40/40** | | | |
 | o3 | 36/40 | – | 26 / – / – | – |
-| GPT-OSS-120B | 33/40 | 33/40 | 26 / 25 / – | 5 of 7 checked |
+| GPT-OSS-120B | 33/40 | 33/40 | 26 / 25 / – | 21 of 32 (30 verdicts right) |
 | gpt-4o-mini | 28/40 | – | 16 / 20 / 29 | 4 of 32 (22 verdicts right) |
 | Qwen2.5-7B | 25/40 | 24/40 | 15 / 18 / 18 | – |
 
